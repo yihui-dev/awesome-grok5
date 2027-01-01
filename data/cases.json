@@ -1736,5 +1736,709 @@
       "note": "工程師說在執行前請另一款助手交叉檢查了三組待執行實驗",
       "exercise": "用模擬計劃檢查缺失輸入與輸出路徑衝突，保持執行關閉"
     }
+  },
+  {
+    "id": "2138759166739243346",
+    "author": "jaimintf",
+    "posted": "2027-01-01T06:08+08:00",
+    "topic": "tools",
+    "kind": "report",
+    "en": {
+      "title": "Liquid glass on a welcome screen",
+      "note": "The designer compares welcome screens made from the same brief and prefers the glass motion in the Grok 5 version",
+      "exercise": "Drag a lens across a grid and check whether the lines return to their original positions"
+    },
+    "zh": {
+      "title": "欢迎页里的液态玻璃",
+      "note": "作者用同一个需求对比多款模型的欢迎页，尤其喜欢 Grok 5 版本的玻璃形变",
+      "exercise": "在网格上拖动透镜，松手后检查线条能否回到原位"
+    },
+    "zh-tw": {
+      "title": "歡迎頁裡的液態玻璃",
+      "note": "作者用同一個需求對比多款模型的歡迎頁，尤其喜歡 Grok 5 版本的玻璃形變",
+      "exercise": "在網格上拖動透鏡，放手後檢查線條能否回到原位"
+    }
+  },
+  {
+    "id": "2138860115940057401",
+    "author": "ashen_one",
+    "posted": "2027-01-01T12:49+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "Exploring a browser world",
+      "note": "The author reports building a playable Pokémon world in about twenty minutes and shares a browser walkthrough",
+      "exercise": "Connect two original maps and check that the character keeps its inventory when crossing the boundary"
+    },
+    "zh": {
+      "title": "在浏览器里探索开放世界",
+      "note": "作者称约二十分钟就搭出了能在浏览器里游玩的宝可梦世界，并展示了一段试玩",
+      "exercise": "连接两张自制地图，检查角色跨过边界后是否保留背包物品"
+    },
+    "zh-tw": {
+      "title": "在瀏覽器裡探索開放世界",
+      "note": "作者稱約二十分鐘就搭出了能在瀏覽器裡遊玩的寶可夢世界，並展示了一段試玩",
+      "exercise": "連接兩張自製地圖，檢查角色跨過邊界後是否保留背包物品"
+    }
+  },
+  {
+    "id": "2138747878101426477",
+    "author": "agrimsingh",
+    "posted": "2027-01-01T05:23+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "Racing through Singapore",
+      "note": "Agrim Singh used Singapore as the setting for an arcade racer to test city detail and game design together",
+      "exercise": "Drive the same bend at three speeds and note when the next turn becomes visible"
+    },
+    "zh": {
+      "title": "穿行新加坡的街头赛车",
+      "note": "作者把新加坡街道做成街机赛道，同时观察城市场景细节和驾驶体验",
+      "exercise": "用三种速度驶过同一个弯道，记录何时能看见下一个路口"
+    },
+    "zh-tw": {
+      "title": "穿行新加坡的街頭賽車",
+      "note": "作者把新加坡街道做成街機賽道，同時觀察城市場景細節和駕駛體驗",
+      "exercise": "用三種速度駛過同一個彎道，記錄何時能看見下一個路口"
+    }
+  },
+  {
+    "id": "2138868319323070653",
+    "author": "XFreeze",
+    "posted": "2027-01-01T13:22+08:00",
+    "topic": "motion",
+    "kind": "showcase",
+    "en": {
+      "title": "A street on Mars",
+      "note": "XFreeze shares a Mars landing seen from a city street without identifying the original maker or the rendering process",
+      "exercise": "Block out a distant landing and keep it visible between two moving foreground objects"
+    },
+    "zh": {
+      "title": "火星城市的街景",
+      "note": "帖子展示从城市街头望向火星着陆场的画面，没有注明原作者和渲染方式",
+      "exercise": "用简单几何体模拟远处的着陆过程，让它始终能从两个移动前景之间被看见"
+    },
+    "zh-tw": {
+      "title": "火星城市的街景",
+      "note": "貼文展示從城市街頭望向火星著陸場的畫面，沒有註明原作者和渲染方式",
+      "exercise": "用簡單幾何體模擬遠處的著陸過程，讓它始終能從兩個移動前景之間被看見"
+    }
+  },
+  {
+    "id": "2138861486630130004",
+    "author": "chetaslua",
+    "posted": "2027-01-01T12:54+08:00",
+    "topic": "motion",
+    "kind": "report",
+    "en": {
+      "title": "A cycling pelican in Blender",
+      "note": "The creator revisited a flat animation test in Blender and says the bird and bicycle were built with code",
+      "exercise": "Scrub one pedal revolution and check for gaps between the feet and pedals"
+    },
+    "zh": {
+      "title": "用 Blender 做骑车的鹈鹕",
+      "note": "作者把以前的二维动画测试搬进 Blender，称鹈鹕和自行车都由代码搭建",
+      "exercise": "逐帧查看脚踏板转动一周，检查鸟爪是否脱离踏板"
+    },
+    "zh-tw": {
+      "title": "用 Blender 做騎車的鵜鶘",
+      "note": "作者把以前的二維動畫測試搬進 Blender，稱鵜鶘和腳踏車都由程式碼搭建",
+      "exercise": "逐格查看踏板轉動一圈，檢查鳥爪是否脫離踏板"
+    }
+  },
+  {
+    "id": "2138854148850290987",
+    "author": "Baconbrix",
+    "posted": "2027-01-01T12:25+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "Training a model by solving puzzles",
+      "note": "The player solves sandbox puzzles and receives feedback from an evaluation system inside the game",
+      "exercise": "Design one puzzle with two solutions and check that the scoring rule accepts both"
+    },
+    "zh": {
+      "title": "用解谜模拟模型训练",
+      "note": "玩家在沙盒中解谜，游戏里的评估系统会根据解法给出反馈",
+      "exercise": "为一道谜题设计两种解法，验证评分规则能否识别两者"
+    },
+    "zh-tw": {
+      "title": "用解謎模擬模型訓練",
+      "note": "玩家在沙盒中解謎，遊戲裡的評估系統會根據解法給出回饋",
+      "exercise": "為一道謎題設計兩種解法，驗證評分規則能否識別兩者"
+    }
+  },
+  {
+    "id": "2138742168701595938",
+    "author": "Tyriar",
+    "posted": "2027-01-01T05:00+08:00",
+    "topic": "tools",
+    "kind": "report",
+    "en": {
+      "title": "Building a game engine between tasks",
+      "note": "Tyriar describes developing a game engine from scratch over two days of intermittent work alongside other projects",
+      "exercise": "Save a tiny scene and reload it after a restart to check camera and object positions"
+    },
+    "zh": {
+      "title": "在多个任务之间搭游戏引擎",
+      "note": "作者说自己在多个项目之间切换，用两天的零散时间从头搭建游戏引擎",
+      "exercise": "保存一个小场景，重启后核对相机和物体的位置"
+    },
+    "zh-tw": {
+      "title": "在多個任務之間搭遊戲引擎",
+      "note": "作者說自己在多個專案之間切換，用兩天的零散時間從頭搭建遊戲引擎",
+      "exercise": "保存一個小場景，重新啟動後核對相機和物體的位置"
+    }
+  },
+  {
+    "id": "2138817708179558556",
+    "author": "erikqu_",
+    "posted": "2027-01-01T10:00+08:00",
+    "topic": "reviews",
+    "kind": "report",
+    "en": {
+      "title": "Rally footage as a 3D reference",
+      "note": "The team gave Grok 5 public GPT-Ada demo clips as references and posted the reference and their result after a five-hour exercise",
+      "exercise": "Match three landmarks in your own driving clip and measure their screen positions at the same timestamps"
+    },
+    "zh": {
+      "title": "对照拉力赛录像重建场景",
+      "note": "团队把 GPT-Ada 的公开演示片段作为参考，给 Grok 5 五小时重建场景，随后发布参考片段和自己的结果",
+      "exercise": "选取自己行车录像中的三个地标，在相同时间点对照它们在屏幕上的位置"
+    },
+    "zh-tw": {
+      "title": "對照拉力賽錄影重建場景",
+      "note": "團隊把 GPT-Ada 的公開演示片段作為參考，給 Grok 5 五小時重建場景，隨後發布參考片段和自己的成果",
+      "exercise": "選取自己行車錄影中的三個地標，在相同時間點對照它們在螢幕上的位置"
+    }
+  },
+  {
+    "id": "2138825220177723426",
+    "author": "topgamerely",
+    "posted": "2027-01-01T10:30+08:00",
+    "topic": "games",
+    "kind": "relay",
+    "en": {
+      "title": "A shooter on stream",
+      "note": "A viewer highlights a streamer testing a shooter with computer-controlled opponents and a double elimination",
+      "exercise": "Record the time between two hits and test both sides of the scoring threshold"
+    },
+    "zh": {
+      "title": "直播中的射击游戏",
+      "note": "观众转述主播试玩射击游戏的过程，画面中有电脑对手和连续击倒",
+      "exercise": "记录两次命中的间隔，测试连击判定的时间边界"
+    },
+    "zh-tw": {
+      "title": "直播中的射擊遊戲",
+      "note": "觀眾轉述主播試玩射擊遊戲的過程，畫面中有電腦對手和連續擊倒",
+      "exercise": "記錄兩次命中的間隔，測試連擊判定的時間邊界"
+    }
+  },
+  {
+    "id": "2138856818847715838",
+    "author": "ashen_one",
+    "posted": "2027-01-01T12:36+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "Space combat with external assets",
+      "note": "The author reports a short space shooter build and explicitly credits Meshy for the 3D assets",
+      "exercise": "Swap a placeholder for a licensed model and check whether the hitbox still fits"
+    },
+    "zh": {
+      "title": "使用外部模型的太空射击游戏",
+      "note": "作者展示快速搭建的太空射击游戏，并明确说明三维素材来自 Meshy",
+      "exercise": "把占位几何体换成已授权模型，检查碰撞范围是否仍然贴合"
+    },
+    "zh-tw": {
+      "title": "使用外部模型的太空射擊遊戲",
+      "note": "作者展示快速搭建的太空射擊遊戲，並明確說明3D素材來自 Meshy",
+      "exercise": "把占位幾何體換成已授權模型，檢查碰撞範圍是否仍然貼合"
+    }
+  },
+  {
+    "id": "2138839076749123749",
+    "author": "starzystars",
+    "posted": "2027-01-01T11:25+08:00",
+    "topic": "games",
+    "kind": "relay",
+    "en": {
+      "title": "A multiplayer race on stream",
+      "note": "A viewer credits a multiplayer racing demo to a streamer working with help from poteto",
+      "exercise": "Run two clients and compare the order in which they see cars cross the finish line"
+    },
+    "zh": {
+      "title": "直播里的多人赛车",
+      "note": "观众称主播在 poteto 协助下完成了多人赛车演示",
+      "exercise": "同时打开两个客户端，对照它们看到的冲线顺序"
+    },
+    "zh-tw": {
+      "title": "直播裡的多人賽車",
+      "note": "觀眾稱主播在 poteto 協助下完成了多人賽車演示",
+      "exercise": "同時打開兩個用戶端，對照它們看到的衝線順序"
+    }
+  },
+  {
+    "id": "2138855268016660516",
+    "author": "Texas_Twins_Dad",
+    "posted": "2027-01-01T12:30+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "Revisiting a family jet game",
+      "note": "A father describes asking for a 3D version of a jet game he once made with his son and sharing the first attempt",
+      "exercise": "Fly through three gates and count missed inputs while turning"
+    },
+    "zh": {
+      "title": "重做父子一起玩过的飞行游戏",
+      "note": "一位父亲说他想重现以前和儿子一起做的喷气机游戏，展示了未经打磨的首版",
+      "exercise": "操纵飞机连续穿过三道门，记录转向时有几次输入未生效"
+    },
+    "zh-tw": {
+      "title": "重做父子一起玩過的飛行遊戲",
+      "note": "一位父親說他想重現以前和兒子一起做的噴射機遊戲，展示了未經打磨的首版",
+      "exercise": "操縱飛機連續穿過三道門，記錄轉向時有幾次輸入未生效"
+    }
+  },
+  {
+    "id": "2138895852655513679",
+    "author": "anabology",
+    "posted": "2027-01-01T15:11+08:00",
+    "topic": "motion",
+    "kind": "report",
+    "en": {
+      "title": "Eighteen ways to introduce a model",
+      "note": "Anabology shares a compilation of eighteen short introductions from a first day of motion design tests",
+      "exercise": "Keep one line of copy and try three entrances with different timing"
+    },
+    "zh": {
+      "title": "十八种模型开场动效",
+      "note": "作者把第一天测试动效时制作的十八段模型自我介绍放进同一条视频",
+      "exercise": "固定一句文案，用三种不同的节奏安排文字入场"
+    },
+    "zh-tw": {
+      "title": "十八種模型開場動效",
+      "note": "作者把第一天測試動效時製作的十八段模型自我介紹放進同一條影片",
+      "exercise": "固定一句文案，用三種不同的節奏安排文字入場"
+    }
+  },
+  {
+    "id": "2138834840602480692",
+    "author": "topgamerely",
+    "posted": "2027-01-01T11:08+08:00",
+    "topic": "games",
+    "kind": "relay",
+    "en": {
+      "title": "Crafting and sailing on stream",
+      "note": "A viewer describes a streamer exploring crafting, sailing and a skill tree in a multiplayer prototype",
+      "exercise": "Use one resource in two systems and check that spending it updates both views"
+    },
+    "zh": {
+      "title": "直播中的合成与航海",
+      "note": "观众转述主播体验多人游戏原型中的物品合成、航海和技能树",
+      "exercise": "让两个系统共用一种资源，检查消耗后两处显示是否同步"
+    },
+    "zh-tw": {
+      "title": "直播中的合成與航海",
+      "note": "觀眾轉述主播體驗多人遊戲原型中的物品合成、航海和技能樹",
+      "exercise": "讓兩個系統共用一種資源，檢查消耗後兩處顯示是否同步"
+    }
+  },
+  {
+    "id": "2138822703817896148",
+    "author": "shahahmed",
+    "posted": "2027-01-01T10:20+08:00",
+    "topic": "motion",
+    "kind": "report",
+    "en": {
+      "title": "A Blender scene and its making of",
+      "note": "Shah Ahmed pairs a still with a behind-the-scenes video and credits Grok 5 for the Blender workflow",
+      "exercise": "Render the same camera angle as wireframe, flat shading and final lighting"
+    },
+    "zh": {
+      "title": "Blender 场景与制作过程",
+      "note": "作者把静帧和制作过程视频放在一起，介绍自己用 Grok 5 操作 Blender 的体验",
+      "exercise": "用同一个机位分别输出线框、纯色着色和最终灯光画面"
+    },
+    "zh-tw": {
+      "title": "Blender 場景與製作過程",
+      "note": "作者把靜影格和製作過程影片放在一起，介紹自己用 Grok 5 操作 Blender 的體驗",
+      "exercise": "用同一個機位分別輸出線框、純色著色和最終燈光畫面"
+    }
+  },
+  {
+    "id": "2138876144242049123",
+    "author": "hsprafrique",
+    "posted": "2027-01-01T13:53+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "A first look at a game level",
+      "note": "The creator shares a level walkthrough and reports less than thirty minutes of rendering time",
+      "exercise": "Time scene generation and rendering separately for one short walkthrough"
+    },
+    "zh": {
+      "title": "游戏关卡里的第一段实录",
+      "note": "作者展示游戏关卡内的画面，称渲染耗时不到三十分钟",
+      "exercise": "做一段短距离漫游，分开记录场景生成和渲染用时"
+    },
+    "zh-tw": {
+      "title": "遊戲關卡裡的第一段實錄",
+      "note": "作者展示遊戲關卡內的畫面，稱渲染耗時不到三十分鐘",
+      "exercise": "做一段短距離漫游，分開記錄場景生成和渲染用時"
+    }
+  },
+  {
+    "id": "2138874451101982776",
+    "author": "ashen_one",
+    "posted": "2027-01-01T13:46+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "Turning an animation into controls",
+      "note": "The author supplied an animated MP4 and reports turning its action into a browser game in about forty minutes",
+      "exercise": "Film an original jump and compare its takeoff and landing frames with a playable version"
+    },
+    "zh": {
+      "title": "从动画片段到可玩操作",
+      "note": "作者说把一段动画交给 Grok 5 后，约四十分钟得到了可以操作的浏览器游戏",
+      "exercise": "拍一段自己的跳跃动作，对照可玩版本的起跳帧和落地帧"
+    },
+    "zh-tw": {
+      "title": "從動畫片段到可玩操作",
+      "note": "作者說把一段動畫交給 Grok 5 後，約四十分鐘得到了可以操作的瀏覽器遊戲",
+      "exercise": "拍一段自己的跳躍動作，對照可玩版本的起跳影格和落地影格"
+    }
+  },
+  {
+    "id": "2138834190275891216",
+    "author": "RamenSnipez",
+    "posted": "2027-01-01T11:06+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "Dividing up a dungeon crawler",
+      "note": "The developer describes splitting world generation and combat physics across several Grok agents",
+      "exercise": "Give two modules the same map and check that their walls and collision boundaries agree"
+    },
+    "zh": {
+      "title": "分工搭建地牢冒险游戏",
+      "note": "开发者说自己把世界生成和战斗物理等工作交给不同的 Grok 智能体",
+      "exercise": "让两个模块读取同一张地图，核对墙体和碰撞边界是否重合"
+    },
+    "zh-tw": {
+      "title": "分工搭建地牢冒險遊戲",
+      "note": "開發者說自己把世界生成和戰鬥物理等工作交給不同的 Grok 代理",
+      "exercise": "讓兩個模塊讀取同一張地圖，核對牆體和碰撞邊界是否重合"
+    }
+  },
+  {
+    "id": "2138774173371826484",
+    "author": "wonkyumlee",
+    "posted": "2027-01-01T07:07+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "A strategy game in the browser",
+      "note": "The poster describes a browser port of Romance of the Three Kingdoms V and claims it preserves the original content",
+      "exercise": "Move a turn-based prototype between screen sizes and check that no actions disappear"
+    },
+    "zh": {
+      "title": "把老策略游戏搬到浏览器",
+      "note": "作者介绍《三国志五》的浏览器移植版本，称内容完整保留，界面经过简化",
+      "exercise": "切换回合制原型的屏幕尺寸，检查可用操作是否齐全"
+    },
+    "zh-tw": {
+      "title": "把老策略遊戲搬到瀏覽器",
+      "note": "作者介紹《三國志五》的瀏覽器移植版本，稱內容完整保留，介面經過簡化",
+      "exercise": "切換回合制原型的螢幕尺寸，檢查可用操作是否齊全"
+    }
+  },
+  {
+    "id": "2138899686744302071",
+    "author": "yunta_tsai",
+    "posted": "2027-01-01T15:26+08:00",
+    "topic": "science",
+    "kind": "report",
+    "en": {
+      "title": "Reading thrust direction from footage",
+      "note": "The engineer describes using launch footage to estimate thrust direction and illustrate how it changes over time",
+      "exercise": "Track a moving arrow in a synthetic clip and compare your estimates with known angles"
+    },
+    "zh": {
+      "title": "从录像估计推力方向",
+      "note": "工程师介绍如何利用录像估计推力方向并展示它随时间的变化",
+      "exercise": "在模拟视频里跟踪一支转动的箭头，把估计值与已知角度对照"
+    },
+    "zh-tw": {
+      "title": "從錄影估計推力方向",
+      "note": "工程師介紹如何利用錄影估計推力方向並展示它隨時間的變化",
+      "exercise": "在模擬影片裡跟蹤一支轉動的箭頭，把估計值與已知角度對照"
+    }
+  },
+  {
+    "id": "2138896995192619353",
+    "author": "robinebers",
+    "posted": "2027-01-01T15:15+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "A browser arena at high frame rates",
+      "note": "The author reports 120 frames per second on an M5 Max in a browser experiment based on Quake III",
+      "exercise": "Measure frame times along the same camera path twice and compare the slowest frames"
+    },
+    "zh": {
+      "title": "浏览器里的高帧率竞技场",
+      "note": "作者展示基于《雷神之锤三》的浏览器实验，称在自己的 M5 Max 上达到每秒一百二十帧",
+      "exercise": "让镜头两次走过相同路线，比较最慢几帧的耗时"
+    },
+    "zh-tw": {
+      "title": "瀏覽器裡的高影格率競技場",
+      "note": "作者展示基於《雷神之錘三》的瀏覽器實驗，稱在自己的 M5 Max 上達到每秒一百二十影格",
+      "exercise": "讓鏡頭兩次走過相同路線，比較最慢幾影格的耗時"
+    }
+  },
+  {
+    "id": "2138778508524458187",
+    "author": "psyfurkan",
+    "posted": "2027-01-01T07:25+08:00",
+    "topic": "spaces",
+    "kind": "report",
+    "en": {
+      "title": "An open brief in Three.js",
+      "note": "The Turkish post describes a deliberately open request and a Three.js scene returned in about fifteen minutes",
+      "exercise": "Try the same scene with two lighting setups and compare where the eye lands first"
+    },
+    "zh": {
+      "title": "自由发挥的 Three.js 场景",
+      "note": "土耳其语原帖说作者只要求给自己一个惊喜，约十五分钟后得到一个 Three.js 场景",
+      "exercise": "给同一场景设置两套布光，比较视线最先落在哪里"
+    },
+    "zh-tw": {
+      "title": "自由發揮的 Three.js 場景",
+      "note": "土耳其語原文說作者只要求給自己一個驚喜，約十五分鐘後得到一個 Three.js 場景",
+      "exercise": "給同一場景設定兩套布光，比較視線最先落在哪裡"
+    }
+  },
+  {
+    "id": "2138889874069733485",
+    "author": "koomai",
+    "posted": "2027-01-01T14:47+08:00",
+    "topic": "tools",
+    "kind": "report",
+    "en": {
+      "title": "A blog redesign in one image",
+      "note": "The blogger shares a screenshot of a redesign attributed to Grok 5 without a live interaction test",
+      "exercise": "Place a long title and a short title in the same layout and check both at phone width"
+    },
+    "zh": {
+      "title": "一张截图里的博客改版",
+      "note": "作者贴出一张交给 Grok 5 改版后的博客截图，没有展示实际交互",
+      "exercise": "在同一版式放入长标题和短标题，检查手机宽度下的换行"
+    },
+    "zh-tw": {
+      "title": "一張截圖裡的部落格改版",
+      "note": "作者貼出一張交給 Grok 5 改版後的部落格截圖，沒有展示實際互動",
+      "exercise": "在同一版式放入長標題和短標題，檢查手機寬度下的換行"
+    }
+  },
+  {
+    "id": "2138900396139856233",
+    "author": "XFreeze",
+    "posted": "2027-01-01T15:29+08:00",
+    "topic": "motion",
+    "kind": "report",
+    "en": {
+      "title": "A lunar landing in code",
+      "note": "XFreeze follows an earlier Mars post with a lunar landing and says the whole sequence was made with code",
+      "exercise": "Animate a descending shape and check the shadow closes the gap exactly at touchdown"
+    },
+    "zh": {
+      "title": "用代码表现月面着陆",
+      "note": "作者在火星主题之后又尝试了月面着陆，称这一整段画面用代码完成",
+      "exercise": "让一个几何体缓慢下降，检查它和影子是否在触地时恰好重合"
+    },
+    "zh-tw": {
+      "title": "用程式碼表現月面著陸",
+      "note": "作者在火星主題之後又嘗試了月面著陸，稱這一整段畫面用程式碼完成",
+      "exercise": "讓一個幾何體緩慢下降，檢查它和影子是否在觸地時恰好重合"
+    }
+  },
+  {
+    "id": "2138896667256762606",
+    "author": "abhinavflac",
+    "posted": "2027-01-01T15:14+08:00",
+    "topic": "motion",
+    "kind": "report",
+    "en": {
+      "title": "From bicycle to black hole",
+      "note": "The author presents a cycling pelican as a short film and points to a black hole scene around the twenty-sixth second",
+      "exercise": "Match the circular motion of a wheel to a second scene and check the cut without sound"
+    },
+    "zh": {
+      "title": "从自行车到黑洞",
+      "note": "作者把骑车的鹈鹕拍成短片，特别提到约第二十六秒出现的黑洞场景",
+      "exercise": "用车轮的圆周运动衔接下一个场景，静音检查转场是否自然"
+    },
+    "zh-tw": {
+      "title": "從腳踏車到黑洞",
+      "note": "作者把騎車的鵜鶘拍成短片，特別提到約第二十六秒出現的黑洞場景",
+      "exercise": "用車輪的圓周運動銜接下一個場景，靜音檢查轉場是否自然"
+    }
+  },
+  {
+    "id": "2138928681829781590",
+    "author": "tetsuoai",
+    "posted": "2027-01-01T17:21+08:00",
+    "topic": "motion",
+    "kind": "report",
+    "en": {
+      "title": "Visual timing from a soundtrack",
+      "note": "The creator reports supplying a song and custom skills with few other instructions to produce the visuals",
+      "exercise": "Use four timestamp markers to plan cuts and compare two silent edits"
+    },
+    "zh": {
+      "title": "根据音轨安排画面节奏",
+      "note": "作者说自己提供了一首歌和几个自写的工具，只补充少量指令就得到这段画面",
+      "exercise": "用四个时间标记安排切镜，比较两个静音版本的节奏"
+    },
+    "zh-tw": {
+      "title": "根據音軌安排畫面節奏",
+      "note": "作者說自己提供了一首歌和幾個自寫的工具，只補充少量指令就得到這段畫面",
+      "exercise": "用四個時間標記安排切鏡，比較兩個靜音版本的節奏"
+    }
+  },
+  {
+    "id": "2138908091106140367",
+    "author": "larsencc",
+    "posted": "2027-01-01T16:00+08:00",
+    "topic": "motion",
+    "kind": "report",
+    "en": {
+      "title": "A New Year animation",
+      "note": "Larsen shares an animated New Year greeting credited to Grok 5 with few details on how it was made",
+      "exercise": "Loop a short greeting and compare the position of each letter across the seam"
+    },
+    "zh": {
+      "title": "新年问候动画",
+      "note": "作者发布了一段署名使用 Grok 5 的新年动画，没有展开制作过程",
+      "exercise": "让一段问候语循环播放，对照首尾衔接处每个字的位置"
+    },
+    "zh-tw": {
+      "title": "新年問候動畫",
+      "note": "作者發佈了一段署名使用 Grok 5 的新年動畫，沒有展開製作過程",
+      "exercise": "讓一段問候語循環播放，對照首尾銜接處每個字的位置"
+    }
+  },
+  {
+    "id": "2138945421737398624",
+    "author": "tetsuoai",
+    "posted": "2027-01-01T18:28+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "Fast combat in Unreal Engine",
+      "note": "The author describes choosing a setting and steering an Unreal Engine action prototype with short replies",
+      "exercise": "Compare two attack timings and record how quickly the player regains control"
+    },
+    "zh": {
+      "title": "虚幻引擎里的快节奏战斗",
+      "note": "作者说自己先选定场景，再用简短反馈推进虚幻引擎里的动作游戏原型",
+      "exercise": "对比两种攻击节奏，记录玩家多久能重新控制角色"
+    },
+    "zh-tw": {
+      "title": "Unreal Engine裡的快節奏戰鬥",
+      "note": "作者說自己先選定場景，再用簡短回饋推進Unreal Engine裡的動作遊戲原型",
+      "exercise": "對比兩種攻擊節奏，記錄玩家多久能重新控制角色"
+    }
+  },
+  {
+    "id": "2138948832776049075",
+    "author": "chetaslua",
+    "posted": "2027-01-01T18:41+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "An open world in a single HTML file",
+      "note": "Chetas describes a 9.7 MB Pokémon prototype packaged in one HTML file without Three.js or a separate game engine",
+      "exercise": "Package an original map in one file and test whether it opens with the network disconnected"
+    },
+    "zh": {
+      "title": "装进单个 HTML 文件的开放世界",
+      "note": "作者称这款宝可梦原型只有一个约 9.7 MB 的 HTML 文件，没有使用 Three.js 或单独的游戏引擎",
+      "exercise": "把一张自制地图打包成单个文件，断网后检查是否可以打开"
+    },
+    "zh-tw": {
+      "title": "裝進單一 HTML 檔案的開放世界",
+      "note": "作者稱這款寶可夢原型只有一個約 9.7 MB 的 HTML 檔案，沒有使用 Three.js 或單獨的遊戲引擎",
+      "exercise": "把一張自製地圖打包成單一檔案，離線後檢查是否可以打開"
+    }
+  },
+  {
+    "id": "2138955308810879108",
+    "author": "notjazii",
+    "posted": "2027-01-01T19:07+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "A toy car at floor level",
+      "note": "The creator describes turning a first-person ride through a home into a playable browser game and links to a demo",
+      "exercise": "Drive under a model chair and check the camera clears the seat without clipping"
+    },
+    "zh": {
+      "title": "贴着地板开玩具车",
+      "note": "作者说自己把玩具车穿过住宅的第一人称旅程做成了浏览器游戏，并附上试玩入口",
+      "exercise": "让玩具车从椅子模型下驶过，检查相机是否穿过椅面"
+    },
+    "zh-tw": {
+      "title": "貼著地板開玩具車",
+      "note": "作者說自己把玩具車穿過住宅的第一人稱旅程做成了瀏覽器遊戲，並附上試玩入口",
+      "exercise": "讓玩具車從椅子模型下駛過，檢查相機是否穿過椅面"
+    }
+  },
+  {
+    "id": "2138964970943455716",
+    "author": "Octoberry",
+    "posted": "2027-01-01T19:46+08:00",
+    "topic": "motion",
+    "kind": "report",
+    "en": {
+      "title": "A rat’s-eye view in Blender",
+      "note": "Octoberry reports making a thirty-second low-angle animation in Blender and rendering it with Eevee on an RTX 3090",
+      "exercise": "Move a camera along the same path at two heights and compare the apparent speed"
+    },
+    "zh": {
+      "title": "老鼠视角的 Blender 短片",
+      "note": "作者称用 Blender 制作了三十秒的低机位动画，并在 RTX 3090 上使用 Eevee 渲染",
+      "exercise": "让相机以两种高度走过同一条路线，对比画面中的速度感"
+    },
+    "zh-tw": {
+      "title": "老鼠視角的 Blender 短片",
+      "note": "作者稱用 Blender 製作了三十秒的低機位動畫，並在 RTX 3090 上使用 Eevee 渲染",
+      "exercise": "讓相機以兩種高度走過同一條路線，對比畫面中的速度感"
+    }
+  },
+  {
+    "id": "2138954960347783619",
+    "author": "Haleeeemahh",
+    "posted": "2027-01-01T19:06+08:00",
+    "topic": "spaces",
+    "kind": "showcase",
+    "en": {
+      "title": "A floatplane and a trail of spray",
+      "note": "The account shares a floatplane demo and attributes its engine and effects to Grok 5 without naming the original developer",
+      "exercise": "Check the exact frame at which spray stops after a model leaves the water"
+    },
+    "zh": {
+      "title": "水上飞机与尾部飞溅的水花",
+      "note": "帖子展示水上飞机的飞行和水花效果，声称引擎与效果来自 Grok 5，没有注明原开发者",
+      "exercise": "逐帧检查模型离开水面后，水花从哪一帧开始停止产生"
+    },
+    "zh-tw": {
+      "title": "水上飛機與尾部飛濺的水花",
+      "note": "貼文展示水上飛機的飛行和水花效果，聲稱引擎與效果來自 Grok 5，沒有註明原開發者",
+      "exercise": "逐影格檢查模型離開水面後，水花從哪一影格開始停止產生"
+    }
   }
 ]

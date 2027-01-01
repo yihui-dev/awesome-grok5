@@ -2,11 +2,19 @@
 
 # Awesome Grok 5 实践案例
 
-**58 个账号的 79 条帖子 · 代码、游戏与动态影像**
+**81 个账号的 111 条帖子 · 代码、游戏与动态影像**
+
+[实取 110 条原帖 · 85 条直接附有视频或动图 · 作品墙精选 67 段视频和 10 组图片](./data/source-review.json)
 
 ![城市、沙雨和胶片相机的原创图解](./artwork/cover.svg)
 
 街角能不能走进去，沙粒有没有漏算，快门合上能不能挡住光线？从下面挑一条，打开原帖，再自己做一次小实验
+
+## 本次新增
+
+- [欢迎页里的液态玻璃](#post-2138759166739243346) · 作者用同一个需求对比多款模型的欢迎页，尤其喜欢 Grok 5 版本的玻璃形变
+- [对照拉力赛录像重建场景](#post-2138817708179558556) · 团队把 GPT-Ada 的公开演示片段作为参考，给 Grok 5 五小时重建场景，随后发布参考片段和自己的结果
+- [老鼠视角的 Blender 短片](#post-2138964970943455716) · 作者称用 Blender 制作了三十秒的低机位动画，并在 RTX 3090 上使用 Eevee 渲染
 
 ## 从三个案例开始
 
@@ -18,22 +26,9 @@
 >
 > 署名指发帖账号，原始媒体权利归各自权利人。插图与练习由 Skillry 独立编写，均非原作截图或作者提示词
 
-## 用 Skillry 动手试试
-
-这些 Skill 由编辑为练习挑选，原作者的实际做法请看对应原帖
-
-| 案例 | Skill | 动手练习 |
-|:--|:--|:--|
-| [漫步曼哈顿](#post-2138740997534212226) | [Scroll Journey Website](https://skillry.dev/zh/skills/bs-scroll-journey-website?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=zh_picks_walk) | 用三张街景照片做一个滚动网页，从地铁口一路走到街角小店 |
-| [把用量画成沙雨](#post-2138758428969615707) | [One Dot Brand Story](https://skillry.dev/zh/skills/bs-one-dot-brand-story?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=zh_picks_dots) | 从一个点开始，逐步呈现用户数的增长，再让点阵聚成标志 |
-| [浏览器赛车 Grand Detour](#post-2138746628949639177) | [Smash Title](https://skillry.dev/zh/skills/bs-heading-smash-title?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=zh_picks_race) | 给赛车解说做片头，起跑前一拍切到黑底赛道名 |
-| [腕表擒纵机构实验](#post-2138762897509716000) | [Technical-Drawing Launch Promo](https://skillry.dev/zh/skills/bs-hyperframes-technical-drawing-promo?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=zh_picks_watch) | 用工程引线标出腕表机芯里的擒纵轮和擒纵叉 |
-| [轨道上的跑车](#post-2138800478729457759) | [Starlit Deck](https://skillry.dev/zh/skills/bs-starlit-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=zh_picks_orbit) | 用三页星空主题幻灯片讲清发射、运行轨迹和当前位置 |
-| [八项视觉任务](#post-2138750715749421178) | [KPI Quad Strip](https://skillry.dev/zh/skills/bs-motion-clean-kpi-quad-strip?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=zh_picks_compare) | 记录四项视觉任务的耗时，再用堆叠条展示各自占比 |
-
 ## 按主题浏览
 
-[动效与声音 · 27](#motion)　[游戏 · 21](#games)　[三维场景 · 10](#spaces)　[工程实验 · 7](#science)　[开发工具 · 7](#tools)　[对照评测 · 7](#reviews)
+[动效与声音 · 36](#motion)　[游戏 · 37](#games)　[三维场景 · 12](#spaces)　[工程实验 · 8](#science)　[开发工具 · 10](#tools)　[对照评测 · 8](#reviews)
 
 [案例数据](./data/cases.json) · [参与维护](./CONTRIBUTING.md)
 
@@ -91,8 +86,6 @@ Rauch 说他把网关的 token 分布画成 WebGL 沙雨，颗粒分箱落下，
 
 **动手试试**　把模拟数据分进八个槽，累计 100 次后暂停，逐槽核对有没有丢粒
 
-相关 Skill · [One Dot Brand Story](https://skillry.dev/zh/skills/bs-one-dot-brand-story?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=zh_case_dots)
-
 <a id="post-2138804479114039735"></a>
 
 ### 重新编排电影感短片
@@ -117,7 +110,7 @@ Alex Finn 说输入了一段模拟短片，并更喜欢修改后的版本
 
 ### 据称用代码制作的片段
 
-[@XFreeze](https://x.com/XFreeze/status/2138739444043903102) · 展示帖 · 2027-01-01
+[@XFreeze](https://x.com/XFreeze/status/2138739444043903102) · [相同画面](#post-2138737894349029794) · 2027-01-01
 
 发帖人称画面由代码生成，没有列出原作者
 
@@ -157,7 +150,7 @@ Alex Finn 说输入了一段模拟短片，并更喜欢修改后的版本
 
 ### 自动模式下的骑车鹈鹕
 
-[@akokoi1](https://x.com/akokoi1/status/2138479633058480383) · 模型存疑 · 2026-12-31
+[@akokoi1](https://x.com/akokoi1/status/2138479633058480383) · 模型或归属存疑 · 2026-12-31
 
 作者在 Grok Build 选择了自动模式，只是从动画表现推测模型发生了切换
 
@@ -197,7 +190,7 @@ Matthew Berman 分享了一个刻意追求浮夸效果的短片实验
 
 ### SVG 自行车测试
 
-[@leo114119](https://x.com/leo114119/status/2138463606815727797) · 模型存疑 · 2026-12-31
+[@leo114119](https://x.com/leo114119/status/2138463606815727797) · 模型或归属存疑 · 2026-12-31
 
 作者在 Grok 4.7 会话里测试鹈鹕骑车，怀疑后台换了模型
 
@@ -267,7 +260,7 @@ Matthew Berman 分享了一个刻意追求浮夸效果的短片实验
 
 ### 自写引擎与剪辑
 
-[@BananaXooee](https://x.com/BananaXooee/status/2138807670035636271) · 帖子记录 · 2027-01-01
+[@BananaXooee](https://x.com/BananaXooee/status/2138807670035636271) · [相同画面](#post-2138743424945881331) · 2027-01-01
 
 作者称渲染引擎和片段编排都由同一助手完成
 
@@ -277,7 +270,7 @@ Matthew Berman 分享了一个刻意追求浮夸效果的短片实验
 
 ### 全代码视频的制作声明
 
-[@siennasianchen](https://x.com/siennasianchen/status/2138774546580947356) · 帖子记录 · 2027-01-01
+[@siennasianchen](https://x.com/siennasianchen/status/2138774546580947356) · 模型或归属存疑 · 2027-01-01
 
 发帖人称整段视频都由代码制作，现有记录中没有实现细节
 
@@ -313,6 +306,96 @@ Matthew Berman 分享了一个刻意追求浮夸效果的短片实验
 
 **动手试试**　用自己的画稿微微转动头部，检查图层交界处有没有空洞
 
+<a id="post-2138868319323070653"></a>
+
+### 火星城市的街景
+
+[@XFreeze](https://x.com/XFreeze/status/2138868319323070653) · 展示帖 · 2027-01-01
+
+帖子展示从城市街头望向火星着陆场的画面，没有注明原作者和渲染方式
+
+**动手试试**　用简单几何体模拟远处的着陆过程，让它始终能从两个移动前景之间被看见
+
+<a id="post-2138861486630130004"></a>
+
+### 用 Blender 做骑车的鹈鹕
+
+[@chetaslua](https://x.com/chetaslua/status/2138861486630130004) · 帖子记录 · 2027-01-01
+
+作者把以前的二维动画测试搬进 Blender，称鹈鹕和自行车都由代码搭建
+
+**动手试试**　逐帧查看脚踏板转动一周，检查鸟爪是否脱离踏板
+
+<a id="post-2138895852655513679"></a>
+
+### 十八种模型开场动效
+
+[@anabology](https://x.com/anabology/status/2138895852655513679) · 帖子记录 · 2027-01-01
+
+作者把第一天测试动效时制作的十八段模型自我介绍放进同一条视频
+
+**动手试试**　固定一句文案，用三种不同的节奏安排文字入场
+
+<a id="post-2138822703817896148"></a>
+
+### Blender 场景与制作过程
+
+[@shahahmed](https://x.com/shahahmed/status/2138822703817896148) · 帖子记录 · 2027-01-01
+
+作者把静帧和制作过程视频放在一起，介绍自己用 Grok 5 操作 Blender 的体验
+
+**动手试试**　用同一个机位分别输出线框、纯色着色和最终灯光画面
+
+<a id="post-2138900396139856233"></a>
+
+### 用代码表现月面着陆
+
+[@XFreeze](https://x.com/XFreeze/status/2138900396139856233) · 帖子记录 · 2027-01-01
+
+作者在火星主题之后又尝试了月面着陆，称这一整段画面用代码完成
+
+**动手试试**　让一个几何体缓慢下降，检查它和影子是否在触地时恰好重合
+
+<a id="post-2138896667256762606"></a>
+
+### 从自行车到黑洞
+
+[@abhinavflac](https://x.com/abhinavflac/status/2138896667256762606) · 帖子记录 · 2027-01-01
+
+作者把骑车的鹈鹕拍成短片，特别提到约第二十六秒出现的黑洞场景
+
+**动手试试**　用车轮的圆周运动衔接下一个场景，静音检查转场是否自然
+
+<a id="post-2138928681829781590"></a>
+
+### 根据音轨安排画面节奏
+
+[@tetsuoai](https://x.com/tetsuoai/status/2138928681829781590) · 帖子记录 · 2027-01-01
+
+作者说自己提供了一首歌和几个自写的工具，只补充少量指令就得到这段画面
+
+**动手试试**　用四个时间标记安排切镜，比较两个静音版本的节奏
+
+<a id="post-2138908091106140367"></a>
+
+### 新年问候动画
+
+[@larsencc](https://x.com/larsencc/status/2138908091106140367) · 帖子记录 · 2027-01-01
+
+作者发布了一段署名使用 Grok 5 的新年动画，没有展开制作过程
+
+**动手试试**　让一段问候语循环播放，对照首尾衔接处每个字的位置
+
+<a id="post-2138964970943455716"></a>
+
+### 老鼠视角的 Blender 短片
+
+[@Octoberry](https://x.com/Octoberry/status/2138964970943455716) · 帖子记录 · 2027-01-01
+
+作者称用 Blender 制作了三十秒的低机位动画，并在 RTX 3090 上使用 Eevee 渲染
+
+**动手试试**　让相机以两种高度走过同一条路线，对比画面中的速度感
+
 <a id="games"></a>
 
 ## 游戏
@@ -346,8 +429,6 @@ Matthew Berman 分享了一个刻意追求浮夸效果的短片实验
 作者说这款街机赛车反复试跑过，方向手感、画面和声音都经过调整
 
 **动手试试**　保存一组转向输入，用三档抓地力回放同一个弯道
-
-相关 Skill · [Smash Title](https://skillry.dev/zh/skills/bs-heading-smash-title?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=zh_case_race)
 
 <a id="post-2138738992590041482"></a>
 
@@ -393,7 +474,7 @@ Matthew Berman 分享了一个刻意追求浮夸效果的短片实验
 
 ### 海岸赛道的天气变化
 
-[@XFreeze](https://x.com/XFreeze/status/2138748429023252884) · 展示帖 · 2027-01-01
+[@XFreeze](https://x.com/XFreeze/status/2138748429023252884) · [相同画面](#post-2138746628949639177) · 2027-01-01
 
 展示帖介绍了带天气和昼夜变化的海岸赛车演示，未列出制作者
 
@@ -473,7 +554,7 @@ Alex Finn 分享了一次尝试重做童年动作游戏的体验，没有受控�
 
 ### 城市巨兽演示片段
 
-[@vishalsingh2972](https://x.com/vishalsingh2972/status/2138780582855467465) · 展示帖 · 2027-01-01
+[@vishalsingh2972](https://x.com/vishalsingh2972/status/2138780582855467465) · [媒体来源](https://x.com/larsencc/status/2138767090106466317) · 2027-01-01
 
 展示帖放出纽约场景的游戏片段，现有记录无法确认是否有可玩版本
 
@@ -493,7 +574,7 @@ Alex Finn 分享了一次尝试重做童年动作游戏的体验，没有受控�
 
 ### 没有模型标识的坦克对战
 
-[@GuchuanChen](https://x.com/GuchuanChen/status/2138573624848355564) · 模型存疑 · 2026-12-31
+[@GuchuanChen](https://x.com/GuchuanChen/status/2138573624848355564) · 模型或归属存疑 · 2026-12-31
 
 帖子提到短时获得权限并测试坦克对战，没有明确写出所用模型
 
@@ -523,11 +604,171 @@ Alex Finn 分享了一次尝试重做童年动作游戏的体验，没有受控�
 
 ### 把掌机世界搬进三维空间
 
-[@rdoar4](https://x.com/rdoar4/status/2138816470952112132) · 帖子记录 · 2027-01-01
+@rdoar4 · 原帖已失效 · 帖子记录 · 2027-01-01
 
 发帖人说花一天时间把童年掌机游戏做成了三维项目
 
 **动手试试**　自画一张小型格子地图，挤出立体地形后检查路径连通性
+
+<a id="post-2138860115940057401"></a>
+
+### 在浏览器里探索开放世界
+
+[@ashen_one](https://x.com/ashen_one/status/2138860115940057401) · 帖子记录 · 2027-01-01
+
+作者称约二十分钟就搭出了能在浏览器里游玩的宝可梦世界，并展示了一段试玩
+
+**动手试试**　连接两张自制地图，检查角色跨过边界后是否保留背包物品
+
+<a id="post-2138747878101426477"></a>
+
+### 穿行新加坡的街头赛车
+
+[@agrimsingh](https://x.com/agrimsingh/status/2138747878101426477) · 帖子记录 · 2027-01-01
+
+作者把新加坡街道做成街机赛道，同时观察城市场景细节和驾驶体验
+
+**动手试试**　用三种速度驶过同一个弯道，记录何时能看见下一个路口
+
+<a id="post-2138854148850290987"></a>
+
+### 用解谜模拟模型训练
+
+[@Baconbrix](https://x.com/Baconbrix/status/2138854148850290987) · 帖子记录 · 2027-01-01
+
+玩家在沙盒中解谜，游戏里的评估系统会根据解法给出反馈
+
+**动手试试**　为一道谜题设计两种解法，验证评分规则能否识别两者
+
+<a id="post-2138825220177723426"></a>
+
+### 直播中的射击游戏
+
+[@topgamerely](https://x.com/topgamerely/status/2138825220177723426) · 直播转述 · 2027-01-01
+
+观众转述主播试玩射击游戏的过程，画面中有电脑对手和连续击倒
+
+**动手试试**　记录两次命中的间隔，测试连击判定的时间边界
+
+<a id="post-2138856818847715838"></a>
+
+### 使用外部模型的太空射击游戏
+
+[@ashen_one](https://x.com/ashen_one/status/2138856818847715838) · 帖子记录 · 2027-01-01
+
+作者展示快速搭建的太空射击游戏，并明确说明三维素材来自 Meshy
+
+**动手试试**　把占位几何体换成已授权模型，检查碰撞范围是否仍然贴合
+
+<a id="post-2138839076749123749"></a>
+
+### 直播里的多人赛车
+
+[@starzystars](https://x.com/starzystars/status/2138839076749123749) · 直播转述 · 2027-01-01
+
+观众称主播在 poteto 协助下完成了多人赛车演示
+
+**动手试试**　同时打开两个客户端，对照它们看到的冲线顺序
+
+<a id="post-2138855268016660516"></a>
+
+### 重做父子一起玩过的飞行游戏
+
+[@Texas_Twins_Dad](https://x.com/Texas_Twins_Dad/status/2138855268016660516) · 帖子记录 · 2027-01-01
+
+一位父亲说他想重现以前和儿子一起做的喷气机游戏，展示了未经打磨的首版
+
+**动手试试**　操纵飞机连续穿过三道门，记录转向时有几次输入未生效
+
+<a id="post-2138834840602480692"></a>
+
+### 直播中的合成与航海
+
+[@topgamerely](https://x.com/topgamerely/status/2138834840602480692) · 直播转述 · 2027-01-01
+
+观众转述主播体验多人游戏原型中的物品合成、航海和技能树
+
+**动手试试**　让两个系统共用一种资源，检查消耗后两处显示是否同步
+
+<a id="post-2138876144242049123"></a>
+
+### 游戏关卡里的第一段实录
+
+[@hsprafrique](https://x.com/hsprafrique/status/2138876144242049123) · 帖子记录 · 2027-01-01
+
+作者展示游戏关卡内的画面，称渲染耗时不到三十分钟
+
+**动手试试**　做一段短距离漫游，分开记录场景生成和渲染用时
+
+<a id="post-2138874451101982776"></a>
+
+### 从动画片段到可玩操作
+
+[@ashen_one](https://x.com/ashen_one/status/2138874451101982776) · 帖子记录 · 2027-01-01
+
+作者说把一段动画交给 Grok 5 后，约四十分钟得到了可以操作的浏览器游戏
+
+**动手试试**　拍一段自己的跳跃动作，对照可玩版本的起跳帧和落地帧
+
+<a id="post-2138834190275891216"></a>
+
+### 分工搭建地牢冒险游戏
+
+[@RamenSnipez](https://x.com/RamenSnipez/status/2138834190275891216) · 帖子记录 · 2027-01-01
+
+开发者说自己把世界生成和战斗物理等工作交给不同的 Grok 智能体
+
+**动手试试**　让两个模块读取同一张地图，核对墙体和碰撞边界是否重合
+
+<a id="post-2138774173371826484"></a>
+
+### 把老策略游戏搬到浏览器
+
+[@wonkyumlee](https://x.com/wonkyumlee/status/2138774173371826484) · 帖子记录 · 2027-01-01
+
+作者介绍《三国志五》的浏览器移植版本，称内容完整保留，界面经过简化
+
+**动手试试**　切换回合制原型的屏幕尺寸，检查可用操作是否齐全
+
+<a id="post-2138896995192619353"></a>
+
+### 浏览器里的高帧率竞技场
+
+[@robinebers](https://x.com/robinebers/status/2138896995192619353) · 帖子记录 · 2027-01-01
+
+作者展示基于《雷神之锤三》的浏览器实验，称在自己的 M5 Max 上达到每秒一百二十帧
+
+**动手试试**　让镜头两次走过相同路线，比较最慢几帧的耗时
+
+<a id="post-2138945421737398624"></a>
+
+### 虚幻引擎里的快节奏战斗
+
+[@tetsuoai](https://x.com/tetsuoai/status/2138945421737398624) · 帖子记录 · 2027-01-01
+
+作者说自己先选定场景，再用简短反馈推进虚幻引擎里的动作游戏原型
+
+**动手试试**　对比两种攻击节奏，记录玩家多久能重新控制角色
+
+<a id="post-2138948832776049075"></a>
+
+### 装进单个 HTML 文件的开放世界
+
+[@chetaslua](https://x.com/chetaslua/status/2138948832776049075) · 帖子记录 · 2027-01-01
+
+作者称这款宝可梦原型只有一个约 9.7 MB 的 HTML 文件，没有使用 Three.js 或单独的游戏引擎
+
+**动手试试**　把一张自制地图打包成单个文件，断网后检查是否可以打开
+
+<a id="post-2138955308810879108"></a>
+
+### 贴着地板开玩具车
+
+[@notjazii](https://x.com/notjazii/status/2138955308810879108) · 帖子记录 · 2027-01-01
+
+作者说自己把玩具车穿过住宅的第一人称旅程做成了浏览器游戏，并附上试玩入口
+
+**动手试试**　让玩具车从椅子模型下驶过，检查相机是否穿过椅面
 
 <a id="spaces"></a>
 
@@ -542,8 +783,6 @@ Alex Finn 分享了一次尝试重做童年动作游戏的体验，没有受控�
 JasonBud 称这座可漫游的城市有地铁入口和室内空间，连脚手架也参照了施工许可
 
 **动手试试**　先给一个路口的四栋楼分配地址，测试从人行道进门时会不会穿墙
-
-相关 Skill · [Scroll Journey Website](https://skillry.dev/zh/skills/bs-scroll-journey-website?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=zh_case_walk)
 
 <a id="post-2138740206299681126"></a>
 
@@ -585,8 +824,6 @@ JasonBud 称这座可漫游的城市有地铁入口和室内空间，连脚手�
 
 **动手试试**　画出三个带时间戳的样本位置，标出插值路段
 
-相关 Skill · [Starlit Deck](https://skillry.dev/zh/skills/bs-starlit-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=zh_case_orbit)
-
 <a id="post-2138756600773189946"></a>
 
 ### 回复里的龙模型
@@ -601,7 +838,7 @@ JasonBud 称这座可漫游的城市有地铁入口和室内空间，连脚手�
 
 ### 用三维模型规划公寓
 
-[@fredrikalindh](https://x.com/fredrikalindh/status/2138771866114203885) · 个人观点 · 2027-01-01
+[@fredrikalindh](https://x.com/fredrikalindh/status/2138771866114203885) · 模型或归属存疑 · 2027-01-01
 
 办公室项目的延伸讨论提出把同一思路用于公寓布局
 
@@ -621,7 +858,7 @@ JasonBud 称这座可漫游的城市有地铁入口和室内空间，连脚手�
 
 ### 沙虫模型
 
-[@fredrikalindh](https://x.com/fredrikalindh/status/2138773022118969383) · 帖子记录 · 2027-01-01
+[@fredrikalindh](https://x.com/fredrikalindh/status/2138773022118969383) · 模型或归属存疑 · 2027-01-01
 
 回复仅把沙虫的制作归给助手，其余场景不在声明范围内
 
@@ -637,6 +874,26 @@ JasonBud 称这座可漫游的城市有地铁入口和室内空间，连脚手�
 
 **动手试试**　对齐地平线与两个消失点，再移动镜头检查原图看不到的区域
 
+<a id="post-2138778508524458187"></a>
+
+### 自由发挥的 Three.js 场景
+
+[@psyfurkan](https://x.com/psyfurkan/status/2138778508524458187) · 帖子记录 · 2027-01-01
+
+土耳其语原帖说作者只要求给自己一个惊喜，约十五分钟后得到一个 Three.js 场景
+
+**动手试试**　给同一场景设置两套布光，比较视线最先落在哪里
+
+<a id="post-2138954960347783619"></a>
+
+### 水上飞机与尾部飞溅的水花
+
+[@Haleeeemahh](https://x.com/Haleeeemahh/status/2138954960347783619) · 展示帖 · 2027-01-01
+
+帖子展示水上飞机的飞行和水花效果，声称引擎与效果来自 Grok 5，没有注明原开发者
+
+**动手试试**　逐帧检查模型离开水面后，水花从哪一帧开始停止产生
+
 <a id="science"></a>
 
 ## 工程实验
@@ -650,8 +907,6 @@ JasonBud 称这座可漫游的城市有地铁入口和室内空间，连脚手�
 作者说先为同轴擒纵机构做基准仿真，再对照多种方案，最后做了放大模型
 
 **动手试试**　画出一次走时的关键位置，逐步标注齿轮与拨杆的接触点
-
-相关 Skill · [Technical-Drawing Launch Promo](https://skillry.dev/zh/skills/bs-hyperframes-technical-drawing-promo?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=zh_case_watch)
 
 <a id="post-2138744683199185180"></a>
 
@@ -667,7 +922,7 @@ JasonBud 称这座可漫游的城市有地铁入口和室内空间，连脚手�
 
 ### 从芯片推近到硅原子
 
-[@sonuv_dev](https://x.com/sonuv_dev/status/2138809885504774353) · 展示帖 · 2027-01-01
+[@sonuv_dev](https://x.com/sonuv_dev/status/2138809885504774353) · 仅静帧 · 2027-01-01
 
 展示帖介绍了一段从整颗 GPU 一路推进到原子尺度的可视化
 
@@ -712,6 +967,16 @@ JasonBud 称这座可漫游的城市有地铁入口和室内空间，连脚手�
 工程师说为一项持续多天的实验另设了一组独立对照
 
 **动手试试**　列出固定变量，给每组对照标明基准
+
+<a id="post-2138899686744302071"></a>
+
+### 从录像估计推力方向
+
+[@yunta_tsai](https://x.com/yunta_tsai/status/2138899686744302071) · 帖子记录 · 2027-01-01
+
+工程师介绍如何利用录像估计推力方向并展示它随时间的变化
+
+**动手试试**　在模拟视频里跟踪一支转动的箭头，把估计值与已知角度对照
 
 <a id="tools"></a>
 
@@ -787,6 +1052,36 @@ Jon 说在其他助手参与开发数周后，这次复查又发现了重复逻�
 
 **动手试试**　用模拟计划检查缺失输入与输出路径冲突，保持执行关闭
 
+<a id="post-2138759166739243346"></a>
+
+### 欢迎页里的液态玻璃
+
+[@jaimintf](https://x.com/jaimintf/status/2138759166739243346) · 帖子记录 · 2027-01-01
+
+作者用同一个需求对比多款模型的欢迎页，尤其喜欢 Grok 5 版本的玻璃形变
+
+**动手试试**　在网格上拖动透镜，松手后检查线条能否回到原位
+
+<a id="post-2138742168701595938"></a>
+
+### 在多个任务之间搭游戏引擎
+
+[@Tyriar](https://x.com/Tyriar/status/2138742168701595938) · 帖子记录 · 2027-01-01
+
+作者说自己在多个项目之间切换，用两天的零散时间从头搭建游戏引擎
+
+**动手试试**　保存一个小场景，重启后核对相机和物体的位置
+
+<a id="post-2138889874069733485"></a>
+
+### 一张截图里的博客改版
+
+[@koomai](https://x.com/koomai/status/2138889874069733485) · 帖子记录 · 2027-01-01
+
+作者贴出一张交给 Grok 5 改版后的博客截图，没有展示实际交互
+
+**动手试试**　在同一版式放入长标题和短标题，检查手机宽度下的换行
+
 <a id="reviews"></a>
 
 ## 对照评测
@@ -851,8 +1146,6 @@ Davis 比较了单线程和多智能体流程在三维细节与耗时上的差�
 
 **动手试试**　锁定视口和输出格式，分别评估版式与准确性
 
-相关 Skill · [KPI Quad Strip](https://skillry.dev/zh/skills/bs-motion-clean-kpi-quad-strip?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=zh_case_compare)
-
 <a id="post-2138796831551504490"></a>
 
 ### 用大型合并请求测试
@@ -862,3 +1155,13 @@ Davis 比较了单线程和多智能体流程在三维细节与耗时上的差�
 作者拿 Hermes 智能体的一次大型变更当作个人评测，并讨论了上下文限制
 
 **动手试试**　要求画出一次变更的依赖图，再对照真实导入关系
+
+<a id="post-2138817708179558556"></a>
+
+### 对照拉力赛录像重建场景
+
+[@erikqu_](https://x.com/erikqu_/status/2138817708179558556) · 帖子记录 · 2027-01-01
+
+团队把 GPT-Ada 的公开演示片段作为参考，给 Grok 5 五小时重建场景，随后发布参考片段和自己的结果
+
+**动手试试**　选取自己行车录像中的三个地标，在相同时间点对照它们在屏幕上的位置

@@ -17,3 +17,9 @@ node scripts/build.mjs --check
 Review all three rendered editions and their links. Only link to live destinations. The checks cover formatting, timestamps, unique IDs, anchors, attribution parameters and generated file drift. They cannot confirm that a post remains accessible or verify an author’s claims
 
 No license to third-party posts or media is granted by this collection
+
+## Review source availability
+
+Keep [the review](./data/source-review.json) alongside the catalog. Recheck the post in X before changing availability. An unavailable post keeps its historical anchor and loses its outbound link. Count attachments from the post itself and keep quoted posts separate. Record every video or animated GIF reference, including duplicates. Every item in the current sameMedia list has one attachment. For a post with both unique and repeated clips, review the individual clips before updating the count
+
+Use sameMedia to point to the earlier credited source, contextOnly for ambiguous versions or reaction GIFs, stillOnly for a recording too short to demonstrate motion and origin for a separately verified media credit. Keep the full set of source records in this repository and maintain the ordered originalMedia list for the Skillry gallery. Exclude secondhand reports and uncertain sources from that list. Record any comparison clips that belong to another model under referenceVideos, keyed by post ID and attachment ID. For example, the rally comparison has two videos, but only the second is a Grok 5 result. The gallery counts clips separately and groups still images from the same post. Reviewing a post grants no rights to redistribute it

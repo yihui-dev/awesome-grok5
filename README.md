@@ -2,11 +2,19 @@
 
 # Awesome Grok 5
 
-**79 posts by 58 accounts · A field guide to code, games and moving images**
+**111 posts by 81 accounts · A field guide to code, games and moving images**
+
+[110 source posts retrieved · 85 with direct video or GIF attachments · Gallery selection of 67 clips and 10 photo posts](./data/source-review.json)
 
 ![Original illustrations of a city, a flow of grains and a film camera](./artwork/cover.svg)
 
 How do you check whether a virtual street is walkable, a grain of sand represents a real event or a shutter actually blocks the light? Pick a study below, visit the source and try one small test
+
+## New in this update
+
+- [Liquid glass on a welcome screen](#post-2138759166739243346) · The designer compares welcome screens made from the same brief and prefers the glass motion in the Grok 5 version
+- [Rally footage as a 3D reference](#post-2138817708179558556) · The team gave Grok 5 public GPT-Ada demo clips as references and posted the reference and their result after a five-hour exercise
+- [A rat’s-eye view in Blender](#post-2138964970943455716) · Octoberry reports making a thirty-second low-angle animation in Blender and rendering it with Eevee on an RTX 3090
 
 ## Start with three studies
 
@@ -18,22 +26,9 @@ How do you check whether a virtual street is walkable, a grain of sand represent
 >
 > Handles credit the posting accounts. Linked media belongs to its respective owners. The illustrations and exercises are original editorial work by Skillry. They are not screenshots or creator prompts
 
-## Try these Skillry Skills
-
-We paired each case with a Skill for a new exercise. These suggestions do not describe the original creator’s workflow
-
-| Case | Skill | Your next experiment |
-|:--|:--|:--|
-| [A walk through Manhattan](#post-2138740997534212226) | [Scroll Journey Website](https://skillry.dev/skills/bs-scroll-journey-website?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=en_picks_walk) | Turn three street photos into a scrolling walk from a subway exit to a storefront |
-| [Token traffic as falling sand](#post-2138758428969615707) | [One Dot Brand Story](https://skillry.dev/skills/bs-one-dot-brand-story?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=en_picks_dots) | Start with one dot, count up to a milestone and bring the dots back into your logo |
-| [Grand Detour in the browser](#post-2138746628949639177) | [Smash Title](https://skillry.dev/skills/bs-heading-smash-title?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=en_picks_race) | Cut from your race introduction to the track name on black just before the start |
-| [A watch escapement study](#post-2138762897509716000) | [Technical-Drawing Launch Promo](https://skillry.dev/skills/bs-hyperframes-technical-drawing-promo?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=en_picks_watch) | Use drafting lines to label the escape wheel and anchor in a watch mechanism |
-| [A Roadster in orbit](#post-2138800478729457759) | [Starlit Deck](https://skillry.dev/skills/bs-starlit-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=en_picks_orbit) | Explain an orbit in three slides covering launch, trajectory and current position |
-| [Eight visual tasks](#post-2138750715749421178) | [KPI Quad Strip](https://skillry.dev/skills/bs-motion-clean-kpi-quad-strip?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=en_picks_compare) | Time four visual tasks and show how much of the total each one took |
-
 ## Browse by topic
 
-[Motion and sound · 27](#motion)　[Games · 21](#games)　[3D worlds · 10](#spaces)　[Engineering · 7](#science)　[Developer tools · 7](#tools)　[Comparisons · 7](#reviews)
+[Motion and sound · 36](#motion)　[Games · 37](#games)　[3D worlds · 12](#spaces)　[Engineering · 8](#science)　[Developer tools · 10](#tools)　[Comparisons · 8](#reviews)
 
 [Data](./data/cases.json) · [Contributing](./CONTRIBUTING.md)
 
@@ -91,8 +86,6 @@ Rauch describes a WebGL view of gateway traffic where grains fall into bins and 
 
 **Try this**　Replay synthetic counts into eight bins and pause after 100 events to check that every grain is accounted for
 
-Related Skill · [One Dot Brand Story](https://skillry.dev/skills/bs-one-dot-brand-story?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=en_case_dots)
-
 <a id="post-2138804479114039735"></a>
 
 ### Revisiting a cinematic clip
@@ -117,7 +110,7 @@ The author describes playing a shooter and requesting a highlight cut, with an e
 
 ### A clip attributed to code
 
-[@XFreeze](https://x.com/XFreeze/status/2138739444043903102) · Showcase · 2027-01-01
+[@XFreeze](https://x.com/XFreeze/status/2138739444043903102) · [Same footage](#post-2138737894349029794) · 2027-01-01
 
 The poster attributes the clip to code without identifying the original creator
 
@@ -157,7 +150,7 @@ The post credits a brief description for a 30-second clip without detailing the 
 
 ### A cycling pelican in Auto mode
 
-[@akokoi1](https://x.com/akokoi1/status/2138479633058480383) · Model unconfirmed · 2026-12-31
+[@akokoi1](https://x.com/akokoi1/status/2138479633058480383) · Model or attribution unclear · 2026-12-31
 
 The author selected Auto in Grok Build and inferred a model change from the animation
 
@@ -197,7 +190,7 @@ Matthew Berman shares a clip made in response to a deliberately over-the-top vid
 
 ### An SVG bicycle test
 
-[@leo114119](https://x.com/leo114119/status/2138463606815727797) · Model unconfirmed · 2026-12-31
+[@leo114119](https://x.com/leo114119/status/2138463606815727797) · Model or attribution unclear · 2026-12-31
 
 The poster suspects a silent model switch during a Grok 4.7 session with a cycling pelican
 
@@ -267,7 +260,7 @@ A reply credits the model with horses, their armor and the animation
 
 ### A custom engine and an edit
 
-[@BananaXooee](https://x.com/BananaXooee/status/2138807670035636271) · Post report · 2027-01-01
+[@BananaXooee](https://x.com/BananaXooee/status/2138807670035636271) · [Same footage](#post-2138743424945881331) · 2027-01-01
 
 The author attributes both the renderer and the sequence edit to the same assistant
 
@@ -277,7 +270,7 @@ The author attributes both the renderer and the sequence edit to the same assist
 
 ### A fully coded video claim
 
-[@siennasianchen](https://x.com/siennasianchen/status/2138774546580947356) · Post report · 2027-01-01
+[@siennasianchen](https://x.com/siennasianchen/status/2138774546580947356) · Model or attribution unclear · 2027-01-01
 
 The post attributes the entire clip to code but the notes give no implementation details
 
@@ -313,6 +306,96 @@ The creator describes a local Spine2D workflow separating eyes, hair and face in
 
 **Try this**　Use your own drawing, rotate the head slightly and inspect the layer edges for holes
 
+<a id="post-2138868319323070653"></a>
+
+### A street on Mars
+
+[@XFreeze](https://x.com/XFreeze/status/2138868319323070653) · Showcase · 2027-01-01
+
+XFreeze shares a Mars landing seen from a city street without identifying the original maker or the rendering process
+
+**Try this**　Block out a distant landing and keep it visible between two moving foreground objects
+
+<a id="post-2138861486630130004"></a>
+
+### A cycling pelican in Blender
+
+[@chetaslua](https://x.com/chetaslua/status/2138861486630130004) · Post report · 2027-01-01
+
+The creator revisited a flat animation test in Blender and says the bird and bicycle were built with code
+
+**Try this**　Scrub one pedal revolution and check for gaps between the feet and pedals
+
+<a id="post-2138895852655513679"></a>
+
+### Eighteen ways to introduce a model
+
+[@anabology](https://x.com/anabology/status/2138895852655513679) · Post report · 2027-01-01
+
+Anabology shares a compilation of eighteen short introductions from a first day of motion design tests
+
+**Try this**　Keep one line of copy and try three entrances with different timing
+
+<a id="post-2138822703817896148"></a>
+
+### A Blender scene and its making of
+
+[@shahahmed](https://x.com/shahahmed/status/2138822703817896148) · Post report · 2027-01-01
+
+Shah Ahmed pairs a still with a behind-the-scenes video and credits Grok 5 for the Blender workflow
+
+**Try this**　Render the same camera angle as wireframe, flat shading and final lighting
+
+<a id="post-2138900396139856233"></a>
+
+### A lunar landing in code
+
+[@XFreeze](https://x.com/XFreeze/status/2138900396139856233) · Post report · 2027-01-01
+
+XFreeze follows an earlier Mars post with a lunar landing and says the whole sequence was made with code
+
+**Try this**　Animate a descending shape and check the shadow closes the gap exactly at touchdown
+
+<a id="post-2138896667256762606"></a>
+
+### From bicycle to black hole
+
+[@abhinavflac](https://x.com/abhinavflac/status/2138896667256762606) · Post report · 2027-01-01
+
+The author presents a cycling pelican as a short film and points to a black hole scene around the twenty-sixth second
+
+**Try this**　Match the circular motion of a wheel to a second scene and check the cut without sound
+
+<a id="post-2138928681829781590"></a>
+
+### Visual timing from a soundtrack
+
+[@tetsuoai](https://x.com/tetsuoai/status/2138928681829781590) · Post report · 2027-01-01
+
+The creator reports supplying a song and custom skills with few other instructions to produce the visuals
+
+**Try this**　Use four timestamp markers to plan cuts and compare two silent edits
+
+<a id="post-2138908091106140367"></a>
+
+### A New Year animation
+
+[@larsencc](https://x.com/larsencc/status/2138908091106140367) · Post report · 2027-01-01
+
+Larsen shares an animated New Year greeting credited to Grok 5 with few details on how it was made
+
+**Try this**　Loop a short greeting and compare the position of each letter across the seam
+
+<a id="post-2138964970943455716"></a>
+
+### A rat’s-eye view in Blender
+
+[@Octoberry](https://x.com/Octoberry/status/2138964970943455716) · Post report · 2027-01-01
+
+Octoberry reports making a thirty-second low-angle animation in Blender and rendering it with Eevee on an RTX 3090
+
+**Try this**　Move a camera along the same path at two heights and compare the apparent speed
+
 <a id="games"></a>
 
 ## Games
@@ -346,8 +429,6 @@ The creator says they set the starting conditions for an agent team to build a c
 The account describes repeated playtests to tune steering, visuals and sound in an arcade racer
 
 **Try this**　Save one steering trace and replay it against three grip settings
-
-Related Skill · [Smash Title](https://skillry.dev/skills/bs-heading-smash-title?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=en_case_race)
 
 <a id="post-2138738992590041482"></a>
 
@@ -393,7 +474,7 @@ The creator describes about 90 messages guiding card art, a trailer and typograp
 
 ### A coastal track in changing weather
 
-[@XFreeze](https://x.com/XFreeze/status/2138748429023252884) · Showcase · 2027-01-01
+[@XFreeze](https://x.com/XFreeze/status/2138748429023252884) · [Same footage](#post-2138746628949639177) · 2027-01-01
 
 A showcase credits a racing demo with weather and day cycles, but leaves the builder unnamed
 
@@ -473,7 +554,7 @@ The account describes a Three.js action level with falling fixtures and breakabl
 
 ### A city monster demo clip
 
-[@vishalsingh2972](https://x.com/vishalsingh2972/status/2138780582855467465) · Showcase · 2027-01-01
+[@vishalsingh2972](https://x.com/vishalsingh2972/status/2138780582855467465) · [Media source](https://x.com/larsencc/status/2138767090106466317) · 2027-01-01
 
 A showcase presents a New York game clip without establishing that a playable build is available
 
@@ -493,7 +574,7 @@ The author describes a game for friends with a narrated trailer made in the same
 
 ### A tank match with no model label
 
-[@GuchuanChen](https://x.com/GuchuanChen/status/2138573624848355564) · Model unconfirmed · 2026-12-31
+[@GuchuanChen](https://x.com/GuchuanChen/status/2138573624848355564) · Model or attribution unclear · 2026-12-31
 
 The post describes temporary access and a tank test without explicitly naming the model used
 
@@ -523,11 +604,171 @@ The post describes a desert strategy prototype with resource collection and cont
 
 ### A handheld world in 3D
 
-[@rdoar4](https://x.com/rdoar4/status/2138816470952112132) · Post report · 2027-01-01
+@rdoar4 · Original unavailable · Post report · 2027-01-01
 
 The poster describes translating a childhood handheld game into a 3D project in a day
 
 **Try this**　Invent a tiny tile map and check that its paths still connect after extrusion
+
+<a id="post-2138860115940057401"></a>
+
+### Exploring a browser world
+
+[@ashen_one](https://x.com/ashen_one/status/2138860115940057401) · Post report · 2027-01-01
+
+The author reports building a playable Pokémon world in about twenty minutes and shares a browser walkthrough
+
+**Try this**　Connect two original maps and check that the character keeps its inventory when crossing the boundary
+
+<a id="post-2138747878101426477"></a>
+
+### Racing through Singapore
+
+[@agrimsingh](https://x.com/agrimsingh/status/2138747878101426477) · Post report · 2027-01-01
+
+Agrim Singh used Singapore as the setting for an arcade racer to test city detail and game design together
+
+**Try this**　Drive the same bend at three speeds and note when the next turn becomes visible
+
+<a id="post-2138854148850290987"></a>
+
+### Training a model by solving puzzles
+
+[@Baconbrix](https://x.com/Baconbrix/status/2138854148850290987) · Post report · 2027-01-01
+
+The player solves sandbox puzzles and receives feedback from an evaluation system inside the game
+
+**Try this**　Design one puzzle with two solutions and check that the scoring rule accepts both
+
+<a id="post-2138825220177723426"></a>
+
+### A shooter on stream
+
+[@topgamerely](https://x.com/topgamerely/status/2138825220177723426) · Stream recap · 2027-01-01
+
+A viewer highlights a streamer testing a shooter with computer-controlled opponents and a double elimination
+
+**Try this**　Record the time between two hits and test both sides of the scoring threshold
+
+<a id="post-2138856818847715838"></a>
+
+### Space combat with external assets
+
+[@ashen_one](https://x.com/ashen_one/status/2138856818847715838) · Post report · 2027-01-01
+
+The author reports a short space shooter build and explicitly credits Meshy for the 3D assets
+
+**Try this**　Swap a placeholder for a licensed model and check whether the hitbox still fits
+
+<a id="post-2138839076749123749"></a>
+
+### A multiplayer race on stream
+
+[@starzystars](https://x.com/starzystars/status/2138839076749123749) · Stream recap · 2027-01-01
+
+A viewer credits a multiplayer racing demo to a streamer working with help from poteto
+
+**Try this**　Run two clients and compare the order in which they see cars cross the finish line
+
+<a id="post-2138855268016660516"></a>
+
+### Revisiting a family jet game
+
+[@Texas_Twins_Dad](https://x.com/Texas_Twins_Dad/status/2138855268016660516) · Post report · 2027-01-01
+
+A father describes asking for a 3D version of a jet game he once made with his son and sharing the first attempt
+
+**Try this**　Fly through three gates and count missed inputs while turning
+
+<a id="post-2138834840602480692"></a>
+
+### Crafting and sailing on stream
+
+[@topgamerely](https://x.com/topgamerely/status/2138834840602480692) · Stream recap · 2027-01-01
+
+A viewer describes a streamer exploring crafting, sailing and a skill tree in a multiplayer prototype
+
+**Try this**　Use one resource in two systems and check that spending it updates both views
+
+<a id="post-2138876144242049123"></a>
+
+### A first look at a game level
+
+[@hsprafrique](https://x.com/hsprafrique/status/2138876144242049123) · Post report · 2027-01-01
+
+The creator shares a level walkthrough and reports less than thirty minutes of rendering time
+
+**Try this**　Time scene generation and rendering separately for one short walkthrough
+
+<a id="post-2138874451101982776"></a>
+
+### Turning an animation into controls
+
+[@ashen_one](https://x.com/ashen_one/status/2138874451101982776) · Post report · 2027-01-01
+
+The author supplied an animated MP4 and reports turning its action into a browser game in about forty minutes
+
+**Try this**　Film an original jump and compare its takeoff and landing frames with a playable version
+
+<a id="post-2138834190275891216"></a>
+
+### Dividing up a dungeon crawler
+
+[@RamenSnipez](https://x.com/RamenSnipez/status/2138834190275891216) · Post report · 2027-01-01
+
+The developer describes splitting world generation and combat physics across several Grok agents
+
+**Try this**　Give two modules the same map and check that their walls and collision boundaries agree
+
+<a id="post-2138774173371826484"></a>
+
+### A strategy game in the browser
+
+[@wonkyumlee](https://x.com/wonkyumlee/status/2138774173371826484) · Post report · 2027-01-01
+
+The poster describes a browser port of Romance of the Three Kingdoms V and claims it preserves the original content
+
+**Try this**　Move a turn-based prototype between screen sizes and check that no actions disappear
+
+<a id="post-2138896995192619353"></a>
+
+### A browser arena at high frame rates
+
+[@robinebers](https://x.com/robinebers/status/2138896995192619353) · Post report · 2027-01-01
+
+The author reports 120 frames per second on an M5 Max in a browser experiment based on Quake III
+
+**Try this**　Measure frame times along the same camera path twice and compare the slowest frames
+
+<a id="post-2138945421737398624"></a>
+
+### Fast combat in Unreal Engine
+
+[@tetsuoai](https://x.com/tetsuoai/status/2138945421737398624) · Post report · 2027-01-01
+
+The author describes choosing a setting and steering an Unreal Engine action prototype with short replies
+
+**Try this**　Compare two attack timings and record how quickly the player regains control
+
+<a id="post-2138948832776049075"></a>
+
+### An open world in a single HTML file
+
+[@chetaslua](https://x.com/chetaslua/status/2138948832776049075) · Post report · 2027-01-01
+
+Chetas describes a 9.7 MB Pokémon prototype packaged in one HTML file without Three.js or a separate game engine
+
+**Try this**　Package an original map in one file and test whether it opens with the network disconnected
+
+<a id="post-2138955308810879108"></a>
+
+### A toy car at floor level
+
+[@notjazii](https://x.com/notjazii/status/2138955308810879108) · Post report · 2027-01-01
+
+The creator describes turning a first-person ride through a home into a playable browser game and links to a demo
+
+**Try this**　Drive under a model chair and check the camera clears the seat without clipping
 
 <a id="spaces"></a>
 
@@ -542,8 +783,6 @@ The poster describes translating a childhood handheld game into a 3D project in 
 JasonBud describes a playable city with subway entrances, interiors and scaffolding tied to permits
 
 **Try this**　Block out a single intersection with four addresses and walk from a sidewalk through a doorway without clipping
-
-Related Skill · [Scroll Journey Website](https://skillry.dev/skills/bs-scroll-journey-website?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=en_case_walk)
 
 <a id="post-2138740206299681126"></a>
 
@@ -585,8 +824,6 @@ The post describes a 3D Starman tracker with a small game attached
 
 **Try this**　Plot three timestamped sample positions and label the interpolated sections
 
-Related Skill · [Starlit Deck](https://skillry.dev/skills/bs-starlit-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=en_case_orbit)
-
 <a id="post-2138756600773189946"></a>
 
 ### A dragon in a reply
@@ -601,7 +838,7 @@ A short reply shows a dragon attributed to Grok 5 with little detail about the p
 
 ### Planning an apartment in 3D
 
-[@fredrikalindh](https://x.com/fredrikalindh/status/2138771866114203885) · Opinion · 2027-01-01
+[@fredrikalindh](https://x.com/fredrikalindh/status/2138771866114203885) · Model or attribution unclear · 2027-01-01
 
 A follow-up to the office project proposes the same approach for interior planning
 
@@ -621,7 +858,7 @@ The developer reports a fast second pass on problematic models from an earlier w
 
 ### A sandworm model
 
-[@fredrikalindh](https://x.com/fredrikalindh/status/2138773022118969383) · Post report · 2027-01-01
+[@fredrikalindh](https://x.com/fredrikalindh/status/2138773022118969383) · Model or attribution unclear · 2027-01-01
 
 The reply attributes only the worm to the assistant, leaving the rest of the scene outside the claim
 
@@ -637,6 +874,26 @@ The creator describes using a generated image as art direction for a 3D reconstr
 
 **Try this**　Match a horizon and two vanishing points, then move the camera to reveal unseen areas
 
+<a id="post-2138778508524458187"></a>
+
+### An open brief in Three.js
+
+[@psyfurkan](https://x.com/psyfurkan/status/2138778508524458187) · Post report · 2027-01-01
+
+The Turkish post describes a deliberately open request and a Three.js scene returned in about fifteen minutes
+
+**Try this**　Try the same scene with two lighting setups and compare where the eye lands first
+
+<a id="post-2138954960347783619"></a>
+
+### A floatplane and a trail of spray
+
+[@Haleeeemahh](https://x.com/Haleeeemahh/status/2138954960347783619) · Showcase · 2027-01-01
+
+The account shares a floatplane demo and attributes its engine and effects to Grok 5 without naming the original developer
+
+**Try this**　Check the exact frame at which spray stops after a model leaves the water
+
 <a id="science"></a>
 
 ## Engineering
@@ -650,8 +907,6 @@ The creator describes using a generated image as art direction for a 3D reconstr
 The author describes a simulated baseline, design variants and a scaled model of a coaxial escapement
 
 **Try this**　Diagram one tick, marking which wheel contacts which lever at each step
-
-Related Skill · [Technical-Drawing Launch Promo](https://skillry.dev/skills/bs-hyperframes-technical-drawing-promo?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=en_case_watch)
 
 <a id="post-2138744683199185180"></a>
 
@@ -667,7 +922,7 @@ A shared demo traces light from lens to film through a rangefinder described as 
 
 ### From a chip to a silicon atom
 
-[@sonuv_dev](https://x.com/sonuv_dev/status/2138809885504774353) · Showcase · 2027-01-01
+[@sonuv_dev](https://x.com/sonuv_dev/status/2138809885504774353) · Still frame only · 2027-01-01
 
 A showcase describes a GPU explorer with a continuous zoom across several orders of magnitude
 
@@ -712,6 +967,16 @@ A post describes software that matches the edges of shuffled strips from a histo
 The engineer describes requesting an independent set of controls for a multi-day experiment
 
 **Try this**　List the variables held fixed and trace each proposed comparison to a baseline
+
+<a id="post-2138899686744302071"></a>
+
+### Reading thrust direction from footage
+
+[@yunta_tsai](https://x.com/yunta_tsai/status/2138899686744302071) · Post report · 2027-01-01
+
+The engineer describes using launch footage to estimate thrust direction and illustrate how it changes over time
+
+**Try this**　Track a moving arrow in a synthetic clip and compare your estimates with known angles
 
 <a id="tools"></a>
 
@@ -787,6 +1052,36 @@ The engineer describes asking a second assistant to cross-check three scheduled 
 
 **Try this**　Review a mock schedule for missing inputs or conflicting output paths and leave execution disabled
 
+<a id="post-2138759166739243346"></a>
+
+### Liquid glass on a welcome screen
+
+[@jaimintf](https://x.com/jaimintf/status/2138759166739243346) · Post report · 2027-01-01
+
+The designer compares welcome screens made from the same brief and prefers the glass motion in the Grok 5 version
+
+**Try this**　Drag a lens across a grid and check whether the lines return to their original positions
+
+<a id="post-2138742168701595938"></a>
+
+### Building a game engine between tasks
+
+[@Tyriar](https://x.com/Tyriar/status/2138742168701595938) · Post report · 2027-01-01
+
+Tyriar describes developing a game engine from scratch over two days of intermittent work alongside other projects
+
+**Try this**　Save a tiny scene and reload it after a restart to check camera and object positions
+
+<a id="post-2138889874069733485"></a>
+
+### A blog redesign in one image
+
+[@koomai](https://x.com/koomai/status/2138889874069733485) · Post report · 2027-01-01
+
+The blogger shares a screenshot of a redesign attributed to Grok 5 without a live interaction test
+
+**Try this**　Place a long title and a short title in the same layout and check both at phone width
+
 <a id="reviews"></a>
 
 ## Comparisons
@@ -851,8 +1146,6 @@ A comparison spans Blender, GLSL, a console interface and technical SVG drawings
 
 **Try this**　Freeze the viewport and output format, then score layout and accuracy independently
 
-Related Skill · [KPI Quad Strip](https://skillry.dev/skills/bs-motion-clean-kpi-quad-strip?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=en_case_compare)
-
 <a id="post-2138796831551504490"></a>
 
 ### A large pull request as a test
@@ -862,3 +1155,13 @@ Related Skill · [KPI Quad Strip](https://skillry.dev/skills/bs-motion-clean-kpi
 The reviewer uses a Hermes agent change as a personal benchmark and discusses context limits
 
 **Try this**　Ask for a dependency map of one change and compare it with the actual imports
+
+<a id="post-2138817708179558556"></a>
+
+### Rally footage as a 3D reference
+
+[@erikqu_](https://x.com/erikqu_/status/2138817708179558556) · Post report · 2027-01-01
+
+The team gave Grok 5 public GPT-Ada demo clips as references and posted the reference and their result after a five-hour exercise
+
+**Try this**　Match three landmarks in your own driving clip and measure their screen positions at the same timestamps
