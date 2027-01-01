@@ -1,0 +1,1740 @@
+[
+  {
+    "id": "2138741377047372157",
+    "author": "poteto",
+    "posted": "2027-01-01T04:57+08:00",
+    "topic": "tools",
+    "kind": "opinion",
+    "en": {
+      "title": "A daily coding switch",
+      "note": "After private trials, poteto describes moving both solo coding and agent teams to Grok",
+      "exercise": "Give two assistants the same small issue and count manual corrections"
+    },
+    "zh": {
+      "title": "换掉日常编程助手",
+      "note": "poteto 说她在自己的项目里试过之后，把日常开发和多智能体任务都换到了 Grok",
+      "exercise": "拿同一个小工单做对照，记录各自需要几次人工纠正"
+    },
+    "zh-tw": {
+      "title": "換掉日常程式設計助手",
+      "note": "poteto 說她在自己的專案里試過之後，把日常開發和多代理任務都換到了 Grok",
+      "exercise": "拿同一個小工單做對照，記錄各自需要幾次人工糾正"
+    }
+  },
+  {
+    "id": "2138743424945881331",
+    "author": "poteto",
+    "posted": "2027-01-01T05:05+08:00",
+    "topic": "motion",
+    "kind": "report",
+    "en": {
+      "title": "A renderer for every scene",
+      "note": "The author describes dependency-free browser animations with a custom engine for each scene",
+      "exercise": "Draw one orbit with Canvas, then chart frame time as you add objects"
+    },
+    "zh": {
+      "title": "每个场景一套渲染器",
+      "note": "作者说这些浏览器动画不用外部依赖，每个场景各写了一套引擎",
+      "exercise": "用 Canvas 画一条轨道，逐步增加物体并记录每帧耗时"
+    },
+    "zh-tw": {
+      "title": "每個場景一套渲染器",
+      "note": "作者說這些瀏覽器動畫不用外部相依套件，每個場景各寫了一套引擎",
+      "exercise": "用 Canvas 畫一條軌道，逐步增加物體並記錄每影格耗時"
+    }
+  },
+  {
+    "id": "2138740997534212226",
+    "author": "JasonBud",
+    "posted": "2027-01-01T04:56+08:00",
+    "topic": "spaces",
+    "kind": "report",
+    "en": {
+      "title": "A walk through Manhattan",
+      "note": "JasonBud describes a playable city with subway entrances, interiors and scaffolding tied to permits",
+      "exercise": "Block out a single intersection with four addresses and walk from a sidewalk through a doorway without clipping"
+    },
+    "zh": {
+      "title": "漫步曼哈顿",
+      "note": "JasonBud 称这座可漫游的城市有地铁入口和室内空间，连脚手架也参照了施工许可",
+      "exercise": "先给一个路口的四栋楼分配地址，测试从人行道进门时会不会穿墙"
+    },
+    "zh-tw": {
+      "title": "漫步曼哈頓",
+      "note": "JasonBud 稱這座可漫遊的城市有地鐵入口和室內空間，連腳手架也參照了施工許可",
+      "exercise": "先給一個路口的四棟樓分配地址，測試從人行道進門時會不會穿牆"
+    }
+  },
+  {
+    "id": "2138737894349029794",
+    "author": "SpaceXSI",
+    "posted": "2027-01-01T04:43+08:00",
+    "topic": "motion",
+    "kind": "showcase",
+    "en": {
+      "title": "A reel of worlds and games",
+      "note": "The compilation cuts between games, 3D environments and realistic lighting studies",
+      "exercise": "Classify three shots by the evidence of live input, camera control and editing"
+    },
+    "zh": {
+      "title": "游戏与场景演示集",
+      "note": "这组演示把游戏、三维环境和写实光照场景剪在了一起",
+      "exercise": "挑三个镜头，分别标出实时输入、相机控制与后期剪辑的依据"
+    },
+    "zh-tw": {
+      "title": "遊戲與場景示範集",
+      "note": "這組示範把遊戲、3D環境和寫實光照場景剪在了一起",
+      "exercise": "挑三個鏡頭，分別標出即時輸入、相機控制與後期剪輯的依據"
+    }
+  },
+  {
+    "id": "2138746765754933697",
+    "author": "mattyp",
+    "posted": "2027-01-01T05:18+08:00",
+    "topic": "motion",
+    "kind": "report",
+    "en": {
+      "title": "Pictures drawn in code",
+      "note": "A set of still images is attributed entirely to code, without a published recipe in the notes",
+      "exercise": "Build a poster from five shapes and a seed, then export it twice to check repeatability"
+    },
+    "zh": {
+      "title": "用代码画静帧",
+      "note": "帖子展示一组据称全靠代码画出的静帧，记录里没有具体做法",
+      "exercise": "用五种图形和固定随机种子画海报，导出两次检查能否重现"
+    },
+    "zh-tw": {
+      "title": "用程式碼畫靜態圖",
+      "note": "貼文展示一組據稱全靠程式碼畫出的靜態圖，記錄里沒有具體做法",
+      "exercise": "用五種圖形和固定隨機種子畫海報，匯出兩次檢查能否重現"
+    }
+  },
+  {
+    "id": "2138489386841108546",
+    "author": "jon",
+    "posted": "2026-12-31T12:16+08:00",
+    "topic": "tools",
+    "kind": "report",
+    "en": {
+      "title": "A second pass on a codebase",
+      "note": "Jon reports finding duplicate logic and conflicts after weeks of work with other assistants",
+      "exercise": "Request a read-only list of duplicate functions with call sites and a test for each proposed merge"
+    },
+    "zh": {
+      "title": "重新检查代码库",
+      "note": "Jon 说在其他助手参与开发数周后，这次复查又发现了重复逻辑和冲突",
+      "exercise": "只读列出疑似重复的函数、调用点和合并前要跑的测试"
+    },
+    "zh-tw": {
+      "title": "重新檢查程式碼庫",
+      "note": "Jon 說在其他助手參與開發數周後，這次復查又發現了重復邏輯和衝突",
+      "exercise": "只讀列出疑似重復的函式、呼叫點和合併前要跑的測試"
+    }
+  },
+  {
+    "id": "2138745027358831032",
+    "author": "rauchg",
+    "posted": "2027-01-01T05:12+08:00",
+    "topic": "reviews",
+    "kind": "opinion",
+    "en": {
+      "title": "A front-end developer’s field notes",
+      "note": "Rauch highlights visual judgment, WebGPU, animation and data analysis in early testing",
+      "exercise": "Compare a static chart with an interactive version using the same data and labels"
+    },
+    "zh": {
+      "title": "前端开发者的试用笔记",
+      "note": "Rauch 在早期试用中尤其看重视觉判断、WebGPU、动画和数据分析",
+      "exercise": "用同一份数据和标签做静态图与交互图，对照可读性"
+    },
+    "zh-tw": {
+      "title": "前端開發者的試用筆記",
+      "note": "Rauch 在早期試用中尤其看重視覺判斷、WebGPU、動畫和資料分析",
+      "exercise": "用同一份資料和標籤做靜態圖與互動圖，對照可讀性"
+    }
+  },
+  {
+    "id": "2138757094245318975",
+    "author": "yunta_tsai",
+    "posted": "2027-01-01T06:00+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "From footage to a character rig",
+      "note": "The post describes studying gameplay footage and building a custom tool for joints and facial shapes",
+      "exercise": "Record your own walk cycle and mark hip, knee and ankle positions on six frames"
+    },
+    "zh": {
+      "title": "从录像到角色骨架",
+      "note": "作者说从游戏录像入手，先写工具处理角色关节和面部形变",
+      "exercise": "自己录一段步行动作，在六帧画面里标出髋、膝和脚踝"
+    },
+    "zh-tw": {
+      "title": "從錄影到角色骨架",
+      "note": "作者說從遊戲錄影入手，先寫工具處理角色關節和面部形變",
+      "exercise": "自己錄一段步行動作，在六影格畫面里標出髖、膝和腳踝"
+    }
+  },
+  {
+    "id": "2138781802521039251",
+    "author": "EthanReidMorro",
+    "posted": "2027-01-01T07:38+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "Racing through San Francisco",
+      "note": "The creator says they set the starting conditions for an agent team to build a city racer",
+      "exercise": "Sketch a hill, a crest and a turn, then test whether the chase camera hides the exit"
+    },
+    "zh": {
+      "title": "在旧金山街头赛车",
+      "note": "作者称自己设定初始条件后，智能体团队搭起了一座可赛车的城市",
+      "exercise": "画一段上坡、坡顶和弯道，检查跟车镜头会不会挡住出口"
+    },
+    "zh-tw": {
+      "title": "在舊金山街頭賽車",
+      "note": "作者稱自己設定初始條件後，代理團隊搭起了一座可賽車的城市",
+      "exercise": "畫一段上坡、坡頂和彎道，檢查跟車鏡頭會不會擋住出口"
+    }
+  },
+  {
+    "id": "2138746628949639177",
+    "author": "nettofarah",
+    "posted": "2027-01-01T05:18+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "Grand Detour in the browser",
+      "note": "The account describes repeated playtests to tune steering, visuals and sound in an arcade racer",
+      "exercise": "Save one steering trace and replay it against three grip settings"
+    },
+    "zh": {
+      "title": "浏览器赛车 Grand Detour",
+      "note": "作者说这款街机赛车反复试跑过，方向手感、画面和声音都经过调整",
+      "exercise": "保存一组转向输入，用三档抓地力回放同一个弯道"
+    },
+    "zh-tw": {
+      "title": "瀏覽器賽車 Grand Detour",
+      "note": "作者說這款街機賽車反復試跑過，方向手感、畫面和聲音都經過調整",
+      "exercise": "保存一組轉向輸入，用三檔抓地力回放同一個彎道"
+    }
+  },
+  {
+    "id": "2138738992590041482",
+    "author": "parkersmith",
+    "posted": "2027-01-01T04:48+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "A game environment in passes",
+      "note": "The developer points to visible improvements across iterations of a game world",
+      "exercise": "Keep the camera fixed and change terrain, lighting and props in separate passes"
+    },
+    "zh": {
+      "title": "逐轮打磨游戏环境",
+      "note": "开发者分享了游戏环境在多轮迭代中的变化",
+      "exercise": "固定机位，分三轮只改地形、灯光和道具"
+    },
+    "zh-tw": {
+      "title": "逐輪打磨遊戲環境",
+      "note": "開發者分享了遊戲環境在多輪迭代中的變化",
+      "exercise": "固定機位，分三輪只改地形、燈光和道具"
+    }
+  },
+  {
+    "id": "2138748042807497119",
+    "author": "agrimsingh",
+    "posted": "2027-01-01T05:24+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "A playable space program",
+      "note": "The post describes a code-built spaceflight game developed by a team of agents",
+      "exercise": "Use a toy orbit with pause and replay, then check that the same input traces the same path"
+    },
+    "zh": {
+      "title": "可玩的航天模拟",
+      "note": "帖子介绍一款由多个智能体协作编写的航天游戏",
+      "exercise": "用简化轨道实现暂停和回放，检查同一输入的轨迹是否一致"
+    },
+    "zh-tw": {
+      "title": "可玩的航天模擬",
+      "note": "貼文介紹一款由多個代理協作編寫的航天遊戲",
+      "exercise": "用簡化軌道實現暫停和回放，檢查同一輸入的軌跡是否一致"
+    }
+  },
+  {
+    "id": "2138748614071693506",
+    "author": "davis7",
+    "posted": "2027-01-01T05:26+08:00",
+    "topic": "reviews",
+    "kind": "opinion",
+    "en": {
+      "title": "Reasoning effort and testing",
+      "note": "Davis reports that higher effort settings led to more verification in their trials",
+      "exercise": "Hold the patch fixed and count which seeded test failures each run catches"
+    },
+    "zh": {
+      "title": "推理设置与测试覆盖",
+      "note": "Davis 说在自己的试用里，提高推理档位后助手做了更多验证",
+      "exercise": "给定同一份补丁，记录每次能发现哪些预埋的测试失败"
+    },
+    "zh-tw": {
+      "title": "推理設定與測試涵蓋",
+      "note": "Davis 說在自己的試用裡，提高推理檔位後助手做了更多驗證",
+      "exercise": "給定同一份補丁，記錄每次能發現哪些預埋的測試失敗"
+    }
+  },
+  {
+    "id": "2138501505481421224",
+    "author": "akokoi1",
+    "posted": "2026-12-31T13:04+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "A fishing simulation comparison",
+      "note": "The author compares fishing prototypes across assistants and reports different completion times",
+      "exercise": "Score casting distance, bite timing and line tension separately before comparing speed"
+    },
+    "zh": {
+      "title": "钓鱼模拟对照",
+      "note": "作者用钓鱼模拟比较几款助手，记录了不同的耗时和体验",
+      "exercise": "先分开评估抛竿距离、咬钩时机和鱼线张力，再比较耗时"
+    },
+    "zh-tw": {
+      "title": "釣魚模擬對照",
+      "note": "作者用釣魚模擬比較幾款助手，記錄了不同的耗時和體驗",
+      "exercise": "先分開評估拋竿距離、咬鈎時機和魚線張力，再比較耗時"
+    }
+  },
+  {
+    "id": "2138746436816666768",
+    "author": "fatih",
+    "posted": "2027-01-01T05:17+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "Ultora, a Godot deck builder",
+      "note": "The creator describes about 90 messages guiding card art, a trailer and typography as well as gameplay",
+      "exercise": "Prototype three original cards and log each change needed for a complete turn"
+    },
+    "zh": {
+      "title": "用 Godot 做卡牌游戏 Ultora",
+      "note": "作者说自己前后发了约 90 条消息，从玩法一直调整到卡面、预告片和字体",
+      "exercise": "用三张原创卡牌跑完一个回合，记下每一次必要调整"
+    },
+    "zh-tw": {
+      "title": "用 Godot 做卡牌遊戲 Ultora",
+      "note": "作者說自己前後發了約 90 條消息，從玩法一直調整到卡面、預告片和字型",
+      "exercise": "用三張原創卡牌跑完一個回合，記下每一次必要調整"
+    }
+  },
+  {
+    "id": "2138742011629015239",
+    "author": "cb_doge",
+    "posted": "2027-01-01T05:00+08:00",
+    "topic": "motion",
+    "kind": "showcase",
+    "en": {
+      "title": "A plume beside a photograph",
+      "note": "A comparison pairs a booster image with a reported Python render, without naming its maker",
+      "exercise": "Layer a handful of translucent cones and compare the silhouette against your own sketch"
+    },
+    "zh": {
+      "title": "尾焰渲染与照片对照",
+      "note": "展示帖把助推器照片和据称用 Python 渲染的尾焰放在一起，未标明制作者",
+      "exercise": "叠几组半透明锥体，把外轮廓与自己的草图对照"
+    },
+    "zh-tw": {
+      "title": "尾焰渲染與照片對照",
+      "note": "展示文把助推器照片和據稱用 Python 渲染的尾焰放在一起，未標明製作者",
+      "exercise": "疊幾組半透明錐體，把外輪廓與自己的草圖對照"
+    }
+  },
+  {
+    "id": "2138740206299681126",
+    "author": "fredrikalindh",
+    "posted": "2027-01-01T04:52+08:00",
+    "topic": "spaces",
+    "kind": "report",
+    "en": {
+      "title": "An island from family history",
+      "note": "The account describes rebuilding an ancestral home and its island from fourteen archival photographs",
+      "exercise": "Mark landmarks shared by two licensed photos and shade the parts that must be inferred"
+    },
+    "zh": {
+      "title": "从旧照片找回一座岛",
+      "note": "作者说借助 14 张档案照片重建了曾祖父生活过的岛屿与房屋",
+      "exercise": "在两张获授权的照片上标出共同地标，把靠推测补出的部分单独着色"
+    },
+    "zh-tw": {
+      "title": "從舊照片找回一座島",
+      "note": "作者說借助 14 張檔案照片重建了曾祖父生活過的島嶼與房屋",
+      "exercise": "在兩張獲授權的照片上標出共同地標，把靠推測補出的部分單獨著色"
+    }
+  },
+  {
+    "id": "2138764319924060214",
+    "author": "petergyang",
+    "posted": "2027-01-01T06:28+08:00",
+    "topic": "reviews",
+    "kind": "opinion",
+    "en": {
+      "title": "Two different responses",
+      "note": "Peter Yang shares a comparison with Opus 5.6 in which one assistant reportedly declined the task",
+      "exercise": "For a benign task, record clarification, refusal and completion as separate outcomes"
+    },
+    "zh": {
+      "title": "两种不同的回应",
+      "note": "Peter Yang 把两款助手的回复放在一起，称其中一款拒绝了任务",
+      "exercise": "选一个普通任务，把追问、拒绝和完成分别记下来"
+    },
+    "zh-tw": {
+      "title": "兩種不同的回應",
+      "note": "Peter Yang 把兩款助手的回覆放在一起，稱其中一款拒絕了任務",
+      "exercise": "選一個普通任務，把追問、拒絕和完成分別記下來"
+    }
+  },
+  {
+    "id": "2138758428969615707",
+    "author": "rauchg",
+    "posted": "2027-01-01T06:05+08:00",
+    "topic": "motion",
+    "kind": "report",
+    "en": {
+      "title": "Token traffic as falling sand",
+      "note": "Rauch describes a WebGL view of gateway traffic where grains fall into bins and their motion drives the sound",
+      "exercise": "Replay synthetic counts into eight bins and pause after 100 events to check that every grain is accounted for"
+    },
+    "zh": {
+      "title": "把用量画成沙雨",
+      "note": "Rauch 说他把网关的 token 分布画成 WebGL 沙雨，颗粒分箱落下，声音也随之变化",
+      "exercise": "把模拟数据分进八个槽，累计 100 次后暂停，逐槽核对有没有丢粒"
+    },
+    "zh-tw": {
+      "title": "把用量畫成沙雨",
+      "note": "Rauch 說他把閘道的 token 分布畫成 WebGL 沙雨，顆粒分組落下，聲音也隨之變化",
+      "exercise": "把模擬資料分進八個槽，累計 100 次後暫停，逐槽核對有沒有丟粒"
+    }
+  },
+  {
+    "id": "2138748429023252884",
+    "author": "XFreeze",
+    "posted": "2027-01-01T05:25+08:00",
+    "topic": "games",
+    "kind": "showcase",
+    "en": {
+      "title": "A coastal track in changing weather",
+      "note": "A showcase credits a racing demo with weather and day cycles, but leaves the builder unnamed",
+      "exercise": "Render one bend at noon and dusk and compare road-edge visibility in rain"
+    },
+    "zh": {
+      "title": "海岸赛道的天气变化",
+      "note": "展示帖介绍了带天气和昼夜变化的海岸赛车演示，未列出制作者",
+      "exercise": "分别在正午和黄昏画同一个弯，比较雨中路缘的辨识度"
+    },
+    "zh-tw": {
+      "title": "海岸賽道的天氣變化",
+      "note": "展示文介紹了帶天氣和晝夜變化的海岸賽車示範，未列出製作者",
+      "exercise": "分別在正午和黃昏畫同一個彎，比較雨中路緣的辨識度"
+    }
+  },
+  {
+    "id": "2138762897509716000",
+    "author": "JonasBadalic",
+    "posted": "2027-01-01T06:23+08:00",
+    "topic": "science",
+    "kind": "report",
+    "en": {
+      "title": "A watch escapement study",
+      "note": "The author describes a simulated baseline, design variants and a scaled model of a coaxial escapement",
+      "exercise": "Diagram one tick, marking which wheel contacts which lever at each step"
+    },
+    "zh": {
+      "title": "腕表擒纵机构实验",
+      "note": "作者说先为同轴擒纵机构做基准仿真，再对照多种方案，最后做了放大模型",
+      "exercise": "画出一次走时的关键位置，逐步标注齿轮与拨杆的接触点"
+    },
+    "zh-tw": {
+      "title": "腕表擒縱機構實驗",
+      "note": "作者說先為同軸擒縱機構做基準模擬，再對照多種方案，最後做了放大模型",
+      "exercise": "畫出一次走時的關鍵位置，逐步標注齒輪與撥桿的接觸點"
+    }
+  },
+  {
+    "id": "2138779654622240770",
+    "author": "leerob",
+    "posted": "2027-01-01T07:29+08:00",
+    "topic": "tools",
+    "kind": "report",
+    "en": {
+      "title": "Home automation on iOS",
+      "note": "The developer reports different assistant responses to a device integration problem",
+      "exercise": "Mock a documented device API and test the app’s offline and reconnect views"
+    },
+    "zh": {
+      "title": "iOS 家庭自动化接入",
+      "note": "开发者记录了接入家庭监控设备时两款助手给出的不同回应",
+      "exercise": "用公开接口文档模拟设备，测试离线和重新连接时的界面"
+    },
+    "zh-tw": {
+      "title": "iOS 家庭自動化接入",
+      "note": "開發者記錄了接入家庭監控裝置時兩款助手給出的不同回應",
+      "exercise": "用公開介面文件模擬裝置，測試離線和重新連接時的界面"
+    }
+  },
+  {
+    "id": "2138804479114039735",
+    "author": "AlexFinn",
+    "posted": "2027-01-01T09:08+08:00",
+    "topic": "motion",
+    "kind": "report",
+    "en": {
+      "title": "Revisiting a cinematic clip",
+      "note": "Alex Finn describes supplying a simulation clip and preferring a revised version",
+      "exercise": "Use your own footage to log shot lengths and test one change to camera rhythm"
+    },
+    "zh": {
+      "title": "重新编排电影感短片",
+      "note": "Alex Finn 说输入了一段模拟短片，并更喜欢修改后的版本",
+      "exercise": "用自己的片段记录每个镜头的时长，只调整一处运镜节奏"
+    },
+    "zh-tw": {
+      "title": "重新編排電影感短片",
+      "note": "Alex Finn 說輸入了一段模擬短片，並更喜歡修改後的版本",
+      "exercise": "用自己的片段記錄每個鏡頭的時長，只調整一處運鏡節奏"
+    }
+  },
+  {
+    "id": "2138756283415097752",
+    "author": "nettofarah",
+    "posted": "2027-01-01T05:56+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "An island that grew into an RPG",
+      "note": "The Lyre of Thaleia reportedly grew from an island into a world with stealth, melee and ships",
+      "exercise": "Connect a dock and a hilltop by two routes and verify that both reach the same objective"
+    },
+    "zh": {
+      "title": "从一座岛扩展成角色扮演游戏",
+      "note": "作者说 The Lyre of Thaleia 从一座岛扩展出了潜行、近战和海战",
+      "exercise": "给码头和山顶设计两条路线，验证两条路都能完成同一目标"
+    },
+    "zh-tw": {
+      "title": "從一座島擴展成角色扮演遊戲",
+      "note": "作者說 The Lyre of Thaleia 從一座島擴展出了潛行、近戰和海戰",
+      "exercise": "給碼頭和山頂設計兩條路線，驗證兩條路都能完成同一目標"
+    }
+  },
+  {
+    "id": "2138741605595283665",
+    "author": "leerob",
+    "posted": "2027-01-01T04:58+08:00",
+    "topic": "motion",
+    "kind": "report",
+    "en": {
+      "title": "From a play session to highlights",
+      "note": "The author describes playing a shooter and requesting a highlight cut, with an explicit music exception",
+      "exercise": "Tag five events in your own gameplay and build a silent shot list with handles on each side"
+    },
+    "zh": {
+      "title": "从游玩记录到精彩集锦",
+      "note": "作者说游玩射击游戏后又要求剪出集锦，并明确提到有外部音乐",
+      "exercise": "从自己的游玩录像标记五个事件，列一份前后留量的无声镜头表"
+    },
+    "zh-tw": {
+      "title": "從遊玩記錄到精彩片段",
+      "note": "作者說遊玩射擊遊戲後又要求剪出精華，並明確提到有外部音樂",
+      "exercise": "從自己的遊玩錄影標記五個事件，列一份前後留量的無聲鏡頭表"
+    }
+  },
+  {
+    "id": "2138739444043903102",
+    "author": "XFreeze",
+    "posted": "2027-01-01T04:49+08:00",
+    "topic": "motion",
+    "kind": "showcase",
+    "en": {
+      "title": "A clip attributed to code",
+      "note": "The poster attributes the clip to code without identifying the original creator",
+      "exercise": "Look for a source file, a frame capture and a renderer name before accepting a pipeline claim"
+    },
+    "zh": {
+      "title": "据称用代码制作的片段",
+      "note": "发帖人称画面由代码生成，没有列出原作者",
+      "exercise": "先找源文件、渲染帧和渲染器名称，再判断制作流程是否有依据"
+    },
+    "zh-tw": {
+      "title": "據稱用程式碼製作的片段",
+      "note": "發文者稱畫面由程式碼生成，沒有列出原作者",
+      "exercise": "先找源檔案、渲染影格和渲染器名稱，再判斷製作流程是否有依據"
+    }
+  },
+  {
+    "id": "2138750781759324466",
+    "author": "naoufal_elh",
+    "posted": "2027-01-01T05:34+08:00",
+    "topic": "motion",
+    "kind": "report",
+    "en": {
+      "title": "A minimal code demo",
+      "note": "The author labels the attached clip as code-made but gives few production details",
+      "exercise": "Publish a tiny moving shape with its source, seed and frame rate so others can inspect it"
+    },
+    "zh": {
+      "title": "只附一句说明的代码演示",
+      "note": "作者给附带的视频标注了纯代码制作，留下的过程信息很少",
+      "exercise": "为一个简单移动图形附上源码、随机种子和帧率，方便别人核查"
+    },
+    "zh-tw": {
+      "title": "只附一句說明的程式碼示範",
+      "note": "作者給附帶的影片標注了純程式碼製作，留下的過程資訊很少",
+      "exercise": "為一個簡單移動圖形附上源碼、隨機種子和影格率，方便別人核查"
+    }
+  },
+  {
+    "id": "2138772126899577036",
+    "author": "mikepat711",
+    "posted": "2027-01-01T06:59+08:00",
+    "topic": "reviews",
+    "kind": "report",
+    "en": {
+      "title": "Blind tests across several tasks",
+      "note": "The post compares four assistants on writing, games and small tasks including an SVG gear train",
+      "exercise": "Hide model names and grade gear direction and tooth alignment before reading the explanations"
+    },
+    "zh": {
+      "title": "跨任务盲测",
+      "note": "帖子比较四款助手的写作、游戏开发和 SVG 齿轮组等小任务",
+      "exercise": "隐去模型名，先评齿轮转向和齿位对齐，再读解释"
+    },
+    "zh-tw": {
+      "title": "跨任務盲測",
+      "note": "貼文比較四款助手的寫作、遊戲開發和 SVG 齒輪組等小任務",
+      "exercise": "隱去模型名，先評齒輪轉向和齒位對齊，再讀解釋"
+    }
+  },
+  {
+    "id": "2138761560747331621",
+    "author": "Gsimone",
+    "posted": "2027-01-01T06:17+08:00",
+    "topic": "spaces",
+    "kind": "report",
+    "en": {
+      "title": "Building inside an existing engine",
+      "note": "The developer describes making props that follow the Overdrive engine’s conventions and art direction",
+      "exercise": "Give one prop a triangle budget and a material palette, then check it in the target engine"
+    },
+    "zh": {
+      "title": "在已有引擎里搭场景",
+      "note": "开发者说要在 Overdrive 里按既有引擎规范和美术方向制作场景物体",
+      "exercise": "给一个道具限定三角面数和材质色板，放进目标引擎检查"
+    },
+    "zh-tw": {
+      "title": "在已有引擎裡搭場景",
+      "note": "開發者說要在 Overdrive 里按既有引擎規範和美術方向製作場景物體",
+      "exercise": "給一個道具限定三角面數和材質色板，放進目標引擎檢查"
+    }
+  },
+  {
+    "id": "2138774662322811178",
+    "author": "konemuted",
+    "posted": "2027-01-01T07:09+08:00",
+    "topic": "motion",
+    "kind": "relay",
+    "en": {
+      "title": "A televised tennis sequence",
+      "note": "A viewer recounts a cinematic tennis match shown on xQc’s stream",
+      "exercise": "Storyboard a serve using a ball and two markers, with one wide shot and one close-up"
+    },
+    "zh": {
+      "title": "直播中的网球镜头",
+      "note": "观众转述了 xQc 直播里展示的一场电影感网球赛",
+      "exercise": "用一个球和两个标记画发球分镜，各设一个全景和近景"
+    },
+    "zh-tw": {
+      "title": "直播中的網球鏡頭",
+      "note": "觀眾轉述了 xQc 直播里展示的一場電影感網球賽",
+      "exercise": "用一個球和兩個標記畫發球分鏡，各設一個全景和近景"
+    }
+  },
+  {
+    "id": "2138797753681809422",
+    "author": "davis7",
+    "posted": "2027-01-01T08:41+08:00",
+    "topic": "reviews",
+    "kind": "opinion",
+    "en": {
+      "title": "Detail versus turnaround",
+      "note": "Davis contrasts a single medium-effort run with a more involved multi-agent 3D workflow",
+      "exercise": "Set a time limit and count how many specified objects each scene places correctly"
+    },
+    "zh": {
+      "title": "细节与等待时间",
+      "note": "Davis 比较了单线程和多智能体流程在三维细节与耗时上的差别",
+      "exercise": "限定时长，统计两个场景里摆放正确的指定物件数量"
+    },
+    "zh-tw": {
+      "title": "細節與等待時間",
+      "note": "Davis 比較了單線程和多代理流程在3D細節與耗時上的差別",
+      "exercise": "限定時長，統計兩個場景里擺放正確的指定物件數量"
+    }
+  },
+  {
+    "id": "2138791878904746461",
+    "author": "XFreeze",
+    "posted": "2027-01-01T08:18+08:00",
+    "topic": "motion",
+    "kind": "report",
+    "en": {
+      "title": "A short scene description",
+      "note": "The post credits a brief description for a 30-second clip without detailing the production method",
+      "exercise": "Describe an original setting in one sentence and turn it into three camera positions"
+    },
+    "zh": {
+      "title": "从一句场景描述出发",
+      "note": "帖子说一段简短描述得到约 30 秒的片段，未交代制作方法",
+      "exercise": "用一句话描述原创场景，拆出三个相机位置"
+    },
+    "zh-tw": {
+      "title": "從一句場景描述出發",
+      "note": "貼文說一段簡短描述得到約 30 秒的片段，未交代製作方法",
+      "exercise": "用一句話描述原創場景，拆出三個相機位置"
+    }
+  },
+  {
+    "id": "2138813852632690818",
+    "author": "AlexFinn",
+    "posted": "2027-01-01T09:45+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "Revisiting a childhood action game",
+      "note": "Alex Finn reports a single attempt at a favorite action game, without a controlled comparison",
+      "exercise": "Evaluate one original dodge mechanic by logging input time and first visible motion"
+    },
+    "zh": {
+      "title": "重访童年动作游戏",
+      "note": "Alex Finn 分享了一次尝试重做童年动作游戏的体验，没有受控对照",
+      "exercise": "自设一个闪避动作，记录按键到第一帧动作的延迟"
+    },
+    "zh-tw": {
+      "title": "重訪童年動作遊戲",
+      "note": "Alex Finn 分享了一次嘗試重做童年動作遊戲的體驗，沒有受控對照",
+      "exercise": "自設一個閃避動作，記錄按鍵到第一影格動作的延遲"
+    }
+  },
+  {
+    "id": "2138750715749421178",
+    "author": "leploutos",
+    "posted": "2027-01-01T05:34+08:00",
+    "topic": "reviews",
+    "kind": "report",
+    "en": {
+      "title": "Eight visual tasks",
+      "note": "A comparison spans Blender, GLSL, a console interface and technical SVG drawings",
+      "exercise": "Freeze the viewport and output format, then score layout and accuracy independently"
+    },
+    "zh": {
+      "title": "八项视觉任务",
+      "note": "一项横向比较涵盖 Blender、GLSL、控制台界面和技术 SVG 绘图",
+      "exercise": "锁定视口和输出格式，分别评估版式与准确性"
+    },
+    "zh-tw": {
+      "title": "八項視覺任務",
+      "note": "一項橫向比較涵蓋 Blender、GLSL、控制台界面和技術 SVG 繪圖",
+      "exercise": "鎖定視窗和輸出格式，分別評估版式與準確性"
+    }
+  },
+  {
+    "id": "2138479633058480383",
+    "author": "akokoi1",
+    "posted": "2026-12-31T11:37+08:00",
+    "topic": "motion",
+    "kind": "uncertain",
+    "en": {
+      "title": "A cycling pelican in Auto mode",
+      "note": "The author selected Auto in Grok Build and inferred a model change from the animation",
+      "exercise": "Log the visible model identifier and check pedal contact at four points in a cycle"
+    },
+    "zh": {
+      "title": "自动模式下的骑车鹈鹕",
+      "note": "作者在 Grok Build 选择了自动模式，只是从动画表现推测模型发生了切换",
+      "exercise": "记下可见的模型标识，在一圈中的四个位置检查脚与踏板是否接触"
+    },
+    "zh-tw": {
+      "title": "自動模式下的騎車鵜鶘",
+      "note": "作者在 Grok Build 選擇了自動模式，只是從動畫表現推測模型發生了切換",
+      "exercise": "記下可見的模型標示，在一圈中的四個位置檢查腳與踏板是否接觸"
+    }
+  },
+  {
+    "id": "2138771864453296311",
+    "author": "fredrikalindh",
+    "posted": "2027-01-01T06:58+08:00",
+    "topic": "spaces",
+    "kind": "report",
+    "en": {
+      "title": "An office from a walkthrough",
+      "note": "The creator describes using a video to make a room with procedural models and textures",
+      "exercise": "Film an empty space you control, measure one wall and hold back a frame to check the reconstruction"
+    },
+    "zh": {
+      "title": "从走拍视频搭出办公室",
+      "note": "作者说根据一段视频重建办公室，模型和纹理都用代码生成",
+      "exercise": "拍一间自己可使用的空房，量一面墙，留一帧专门检验还原效果"
+    },
+    "zh-tw": {
+      "title": "從走拍影片搭出辦公室",
+      "note": "作者說根據一段影片重建辦公室，模型和紋理都用程式碼生成",
+      "exercise": "拍一間自己可使用的空房，量一面牆，留一影格專門檢驗還原效果"
+    }
+  },
+  {
+    "id": "2138798014701719643",
+    "author": "konemuted",
+    "posted": "2027-01-01T08:42+08:00",
+    "topic": "motion",
+    "kind": "relay",
+    "en": {
+      "title": "A tennis physics breakdown",
+      "note": "A stream recap describes a follow-up explainer about the same tennis sequence",
+      "exercise": "Trace a toy ball’s path and mark the bounce frame and change of direction"
+    },
+    "zh": {
+      "title": "网球物理拆解",
+      "note": "直播转述提到为同一场网球赛追加了一段物理拆解",
+      "exercise": "跟踪玩具球的路径，标出反弹帧与方向变化"
+    },
+    "zh-tw": {
+      "title": "網球物理拆解",
+      "note": "直播轉述提到為同一場網球賽追加了一段物理拆解",
+      "exercise": "跟蹤玩具球的路徑，標出反彈影格與方向變化"
+    }
+  },
+  {
+    "id": "2138806131896229926",
+    "author": "konemuted",
+    "posted": "2027-01-01T09:14+08:00",
+    "topic": "games",
+    "kind": "relay",
+    "en": {
+      "title": "A fireworks sandbox",
+      "note": "A stream recap describes a destruction game shown to poteto, with conflicting levels of detail about the engine",
+      "exercise": "Use abstract dots to compare a timed burst with a click-triggered burst"
+    },
+    "zh": {
+      "title": "烟花互动沙盒",
+      "note": "转述提到向 poteto 展示的烟花破坏游戏，引擎信息来自另一层转述",
+      "exercise": "用抽象粒子比较定时触发和点击触发的扩散范围"
+    },
+    "zh-tw": {
+      "title": "煙火互動沙盒",
+      "note": "轉述提到向 poteto 展示的煙火破壞遊戲，引擎資訊來自另一層轉述",
+      "exercise": "用抽象粒子比較定時觸發和點擊觸發的擴散範圍"
+    }
+  },
+  {
+    "id": "2138740271773094078",
+    "author": "anishathalye",
+    "posted": "2027-01-01T04:53+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "Making the ad playable",
+      "note": "The developer reports a native iPhone roguelike with a custom Metal renderer inspired by mobile ads",
+      "exercise": "Draw a single branching choice and check whether its visible reward matches the actual score"
+    },
+    "zh": {
+      "title": "把手游广告玩法做成可玩原型",
+      "note": "开发者说从手游广告里的玩法出发，做了带自写 Metal 渲染器的原生 iPhone 游戏",
+      "exercise": "设计一个二选一岔路，检查画面承诺的奖励与实际得分是否一致"
+    },
+    "zh-tw": {
+      "title": "把手遊廣告玩法做成可玩原型",
+      "note": "開發者說從手遊廣告裡的玩法出發，做了帶自寫 Metal 渲染器的原生 iPhone 遊戲",
+      "exercise": "設計一個二選一岔路，檢查畫面承諾的獎勵與實際得分是否一致"
+    }
+  },
+  {
+    "id": "2138752676947235035",
+    "author": "cmccoy999",
+    "posted": "2027-01-01T05:42+08:00",
+    "topic": "motion",
+    "kind": "report",
+    "en": {
+      "title": "Two days of custom animation",
+      "note": "The maker describes spending two days testing bespoke animation for a game project",
+      "exercise": "Compare linear motion and easing on one jump with identical endpoints"
+    },
+    "zh": {
+      "title": "两天的自定义动画实验",
+      "note": "作者说花了两天测试游戏项目中的自定义动画",
+      "exercise": "固定一次跳跃的起止位置，比较线性移动与缓动"
+    },
+    "zh-tw": {
+      "title": "兩天的自訂動畫實驗",
+      "note": "作者說花了兩天測試遊戲專案中的自訂動畫",
+      "exercise": "固定一次跳躍的起止位置，比較線性移動與緩動"
+    }
+  },
+  {
+    "id": "2138803676957536571",
+    "author": "MatthewBerman",
+    "posted": "2027-01-01T09:05+08:00",
+    "topic": "motion",
+    "kind": "report",
+    "en": {
+      "title": "An intentionally excessive clip",
+      "note": "Matthew Berman shares a clip made in response to a deliberately over-the-top video brief",
+      "exercise": "List the cuts, visual clichés and transitions that make a sequence feel crowded"
+    },
+    "zh": {
+      "title": "刻意夸张的短片",
+      "note": "Matthew Berman 分享了一个刻意追求浮夸效果的短片实验",
+      "exercise": "列出让画面显得拥挤的剪辑点、惯用元素和转场"
+    },
+    "zh-tw": {
+      "title": "刻意誇張的短片",
+      "note": "Matthew Berman 分享了一個刻意追求浮誇效果的短片實驗",
+      "exercise": "列出讓畫面顯得擁擠的剪接點、慣用元素和轉場"
+    }
+  },
+  {
+    "id": "2138796831551504490",
+    "author": "mark_s",
+    "posted": "2027-01-01T08:37+08:00",
+    "topic": "reviews",
+    "kind": "opinion",
+    "en": {
+      "title": "A large pull request as a test",
+      "note": "The reviewer uses a Hermes agent change as a personal benchmark and discusses context limits",
+      "exercise": "Ask for a dependency map of one change and compare it with the actual imports"
+    },
+    "zh": {
+      "title": "用大型合并请求测试",
+      "note": "作者拿 Hermes 智能体的一次大型变更当作个人评测，并讨论了上下文限制",
+      "exercise": "要求画出一次变更的依赖图，再对照真实导入关系"
+    },
+    "zh-tw": {
+      "title": "用大型合併請求測試",
+      "note": "作者拿 Hermes 代理的一次大型變更當作個人評測，並討論了上下文限制",
+      "exercise": "要求畫出一次變更的依賴圖，再對照真實匯入關係"
+    }
+  },
+  {
+    "id": "2138800478729457759",
+    "author": "nima_owji",
+    "posted": "2027-01-01T08:52+08:00",
+    "topic": "spaces",
+    "kind": "report",
+    "en": {
+      "title": "A Roadster in orbit",
+      "note": "The post describes a 3D Starman tracker with a small game attached",
+      "exercise": "Plot three timestamped sample positions and label the interpolated sections"
+    },
+    "zh": {
+      "title": "轨道上的跑车",
+      "note": "帖子介绍了带小游戏的三维 Starman 轨道追踪器",
+      "exercise": "画出三个带时间戳的样本位置，标出插值路段"
+    },
+    "zh-tw": {
+      "title": "軌道上的跑車",
+      "note": "貼文介紹了帶小遊戲的3D Starman 軌道追蹤器",
+      "exercise": "畫出三個帶時間戳的樣本位置，標出插值路段"
+    }
+  },
+  {
+    "id": "2138773192894530019",
+    "author": "agrimsingh",
+    "posted": "2027-01-01T07:04+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "Skateboarding in Three.js",
+      "note": "The creator describes a playable skateboard project built by a group of agents",
+      "exercise": "Build one ramp and track board contact when rolling onto a flat surface"
+    },
+    "zh": {
+      "title": "Three.js 滑板场",
+      "note": "作者展示了一款由多个智能体协作开发的滑板游戏",
+      "exercise": "搭一个坡道，记录滑板过渡到平地时的接触点"
+    },
+    "zh-tw": {
+      "title": "Three.js 滑板場",
+      "note": "作者展示了一款由多個代理協作開發的滑板遊戲",
+      "exercise": "搭一個坡道，記錄滑板過渡到平地時的接觸點"
+    }
+  },
+  {
+    "id": "2138805698943230454",
+    "author": "mweinbach",
+    "posted": "2027-01-01T09:13+08:00",
+    "topic": "tools",
+    "kind": "report",
+    "en": {
+      "title": "A Rust modeler with a CLI",
+      "note": "The project combines a modeling app with CLI and MCP interfaces and a feedback loop",
+      "exercise": "Create a cube through the UI and CLI and compare the exported geometry"
+    },
+    "zh": {
+      "title": "带命令行的 Rust 建模器",
+      "note": "这个三维建模应用把命令行、MCP 接口和问题反馈放进同一套流程",
+      "exercise": "分别用界面和命令行创建立方体，对比导出的几何数据"
+    },
+    "zh-tw": {
+      "title": "帶命令列的 Rust 建模器",
+      "note": "這個3D建模應用把命令列、MCP 介面和問題回饋放進同一套流程",
+      "exercise": "分別用界面和命令列創建立方體，對比匯出的幾何資料"
+    }
+  },
+  {
+    "id": "2138463606815727797",
+    "author": "leo114119",
+    "posted": "2026-12-31T10:33+08:00",
+    "topic": "motion",
+    "kind": "uncertain",
+    "en": {
+      "title": "An SVG bicycle test",
+      "note": "The poster suspects a silent model switch during a Grok 4.7 session with a cycling pelican",
+      "exercise": "Export the SVG, inspect the wheel transforms and record the displayed version separately"
+    },
+    "zh": {
+      "title": "SVG 自行车测试",
+      "note": "作者在 Grok 4.7 会话里测试鹈鹕骑车，怀疑后台换了模型",
+      "exercise": "导出 SVG 检查车轮变换，另行记录界面显示的模型版本"
+    },
+    "zh-tw": {
+      "title": "SVG 自行車測試",
+      "note": "作者在 Grok 4.7 會話裡測試鵜鶘騎車，懷疑後台換了模型",
+      "exercise": "匯出 SVG 檢查車輪變換，另行記錄界面顯示的模型版本"
+    }
+  },
+  {
+    "id": "2138752669044912411",
+    "author": "nettofarah",
+    "posted": "2027-01-01T05:42+08:00",
+    "topic": "tools",
+    "kind": "opinion",
+    "en": {
+      "title": "A sprint across multiple projects",
+      "note": "The author reports working through games, pull requests and a team backlog over several days",
+      "exercise": "Separate submitted, reviewed and merged changes in a small sprint log"
+    },
+    "zh": {
+      "title": "跨项目开发冲刺",
+      "note": "作者说几天内做了多款游戏、提交了代码并处理了团队积压问题",
+      "exercise": "在一次短迭代里分开记录提交、审核和合并的变更"
+    },
+    "zh-tw": {
+      "title": "跨專案開發衝刺",
+      "note": "作者說幾天內做了多款遊戲、提交了程式碼並處理了團隊積壓問題",
+      "exercise": "在一次短迭代裡分開記錄提交、審核和合併的變更"
+    }
+  },
+  {
+    "id": "2138752754508304634",
+    "author": "hp_arora",
+    "posted": "2027-01-01T05:42+08:00",
+    "topic": "motion",
+    "kind": "report",
+    "en": {
+      "title": "One grain per merged change",
+      "note": "The post references a pull request visualization and reports sound produced alongside the motion",
+      "exercise": "Replay a mock merge log and verify that a repeated event ID adds no extra grains"
+    },
+    "zh": {
+      "title": "一次合并一粒沙",
+      "note": "帖子引用了合并请求可视化，并提到动效同时带有声音",
+      "exercise": "重放一份模拟合并记录，确认重复事件 ID 不会多出一粒沙"
+    },
+    "zh-tw": {
+      "title": "一次合併一粒沙",
+      "note": "貼文引用了合併請求可視化，並提到動效同時帶有聲音",
+      "exercise": "重放一份模擬合併記錄，確認重復事件 ID 不會多出一粒沙"
+    }
+  },
+  {
+    "id": "2138743262886396014",
+    "author": "bebuu_ai",
+    "posted": "2027-01-01T05:05+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "A single-file dinosaur game",
+      "note": "The developer describes a Three.js horror game bundled with a trailer and sound in one HTML file",
+      "exercise": "Inventory the bytes used by geometry, textures and scripts in a tiny offline scene"
+    },
+    "zh": {
+      "title": "单文件恐龙游戏",
+      "note": "开发者称这款 Three.js 恐龙恐怖游戏把预告片与声音都打包进一个 HTML 文件",
+      "exercise": "做一个小型离线场景，分别统计几何、贴图和脚本的体积"
+    },
+    "zh-tw": {
+      "title": "單檔案恐龍遊戲",
+      "note": "開發者稱這款 Three.js 恐龍恐怖遊戲把預告片與聲音都打包進一個 HTML 檔案",
+      "exercise": "做一個小型離線場景，分別統計幾何、貼圖和腳本的體積"
+    }
+  },
+  {
+    "id": "2138756600773189946",
+    "author": "poteto",
+    "posted": "2027-01-01T05:58+08:00",
+    "topic": "spaces",
+    "kind": "report",
+    "en": {
+      "title": "A dragon in a reply",
+      "note": "A short reply shows a dragon attributed to Grok 5 with little detail about the process",
+      "exercise": "Sketch an original creature from three views and test its silhouette at icon size"
+    },
+    "zh": {
+      "title": "回复里的龙模型",
+      "note": "简短回复展示了一条据称由 Grok 5 制作的龙，过程细节有限",
+      "exercise": "为原创生物画三视图，缩小到图标尺寸检查轮廓"
+    },
+    "zh-tw": {
+      "title": "回覆裡的龍模型",
+      "note": "簡短回覆展示了一條據稱由 Grok 5 製作的龍，過程細節有限",
+      "exercise": "為原創生物畫三視圖，縮小到圖示尺寸檢查輪廓"
+    }
+  },
+  {
+    "id": "2138747616242590067",
+    "author": "Joestar_sann",
+    "posted": "2027-01-01T05:22+08:00",
+    "topic": "motion",
+    "kind": "report",
+    "en": {
+      "title": "A second take on visual excess",
+      "note": "This creator shares their own attempt at an intentionally excessive AI video",
+      "exercise": "Compare two edits by counting how often the focal point moves in ten seconds"
+    },
+    "zh": {
+      "title": "另一次夸张短片实验",
+      "note": "另一位作者分享了自己尝试制作浮夸 AI 短片的体验",
+      "exercise": "数一数两版剪辑在十秒里分别切换了几次视觉焦点"
+    },
+    "zh-tw": {
+      "title": "另一次誇張短片實驗",
+      "note": "另一位作者分享了自己嘗試製作浮誇 AI 短片的體驗",
+      "exercise": "數一數兩版剪輯在十秒裡分別切換了幾次視覺焦點"
+    }
+  },
+  {
+    "id": "2138811636408529049",
+    "author": "DannyLimanseta",
+    "posted": "2027-01-01T09:36+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "A destructible action level",
+      "note": "The account describes a Three.js action level with falling fixtures and breakable glass",
+      "exercise": "Test one falling prop and confirm that restarting restores its initial state"
+    },
+    "zh": {
+      "title": "带可破坏物件的动作关卡",
+      "note": "作者介绍了一个 Three.js 动作关卡，包含坠落的吊灯和可破碎的玻璃",
+      "exercise": "只测试一个下落的道具，重开关卡后检查它是否复位"
+    },
+    "zh-tw": {
+      "title": "帶可破壞物件的動作關卡",
+      "note": "作者介紹了一個 Three.js 動作關卡，包含墜落的吊燈和可破碎的玻璃",
+      "exercise": "只測試一個下落的道具，重開關卡後檢查它是否復位"
+    }
+  },
+  {
+    "id": "2138760862831665155",
+    "author": "GrokInsider",
+    "posted": "2027-01-01T06:15+08:00",
+    "topic": "motion",
+    "kind": "report",
+    "en": {
+      "title": "A vocal song experiment",
+      "note": "The account attributes a Vocaloid love song to a single attempt without documenting the audio chain",
+      "exercise": "Document which parts of an original project are words, vocal synthesis and arrangement"
+    },
+    "zh": {
+      "title": "人声歌曲实验",
+      "note": "帖子称一次尝试得到了一首 Vocaloid 情歌，没有记录音频制作链路",
+      "exercise": "用自己的项目分别标明文字、人声合成和编曲的来源"
+    },
+    "zh-tw": {
+      "title": "人聲歌曲實驗",
+      "note": "貼文稱一次嘗試得到了一首 Vocaloid 情歌，沒有記錄音頻製作流程",
+      "exercise": "用自己的專案分別標明文字、人聲合成和編曲的來源"
+    }
+  },
+  {
+    "id": "2138781648254628190",
+    "author": "leploutos",
+    "posted": "2027-01-01T07:37+08:00",
+    "topic": "motion",
+    "kind": "report",
+    "en": {
+      "title": "A booster catch in Blender",
+      "note": "The creator describes repeated render reviews of a Python-built Blender scene without imported models",
+      "exercise": "Block out two moving arms and a cylinder, then inspect three frames around contact"
+    },
+    "zh": {
+      "title": "Blender 助推器捕获镜头",
+      "note": "作者说用 Python 在 Blender 里搭起场景，多轮渲染检查，没有导入外部模型",
+      "exercise": "用两根活动臂和圆柱体做白模，检查接触前后的三帧"
+    },
+    "zh-tw": {
+      "title": "Blender 助推器捕獲鏡頭",
+      "note": "作者說用 Python 在 Blender 裡搭起場景，多輪渲染檢查，沒有匯入外部模型",
+      "exercise": "用兩根活動臂和圓柱體做白模，檢查接觸前後的三影格"
+    }
+  },
+  {
+    "id": "2138780582855467465",
+    "author": "vishalsingh2972",
+    "posted": "2027-01-01T07:33+08:00",
+    "topic": "games",
+    "kind": "showcase",
+    "en": {
+      "title": "A city monster demo clip",
+      "note": "A showcase presents a New York game clip without establishing that a playable build is available",
+      "exercise": "Separate camera movement from visible player input when reviewing a demo"
+    },
+    "zh": {
+      "title": "城市巨兽演示片段",
+      "note": "展示帖放出纽约场景的游戏片段，现有记录无法确认是否有可玩版本",
+      "exercise": "看演示时把运镜和可观察到的玩家输入分别标注"
+    },
+    "zh-tw": {
+      "title": "城市巨獸示範片段",
+      "note": "展示文放出紐約場景的遊戲片段，現有記錄無法確認是否有可玩版本",
+      "exercise": "看示範時把運鏡和可觀察到的玩家輸入分別標注"
+    }
+  },
+  {
+    "id": "2138771866114203885",
+    "author": "fredrikalindh",
+    "posted": "2027-01-01T06:58+08:00",
+    "topic": "spaces",
+    "kind": "opinion",
+    "en": {
+      "title": "Planning an apartment in 3D",
+      "note": "A follow-up to the office project proposes the same approach for interior planning",
+      "exercise": "Measure a doorway and compare two layouts for clearance with the door open"
+    },
+    "zh": {
+      "title": "用三维模型规划公寓",
+      "note": "办公室项目的延伸讨论提出把同一思路用于公寓布局",
+      "exercise": "量出门宽，比较两套布局在开门后的通行空间"
+    },
+    "zh-tw": {
+      "title": "用3D模型規劃公寓",
+      "note": "辦公室專案的延伸討論提出把同一思路用於公寓版面",
+      "exercise": "量出門寬，比較兩套版面在開門後的通行空間"
+    }
+  },
+  {
+    "id": "2138753684049662173",
+    "author": "fewshott",
+    "posted": "2027-01-01T05:46+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "A party game and its trailer",
+      "note": "The author describes a game for friends with a narrated trailer made in the same project",
+      "exercise": "Explain one original rule with three shots, then ask a new player to try it"
+    },
+    "zh": {
+      "title": "聚会游戏和预告片",
+      "note": "作者说为朋友做了一款聚会游戏，项目还包含带旁白的预告片",
+      "exercise": "用三个镜头说明一条原创规则，再请新玩家试一轮"
+    },
+    "zh-tw": {
+      "title": "聚會遊戲和預告片",
+      "note": "作者說為朋友做了一款聚會遊戲，專案還包含帶旁白的預告片",
+      "exercise": "用三個鏡頭說明一條原創規則，再請新玩家試一輪"
+    }
+  },
+  {
+    "id": "2138798111850156096",
+    "author": "pwnies",
+    "posted": "2027-01-01T08:43+08:00",
+    "topic": "spaces",
+    "kind": "report",
+    "en": {
+      "title": "Repairing old 3D output",
+      "note": "The developer reports a fast second pass on problematic models from an earlier workflow",
+      "exercise": "Compare normals, dimensions and missing faces before and after one mesh repair"
+    },
+    "zh": {
+      "title": "修复旧项目的三维模型",
+      "note": "开发者说用另一套流程快速修正了旧游戏项目里的三维模型",
+      "exercise": "修复一张网格前后，对比法线、尺寸和缺面"
+    },
+    "zh-tw": {
+      "title": "修復舊專案的3D模型",
+      "note": "開發者說用另一套流程快速修正了舊遊戲專案裡的3D模型",
+      "exercise": "修復一張網格前後，對比法線、尺寸和缺面"
+    }
+  },
+  {
+    "id": "2138573624848355564",
+    "author": "GuchuanChen",
+    "posted": "2026-12-31T17:50+08:00",
+    "topic": "games",
+    "kind": "uncertain",
+    "en": {
+      "title": "A tank match with no model label",
+      "note": "The post describes temporary access and a tank test without explicitly naming the model used",
+      "exercise": "Save the model selector and a replay seed with the result of a toy match"
+    },
+    "zh": {
+      "title": "没有模型标识的坦克对战",
+      "note": "帖子提到短时获得权限并测试坦克对战，没有明确写出所用模型",
+      "exercise": "保存模型选择界面和回放种子，再记录一场模拟对局的结果"
+    },
+    "zh-tw": {
+      "title": "沒有模型標示的坦克對戰",
+      "note": "貼文提到短時獲得權限並測試坦克對戰，沒有明確寫出所用模型",
+      "exercise": "保存模型選擇界面和回放種子，再記錄一場模擬對局的結果"
+    }
+  },
+  {
+    "id": "2138773022118969383",
+    "author": "fredrikalindh",
+    "posted": "2027-01-01T07:03+08:00",
+    "topic": "spaces",
+    "kind": "report",
+    "en": {
+      "title": "A sandworm model",
+      "note": "The reply attributes only the worm to the assistant, leaving the rest of the scene outside the claim",
+      "exercise": "Label generated and hand-built objects separately in a scene inventory"
+    },
+    "zh": {
+      "title": "沙虫模型",
+      "note": "回复仅把沙虫的制作归给助手，其余场景不在声明范围内",
+      "exercise": "在场景清单中分开标注生成物件和手工物件"
+    },
+    "zh-tw": {
+      "title": "沙蟲模型",
+      "note": "回覆僅把沙蟲的製作歸給助手，其餘場景不在聲明範圍內",
+      "exercise": "在場景清單中分開標注生成物件和手工物件"
+    }
+  },
+  {
+    "id": "2138593867134095460",
+    "author": "EthanAI_Lab",
+    "posted": "2026-12-31T19:11+08:00",
+    "topic": "motion",
+    "kind": "report",
+    "en": {
+      "title": "A tug of war over a brush",
+      "note": "The maker describes a code animation of a person and a pelican reaching for the same brush",
+      "exercise": "Plot two reach arcs and make their endpoints meet on the same frame"
+    },
+    "zh": {
+      "title": "争抢画笔的动画",
+      "note": "作者描述了一段人和鹈鹕抢画笔的代码动画",
+      "exercise": "画两条伸手轨迹，让终点在同一帧相遇"
+    },
+    "zh-tw": {
+      "title": "爭搶畫筆的動畫",
+      "note": "作者描述了一段人和鵜鶘搶畫筆的程式碼動畫",
+      "exercise": "畫兩條伸手軌跡，讓終點在同一影格相遇"
+    }
+  },
+  {
+    "id": "2138744683199185180",
+    "author": "EmilioSchwaiger",
+    "posted": "2027-01-01T05:10+08:00",
+    "topic": "science",
+    "kind": "showcase",
+    "en": {
+      "title": "Inside a film camera",
+      "note": "A shared demo traces light from lens to film through a rangefinder described as having 67 parts",
+      "exercise": "Sketch a lens, shutter and film plane on one axis, then check which rays stop when the shutter closes"
+    },
+    "zh": {
+      "title": "拆开一台胶片相机",
+      "note": "转发的演示展示了据称由 67 个零件组成的旁轴相机，从镜头一路追踪光线到胶片",
+      "exercise": "把镜头、快门和胶片画在同一轴上，检查关上快门后哪些光线会被挡住"
+    },
+    "zh-tw": {
+      "title": "拆開一台底片相機",
+      "note": "轉發的示範展示了據稱由 67 個零件組成的旁軸相機，從鏡頭一路追蹤光線到底片",
+      "exercise": "把鏡頭、快門和底片畫在同一軸上，檢查關上快門後哪些光線會被擋住"
+    }
+  },
+  {
+    "id": "2138810850987389094",
+    "author": "konemuted",
+    "posted": "2027-01-01T09:33+08:00",
+    "topic": "games",
+    "kind": "relay",
+    "en": {
+      "title": "Chomp Kart on stream",
+      "note": "A viewer describes xQc showing a game built around growing by collecting smaller objects",
+      "exercise": "Plot how a circular player’s turning radius changes with size"
+    },
+    "zh": {
+      "title": "直播中的 Chomp Kart",
+      "note": "观众转述 xQc 展示了一款通过收集小物体不断成长的游戏",
+      "exercise": "画出圆形玩家的转弯半径随尺寸变化的曲线"
+    },
+    "zh-tw": {
+      "title": "直播中的 Chomp Kart",
+      "note": "觀眾轉述 xQc 展示了一款通過收集小物體不斷成長的遊戲",
+      "exercise": "畫出圓形玩家的轉彎半徑隨尺寸變化的曲線"
+    }
+  },
+  {
+    "id": "2138809885504774353",
+    "author": "sonuv_dev",
+    "posted": "2027-01-01T09:29+08:00",
+    "topic": "science",
+    "kind": "showcase",
+    "en": {
+      "title": "From a chip to a silicon atom",
+      "note": "A showcase describes a GPU explorer with a continuous zoom across several orders of magnitude",
+      "exercise": "Add a scale bar to three nested diagrams and verify units at each transition"
+    },
+    "zh": {
+      "title": "从芯片推近到硅原子",
+      "note": "展示帖介绍了一段从整颗 GPU 一路推进到原子尺度的可视化",
+      "exercise": "给三张逐级放大的示意图加比例尺，逐次核对单位"
+    },
+    "zh-tw": {
+      "title": "從晶片推近到矽原子",
+      "note": "展示文介紹了一段從整顆 GPU 一路推進到原子尺度的可視化",
+      "exercise": "給三張逐級放大的示意圖加比例尺，逐次核對單位"
+    }
+  },
+  {
+    "id": "2138755227503186037",
+    "author": "LuxVeritasAeter",
+    "posted": "2027-01-01T05:52+08:00",
+    "topic": "tools",
+    "kind": "report",
+    "en": {
+      "title": "An agent workspace inventory",
+      "note": "The author starts a model transition by reviewing old helpers, memories and skills",
+      "exercise": "Produce a read-only inventory with last use and dependencies, and flag unknowns for review"
+    },
+    "zh": {
+      "title": "清点智能体工作区",
+      "note": "作者在换模型时先检查旧助手、记忆和技能是否仍然有用",
+      "exercise": "只读列出最近使用时间和依赖，把不确定的条目标为待审"
+    },
+    "zh-tw": {
+      "title": "清點代理工作區",
+      "note": "作者在換模型時先檢查舊助手、記憶和技能是否仍然有用",
+      "exercise": "只讀列出最近使用時間和依賴，把不確定的條目標為待審"
+    }
+  },
+  {
+    "id": "2138816600707129409",
+    "author": "mandarjog",
+    "posted": "2027-01-01T09:56+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "From strategy map to cockpit",
+      "note": "The post describes a desert strategy prototype with resource collection and controllable aircraft",
+      "exercise": "Switch between map and vehicle views and check that both preserve the same coordinates"
+    },
+    "zh": {
+      "title": "从战略地图切到驾驶舱",
+      "note": "帖子介绍了一款沙漠策略原型，既能采集资源也能驾驶飞行器",
+      "exercise": "切换地图视角和载具视角，核对坐标能否保持一致"
+    },
+    "zh-tw": {
+      "title": "從戰略地圖切到駕駛艙",
+      "note": "貼文介紹了一款沙漠策略原型，既能採集資源也能駕駛飛行器",
+      "exercise": "切換地圖視角和載具視角，核對坐標能否保持一致"
+    }
+  },
+  {
+    "id": "2138816470952112132",
+    "author": "rdoar4",
+    "posted": "2027-01-01T09:55+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "A handheld world in 3D",
+      "note": "The poster describes translating a childhood handheld game into a 3D project in a day",
+      "exercise": "Invent a tiny tile map and check that its paths still connect after extrusion"
+    },
+    "zh": {
+      "title": "把掌机世界搬进三维空间",
+      "note": "发帖人说花一天时间把童年掌机游戏做成了三维项目",
+      "exercise": "自画一张小型格子地图，挤出立体地形后检查路径连通性"
+    },
+    "zh-tw": {
+      "title": "把掌機世界搬進3D空間",
+      "note": "發文者說花一天時間把童年掌機遊戲做成了3D專案",
+      "exercise": "自畫一張小型格子地圖，擠出立體地形後檢查路徑連通性"
+    }
+  },
+  {
+    "id": "2138748895568269358",
+    "author": "BrandonBark",
+    "posted": "2027-01-01T05:27+08:00",
+    "topic": "science",
+    "kind": "report",
+    "en": {
+      "title": "A simulated quadruped",
+      "note": "A post shows a four-legged robot attributed to a modeling and simulation workflow",
+      "exercise": "Plot the foot contact intervals for a slow walk and count grounded feet per frame"
+    },
+    "zh": {
+      "title": "四足机器人仿真",
+      "note": "帖子展示了用建模与仿真流程搭建的四足机器人",
+      "exercise": "画出慢走时四只脚的接地时段，逐帧统计落地数量"
+    },
+    "zh-tw": {
+      "title": "四足機器人模擬",
+      "note": "貼文展示了用建模與模擬流程搭建的四足機器人",
+      "exercise": "畫出慢走時四隻腳的接地時段，逐影格統計落地數量"
+    }
+  },
+  {
+    "id": "2138793330519560228",
+    "author": "tejashaveridev",
+    "posted": "2027-01-01T08:24+08:00",
+    "topic": "spaces",
+    "kind": "report",
+    "en": {
+      "title": "A scene from one still",
+      "note": "The creator describes using a generated image as art direction for a 3D reconstruction",
+      "exercise": "Match a horizon and two vanishing points, then move the camera to reveal unseen areas"
+    },
+    "zh": {
+      "title": "单张图片搭出场景",
+      "note": "作者描述了把一张生成图作为美术参考，再重建三维场景的流程",
+      "exercise": "对齐地平线与两个消失点，再移动镜头检查原图看不到的区域"
+    },
+    "zh-tw": {
+      "title": "單張圖片搭出場景",
+      "note": "作者描述了把一張生成圖作為美術參考，再重建3D場景的流程",
+      "exercise": "對齊地平線與兩個消失點，再移動鏡頭檢查原圖看不到的區域"
+    }
+  },
+  {
+    "id": "2138761193645117775",
+    "author": "helm20348",
+    "posted": "2027-01-01T06:16+08:00",
+    "topic": "motion",
+    "kind": "report",
+    "en": {
+      "title": "Horses and articulated armor",
+      "note": "A reply credits the model with horses, their armor and the animation",
+      "exercise": "Attach a simple plate to a moving joint and inspect the extremes for overlap"
+    },
+    "zh": {
+      "title": "战马与活动护甲",
+      "note": "回复把马匹、护甲及动画都归为模型产出",
+      "exercise": "把一块护板挂到活动关节上，检查两个极限位置的穿插"
+    },
+    "zh-tw": {
+      "title": "戰馬與活動護甲",
+      "note": "回覆把馬匹、護甲及動畫都歸為模型產出",
+      "exercise": "把一塊護板掛到活動關節上，檢查兩個極限位置的穿插"
+    }
+  },
+  {
+    "id": "2138807670035636271",
+    "author": "BananaXooee",
+    "posted": "2027-01-01T09:21+08:00",
+    "topic": "motion",
+    "kind": "report",
+    "en": {
+      "title": "A custom engine and an edit",
+      "note": "The author attributes both the renderer and the sequence edit to the same assistant",
+      "exercise": "Write a shot manifest with start and end frames and check for gaps during export"
+    },
+    "zh": {
+      "title": "自写引擎与剪辑",
+      "note": "作者称渲染引擎和片段编排都由同一助手完成",
+      "exercise": "列出每个镜头的起止帧，导出时逐段检查有没有断帧"
+    },
+    "zh-tw": {
+      "title": "自寫引擎與剪輯",
+      "note": "作者稱渲染引擎和片段編排都由同一助手完成",
+      "exercise": "列出每個鏡頭的起止影格，匯出時逐段檢查有沒有斷影格"
+    }
+  },
+  {
+    "id": "2138774546580947356",
+    "author": "siennasianchen",
+    "posted": "2027-01-01T07:09+08:00",
+    "topic": "motion",
+    "kind": "report",
+    "en": {
+      "title": "A fully coded video claim",
+      "note": "The post attributes the entire clip to code but the notes give no implementation details",
+      "exercise": "Render a ten-frame test twice and compare the frame sequence and timestamps"
+    },
+    "zh": {
+      "title": "全代码视频的制作声明",
+      "note": "发帖人称整段视频都由代码制作，现有记录中没有实现细节",
+      "exercise": "重复渲染同一段十帧测试，对比画面顺序和时间戳"
+    },
+    "zh-tw": {
+      "title": "全程式碼影片的製作聲明",
+      "note": "發文者稱整段影片都由程式碼製作，現有記錄中沒有實現細節",
+      "exercise": "重復渲染同一段十影格測試，對比畫面順序和時間戳"
+    }
+  },
+  {
+    "id": "2138801433667571771",
+    "author": "deepak_twt_",
+    "posted": "2027-01-01T08:56+08:00",
+    "topic": "motion",
+    "kind": "relay",
+    "en": {
+      "title": "A short animated episode",
+      "note": "A viewer mentions a two-minute animation and further episodes on stream",
+      "exercise": "Track one prop’s position and color across a short original storyboard"
+    },
+    "zh": {
+      "title": "一集短动画",
+      "note": "观众转述直播中出现了约两分钟的动画和后续集数",
+      "exercise": "在自己的短分镜里追踪同一道具的位置和颜色"
+    },
+    "zh-tw": {
+      "title": "一集短動畫",
+      "note": "觀眾轉述直播中出現了約兩分鐘的動畫和後續集數",
+      "exercise": "在自己的短分鏡里追蹤同一道具的位置和顏色"
+    }
+  },
+  {
+    "id": "2138805871497056461",
+    "author": "deepak_twt_",
+    "posted": "2027-01-01T09:13+08:00",
+    "topic": "motion",
+    "kind": "relay",
+    "en": {
+      "title": "An animated poker story",
+      "note": "Another post by the same viewer describes a poker-themed animation, possibly part of the same series",
+      "exercise": "Draw a seating chart and check the screen direction of each eyeline across cuts"
+    },
+    "zh": {
+      "title": "扑克题材动画",
+      "note": "同一观众还提到扑克题材动画，可能与前一条属于同一系列",
+      "exercise": "画座位图，核对切镜前后每个人的视线方向"
+    },
+    "zh-tw": {
+      "title": "撲克題材動畫",
+      "note": "同一觀眾還提到撲克題材動畫，可能與前一條屬於同一系列",
+      "exercise": "畫座位圖，核對切鏡前後每個人的視線方向"
+    }
+  },
+  {
+    "id": "2138809114188804338",
+    "author": "mattyapro",
+    "posted": "2027-01-01T09:26+08:00",
+    "topic": "science",
+    "kind": "relay",
+    "en": {
+      "title": "A house with live physics",
+      "note": "A stream recap describes a house simulation with live assistance during the session",
+      "exercise": "Stack a few simple blocks and record when each settles after a small nudge"
+    },
+    "zh": {
+      "title": "带实时物理的房屋",
+      "note": "直播转述提到一栋带实时物理的房屋，过程中有人在线协助",
+      "exercise": "堆几块积木，轻推后记下每块重新静止的时间"
+    },
+    "zh-tw": {
+      "title": "帶即時物理的房屋",
+      "note": "直播轉述提到一棟帶即時物理的房屋，過程中有人在線協助",
+      "exercise": "堆幾塊積木，輕推後記下每塊重新靜止的時間"
+    }
+  },
+  {
+    "id": "2138795761139855543",
+    "author": "TeslaSpaceXSI",
+    "posted": "2027-01-01T08:33+08:00",
+    "topic": "science",
+    "kind": "showcase",
+    "en": {
+      "title": "A torn magazine spread",
+      "note": "A post describes software that matches the edges of shuffled strips from a historical magazine",
+      "exercise": "Slice your own illustration into twelve strips, shuffle them and score the restored adjacencies"
+    },
+    "zh": {
+      "title": "拼回杂志跨页",
+      "note": "帖子介绍了一种按边缘匹配打乱纸条、还原旧杂志跨页的做法",
+      "exercise": "把自己的插画切成十二条打乱，按相邻关系正确的数量评分"
+    },
+    "zh-tw": {
+      "title": "拼回雜誌跨頁",
+      "note": "貼文介紹了一種按邊緣匹配打亂紙條、還原舊雜誌跨頁的做法",
+      "exercise": "把自己的插畫切成十二條打亂，按相鄰關係正確的數量評分"
+    }
+  },
+  {
+    "id": "2138744056725295451",
+    "author": "SharmaBits",
+    "posted": "2027-01-01T05:08+08:00",
+    "topic": "science",
+    "kind": "report",
+    "en": {
+      "title": "A control group for chip design",
+      "note": "The engineer describes requesting an independent set of controls for a multi-day experiment",
+      "exercise": "List the variables held fixed and trace each proposed comparison to a baseline"
+    },
+    "zh": {
+      "title": "芯片实验的对照组",
+      "note": "工程师说为一项持续多天的实验另设了一组独立对照",
+      "exercise": "列出固定变量，给每组对照标明基准"
+    },
+    "zh-tw": {
+      "title": "晶片實驗的對照組",
+      "note": "工程師說為一項持續多天的實驗另設了一組獨立對照",
+      "exercise": "列出固定變量，給每組對照標明基準"
+    }
+  },
+  {
+    "id": "2138771147223421148",
+    "author": "0xShuuu",
+    "posted": "2027-01-01T06:55+08:00",
+    "topic": "motion",
+    "kind": "report",
+    "en": {
+      "title": "From a flat image to a 2D rig",
+      "note": "The creator describes a local Spine2D workflow separating eyes, hair and face into layers before rigging",
+      "exercise": "Use your own drawing, rotate the head slightly and inspect the layer edges for holes"
+    },
+    "zh": {
+      "title": "从平面图到二维骨架",
+      "note": "作者介绍了本地 Spine2D 流程，先分出眼睛、头发和脸部图层，再绑定骨骼",
+      "exercise": "用自己的画稿微微转动头部，检查图层交界处有没有空洞"
+    },
+    "zh-tw": {
+      "title": "從平面圖到二維骨架",
+      "note": "作者介紹了本機 Spine2D 流程，先分出眼睛、頭髮和臉部圖層，再綁定骨骼",
+      "exercise": "用自己的畫稿微微轉動頭部，檢查圖層交界處有沒有空洞"
+    }
+  },
+  {
+    "id": "2138811278646775897",
+    "author": "SharmaBits",
+    "posted": "2027-01-01T09:35+08:00",
+    "topic": "tools",
+    "kind": "report",
+    "en": {
+      "title": "A second review of planned runs",
+      "note": "The engineer describes asking a second assistant to cross-check three scheduled runs before execution",
+      "exercise": "Review a mock schedule for missing inputs or conflicting output paths and leave execution disabled"
+    },
+    "zh": {
+      "title": "复查待运行的实验",
+      "note": "工程师说在执行前请另一款助手交叉检查了三组待运行实验",
+      "exercise": "用模拟计划检查缺失输入与输出路径冲突，保持执行关闭"
+    },
+    "zh-tw": {
+      "title": "復查待執行的實驗",
+      "note": "工程師說在執行前請另一款助手交叉檢查了三組待執行實驗",
+      "exercise": "用模擬計劃檢查缺失輸入與輸出路徑衝突，保持執行關閉"
+    }
+  }
+]
