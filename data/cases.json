@@ -2440,5 +2440,137 @@
       "note": "貼文展示水上飛機的飛行和水花效果，聲稱引擎與效果來自 Grok 5，沒有註明原開發者",
       "exercise": "逐影格檢查模型離開水面後，水花從哪一影格開始停止產生"
     }
+  },
+  {
+    "id": "2138972477401248095",
+    "author": "notjazii",
+    "posted": "2027-01-01T20:15+08:00",
+    "topic": "motion",
+    "kind": "report",
+    "en": {
+      "title": "A 15-second motion study",
+      "note": "The creator says Grok 5 made this short 2D sequence in about twenty minutes",
+      "exercise": "Mark each cut on a timeline and compare the pauses before and after it"
+    },
+    "zh": {
+      "title": "15 秒的二维动效",
+      "note": "作者说请 Grok 5 制作这段二维动效，大约 20 分钟后拿到了成片",
+      "exercise": "把每次转场标在时间轴上，比较转场前后的停顿长度"
+    },
+    "zh-tw": {
+      "title": "15 秒的二維動態設計",
+      "note": "作者說請 Grok 5 製作這段二維動畫，大約 20 分鐘後拿到成片",
+      "exercise": "在時間軸標出每次轉場，比較轉場前後的停頓長度"
+    }
+  },
+  {
+    "id": "2138996490949242986",
+    "author": "wesbos",
+    "posted": "2027-01-01T21:51+08:00",
+    "topic": "science",
+    "kind": "report",
+    "en": {
+      "title": "25 toys for a 3D printer",
+      "note": "Wes Bos says Grok 5 tested toy designs for strength, printability and assembly before making a showcase video",
+      "exercise": "Pick one joint and check its clearance and overhangs in a slicer before printing"
+    },
+    "zh": {
+      "title": "25 款可打印的玩具",
+      "note": "Wes Bos 说 Grok 5 先模拟测试玩具的强度、打印和装配难度，再制作了展示视频",
+      "exercise": "挑一个玩具关节，在切片软件里检查装配间隙和悬垂角度"
+    },
+    "zh-tw": {
+      "title": "25 款可列印的玩具",
+      "note": "Wes Bos 說 Grok 5 先模擬測試玩具的強度、列印與組裝難度，再製作展示影片",
+      "exercise": "挑一個玩具關節，在切片軟體裡檢查組裝間隙和懸垂角度"
+    }
+  },
+  {
+    "id": "2138993111816876234",
+    "author": "mikepat711",
+    "posted": "2027-01-01T21:37+08:00",
+    "topic": "motion",
+    "kind": "report",
+    "en": {
+      "title": "How the power grid works",
+      "note": "The author gave Grok 5 access to an existing rendering pipeline and credits it with the script and animation",
+      "exercise": "Pause at the transformer and check how the voltage labels change between the two sides"
+    },
+    "zh": {
+      "title": "一盏灯背后的电网",
+      "note": "作者给 Grok 5 接入已有的渲染工具，称讲稿和动画都由它完成",
+      "exercise": "在变压器的镜头暂停，对照两侧的电压标注，找出电压在哪一步降低"
+    },
+    "zh-tw": {
+      "title": "一盞燈背後的電網",
+      "note": "作者將既有的渲染工具接給 Grok 5，表示講稿和動畫都由它完成",
+      "exercise": "在變壓器的畫面暫停，比對兩側的電壓標示，找出電壓在哪一步降低"
+    }
+  },
+  {
+    "id": "2138985934985327035",
+    "author": "notjazii",
+    "posted": "2027-01-01T21:09+08:00",
+    "topic": "spaces",
+    "kind": "report",
+    "en": {
+      "title": "A cherry tree in one HTML file",
+      "note": "The author says Grok 5 built this Three.js scene in one HTML file without external assets",
+      "exercise": "Reload a local copy offline and check which parts of the tree still appear"
+    },
+    "zh": {
+      "title": "一个 HTML 文件里的樱花树",
+      "note": "作者说 Grok 5 用 Three.js 搭好樱花树场景，整个场景放在一个 HTML 文件里，没有使用外部素材",
+      "exercise": "断网重新打开本地文件，检查树干、花朵和背景是否仍能显示"
+    },
+    "zh-tw": {
+      "title": "一個 HTML 檔案裡的櫻花樹",
+      "note": "作者說 Grok 5 用 Three.js 建立櫻花樹場景，整個場景放在一個 HTML 檔案裡，沒有使用外部素材",
+      "exercise": "離線重開本機檔案，檢查樹幹、花朵和背景是否仍能顯示"
+    }
+  },
+  {
+    "id": "2138978800562311375",
+    "author": "XRuturaj_",
+    "posted": "2027-01-01T20:41+08:00",
+    "topic": "science",
+    "kind": "report",
+    "en": {
+      "title": "Shattered glass in reverse",
+      "note": "The creator describes an interactive Grok 5 simulation with breaking glass, explosions, water and real-time reversal",
+      "exercise": "Track one shard through a forward and reverse cycle and compare its starting and ending positions"
+    },
+    "zh": {
+      "title": "让碎玻璃倒着拼回去",
+      "note": "作者用 Grok 5 制作了交互式三维模拟，展示玻璃破碎、爆炸、水流和实时倒放",
+      "exercise": "跟踪一块碎片，正放再倒放，比较起点和终点是否重合"
+    },
+    "zh-tw": {
+      "title": "讓碎玻璃倒著拼回去",
+      "note": "作者用 Grok 5 製作互動式三維模擬，展示玻璃碎裂、爆炸、水流與即時倒放",
+      "exercise": "追蹤一塊碎片，正放再倒放，比較起點和終點是否重合"
+    }
+  },
+  {
+    "id": "2138982084782051809",
+    "author": "ektelligence",
+    "posted": "2027-01-01T20:54+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "Driving through Los Angeles",
+      "note": "The developer says Grok 5 spent nine hours on a driving game set in Los Angeles and shares a playable version in the post",
+      "exercise": "Drive through the same intersection at two speeds and check for missed collisions"
+    },
+    "zh": {
+      "title": "开车穿行洛杉矶街头",
+      "note": "开发者说 Grok 5 花了九小时制作这款洛杉矶驾驶游戏，原帖附有试玩链接",
+      "exercise": "用两种速度驶过同一个路口，检查车辆是否穿过障碍物"
+    },
+    "zh-tw": {
+      "title": "開車穿梭洛杉磯街頭",
+      "note": "開發者說 Grok 5 花了九小時製作這款洛杉磯駕駛遊戲，原文附有試玩連結",
+      "exercise": "用兩種速度駛過同一個路口，檢查車輛是否穿過障礙物"
+    }
   }
 ]
