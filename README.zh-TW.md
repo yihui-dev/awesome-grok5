@@ -18,6 +18,19 @@
 >
 > 署名為發文帳號，原始媒體權利歸各自權利人。插圖與練習由 Skillry 獨立編寫，均非原作截圖或作者提示詞
 
+## 用 Skillry 動手試試
+
+這些 Skill 由編輯為練習挑選，原作者的實際做法請看對應原文
+
+| 案例 | Skill | 動手練習 |
+|:--|:--|:--|
+| [漫步曼哈頓](#post-2138740997534212226) | [Scroll Journey Website](https://skillry.dev/zh-tw/skills/bs-scroll-journey-website?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=zh_tw_picks_walk) | 用三張街景照片做一個捲動網頁，從捷運出口一路走到街角小店 |
+| [把用量畫成沙雨](#post-2138758428969615707) | [One Dot Brand Story](https://skillry.dev/zh-tw/skills/bs-one-dot-brand-story?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=zh_tw_picks_dots) | 從一個點開始，逐步呈現使用者人數的成長，再讓點陣聚成標誌 |
+| [瀏覽器賽車 Grand Detour](#post-2138746628949639177) | [Smash Title](https://skillry.dev/zh-tw/skills/bs-heading-smash-title?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=zh_tw_picks_race) | 替賽車解說做片頭，起跑前一拍切到黑底賽道名稱 |
+| [腕表擒縱機構實驗](#post-2138762897509716000) | [Technical-Drawing Launch Promo](https://skillry.dev/zh-tw/skills/bs-hyperframes-technical-drawing-promo?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=zh_tw_picks_watch) | 用工程引線標出腕錶機芯裡的擒縱輪和擒縱叉 |
+| [軌道上的跑車](#post-2138800478729457759) | [Starlit Deck](https://skillry.dev/zh-tw/skills/bs-starlit-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=zh_tw_picks_orbit) | 用三頁星空主題投影片說明發射、運行軌跡和目前位置 |
+| [八項視覺任務](#post-2138750715749421178) | [KPI Quad Strip](https://skillry.dev/zh-tw/skills/bs-motion-clean-kpi-quad-strip?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=zh_tw_picks_compare) | 記錄四項視覺任務的耗時，再用堆疊長條圖呈現各自占比 |
+
 ## 依主題瀏覽
 
 [動態與聲音 · 27](#motion)　[遊戲 · 21](#games)　[3D 場景 · 10](#spaces)　[工程實驗 · 7](#science)　[開發工具 · 7](#tools)　[對照評測 · 7](#reviews)
@@ -77,6 +90,8 @@
 Rauch 說他把閘道的 token 分布畫成 WebGL 沙雨，顆粒分組落下，聲音也隨之變化
 
 **動手試試**　把模擬資料分進八個槽，累計 100 次後暫停，逐槽核對有沒有丟粒
+
+相關 Skill · [One Dot Brand Story](https://skillry.dev/zh-tw/skills/bs-one-dot-brand-story?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=zh_tw_case_dots)
 
 <a id="post-2138804479114039735"></a>
 
@@ -332,6 +347,8 @@ Matthew Berman 分享了一個刻意追求浮誇效果的短片實驗
 
 **動手試試**　保存一組轉向輸入，用三檔抓地力回放同一個彎道
 
+相關 Skill · [Smash Title](https://skillry.dev/zh-tw/skills/bs-heading-smash-title?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=zh_tw_case_race)
+
 <a id="post-2138738992590041482"></a>
 
 ### 逐輪打磨遊戲環境
@@ -526,6 +543,8 @@ JasonBud 稱這座可漫遊的城市有地鐵入口和室內空間，連腳手�
 
 **動手試試**　先給一個路口的四棟樓分配地址，測試從人行道進門時會不會穿牆
 
+相關 Skill · [Scroll Journey Website](https://skillry.dev/zh-tw/skills/bs-scroll-journey-website?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=zh_tw_case_walk)
+
 <a id="post-2138740206299681126"></a>
 
 ### 從舊照片找回一座島
@@ -565,6 +584,8 @@ JasonBud 稱這座可漫遊的城市有地鐵入口和室內空間，連腳手�
 貼文介紹了帶小遊戲的3D Starman 軌道追蹤器
 
 **動手試試**　畫出三個帶時間戳的樣本位置，標出插值路段
+
+相關 Skill · [Starlit Deck](https://skillry.dev/zh-tw/skills/bs-starlit-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=zh_tw_case_orbit)
 
 <a id="post-2138756600773189946"></a>
 
@@ -629,6 +650,8 @@ JasonBud 稱這座可漫遊的城市有地鐵入口和室內空間，連腳手�
 作者說先為同軸擒縱機構做基準模擬，再對照多種方案，最後做了放大模型
 
 **動手試試**　畫出一次走時的關鍵位置，逐步標注齒輪與撥桿的接觸點
+
+相關 Skill · [Technical-Drawing Launch Promo](https://skillry.dev/zh-tw/skills/bs-hyperframes-technical-drawing-promo?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=zh_tw_case_watch)
 
 <a id="post-2138744683199185180"></a>
 
@@ -827,6 +850,8 @@ Davis 比較了單線程和多代理流程在3D細節與耗時上的差別
 一項橫向比較涵蓋 Blender、GLSL、控制台界面和技術 SVG 繪圖
 
 **動手試試**　鎖定視窗和輸出格式，分別評估版式與準確性
+
+相關 Skill · [KPI Quad Strip](https://skillry.dev/zh-tw/skills/bs-motion-clean-kpi-quad-strip?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=zh_tw_case_compare)
 
 <a id="post-2138796831551504490"></a>
 

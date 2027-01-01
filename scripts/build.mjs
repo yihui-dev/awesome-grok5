@@ -138,6 +138,79 @@ const editions = [
   },
 ];
 
+// These exercises are editorial pairings, independent of the original posts.
+// Keep the short placement key stable when editing the localized text.
+const skillPicks = [
+  {
+    post: '2138740997534212226', key: 'walk',
+    slug: 'bs-scroll-journey-website', name: 'Scroll Journey Website',
+    task: [
+      'Turn three street photos into a scrolling walk from a subway exit to a storefront',
+      '用三张街景照片做一个滚动网页，从地铁口一路走到街角小店',
+      '用三張街景照片做一個捲動網頁，從捷運出口一路走到街角小店',
+    ],
+  },
+  {
+    post: '2138758428969615707', key: 'dots',
+    slug: 'bs-one-dot-brand-story', name: 'One Dot Brand Story',
+    task: [
+      'Start with one dot, count up to a milestone and bring the dots back into your logo',
+      '从一个点开始，逐步呈现用户数的增长，再让点阵聚成标志',
+      '從一個點開始，逐步呈現使用者人數的成長，再讓點陣聚成標誌',
+    ],
+  },
+  {
+    post: '2138746628949639177', key: 'race',
+    slug: 'bs-heading-smash-title', name: 'Smash Title',
+    task: [
+      'Cut from your race introduction to the track name on black just before the start',
+      '给赛车解说做片头，起跑前一拍切到黑底赛道名',
+      '替賽車解說做片頭，起跑前一拍切到黑底賽道名稱',
+    ],
+  },
+  {
+    post: '2138762897509716000', key: 'watch',
+    slug: 'bs-hyperframes-technical-drawing-promo', name: 'Technical-Drawing Launch Promo',
+    task: [
+      'Use drafting lines to label the escape wheel and anchor in a watch mechanism',
+      '用工程引线标出腕表机芯里的擒纵轮和擒纵叉',
+      '用工程引線標出腕錶機芯裡的擒縱輪和擒縱叉',
+    ],
+  },
+  {
+    post: '2138800478729457759', key: 'orbit',
+    slug: 'bs-starlit-deck', name: 'Starlit Deck',
+    task: [
+      'Explain an orbit in three slides covering launch, trajectory and current position',
+      '用三页星空主题幻灯片讲清发射、运行轨迹和当前位置',
+      '用三頁星空主題投影片說明發射、運行軌跡和目前位置',
+    ],
+  },
+  {
+    post: '2138750715749421178', key: 'compare',
+    slug: 'bs-motion-clean-kpi-quad-strip', name: 'KPI Quad Strip',
+    task: [
+      'Time four visual tasks and show how much of the total each one took',
+      '记录四项视觉任务的耗时，再用堆叠条展示各自占比',
+      '記錄四項視覺任務的耗時，再用堆疊長條圖呈現各自占比',
+    ],
+  },
+];
+const skillCopy = [
+  ['Try these Skillry Skills', 'We paired each case with a Skill for a new exercise. These suggestions do not describe the original creator’s workflow', 'Case', 'Your next experiment', 'Related Skill'],
+  ['用 Skillry 动手试试', '这些 Skill 由编辑为练习挑选，原作者的实际做法请看对应原帖', '案例', '动手练习', '相关 Skill'],
+  ['用 Skillry 動手試試', '這些 Skill 由編輯為練習挑選，原作者的實際做法請看對應原文', '案例', '動手練習', '相關 Skill'],
+];
+for (const field of ['slug', 'key', 'post']) {
+  assert.equal(new Set(skillPicks.map((p) => p[field])).size, skillPicks.length);
+}
+for (const pick of skillPicks) {
+  assert(rows.some((row) => row.id === pick.post));
+  assert(/^bs-[a-z0-9-]+$/.test(pick.slug) && /^[a-z]+$/.test(pick.key));
+  assert.equal(pick.task.length, languages.length);
+  for (const task of pick.task) assert(task.trim() && !/[\p{P}\s]$/u.test(task) && !task.includes('|'));
+}
+
 for (const [i, e] of editions.entries()) {
   const lang = languages[i];
   function skillry(path, place) {
@@ -153,6 +226,19 @@ for (const [i, e] of editions.entries()) {
     links.add(url);
     return url;
   }
+  const [heading, note, caseLabel, exercise, related] = skillCopy[i];
+  function skillLink(pick, placement) {
+    const url = skillry('/skills/' + pick.slug, placement + '_' + pick.key);
+    return '[' + pick.name + '](' + url + ')';
+  }
+  const skillTable = [
+    '| ' + caseLabel + ' | Skill | ' + exercise + ' |',
+    '|:--|:--|:--|',
+    ...skillPicks.map((pick) => {
+      const title = rows.find((row) => row.id === pick.post)[lang].title;
+      return '| [' + title + '](#post-' + pick.post + ') | ' + skillLink(pick, 'picks') + ' | ' + pick.task[i] + ' |';
+    }),
+  ].join('\n');
   const parts = [
     labels
       .map((label, j) =>
@@ -171,6 +257,9 @@ for (const [i, e] of editions.entries()) {
       .join(' · '),
     `[${e.browse}](${skillry('/ai-videos', 'hero_hub')}) · [${e.skills}](${skillry('/skills/output/video', 'hero_skills')})`,
     '> ' + e.note + '\n>\n> ' + e.credit,
+    '## ' + heading,
+    note,
+    skillTable,
     '## ' + e.index,
     topics
       .map(
@@ -184,11 +273,13 @@ for (const [i, e] of editions.entries()) {
     parts.push(`<a id="${t}"></a>\n\n## ${e.topics[j]}`);
     for (const r of rows.filter((r) => r.topic === t)) {
       const copy = r[lang];
+      const pick = skillPicks.find((p) => p.post === r.id);
       parts.push(
         `<a id="post-${r.id}"></a>\n\n### ${copy.title}`,
         `[@${r.author}](https://x.com/${r.author}/status/${r.id}) · ${e.kinds[kinds.indexOf(r.kind)]} · ${r.posted.slice(0, 10)}`,
         copy.note,
         `**${e.try}**　${copy.exercise}`,
+        ...(pick ? [related + ' · ' + skillLink(pick, 'case')] : []),
       );
     }
   }
@@ -196,6 +287,7 @@ for (const [i, e] of editions.entries()) {
   for (const [, anchor] of body.matchAll(/\]\(#([\w-]+)\)/g))
     assert(body.includes(`id="${anchor}"`));
   assert.equal((body.match(/https:\/\/x\.com\//g) ?? []).length, rows.length);
+  assert.equal((body.match(/\/skills\/bs-/g) ?? []).length, skillPicks.length * 2);
   emit(files[i], body);
 }
 console.log(

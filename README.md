@@ -18,6 +18,19 @@ How do you check whether a virtual street is walkable, a grain of sand represent
 >
 > Handles credit the posting accounts. Linked media belongs to its respective owners. The illustrations and exercises are original editorial work by Skillry. They are not screenshots or creator prompts
 
+## Try these Skillry Skills
+
+We paired each case with a Skill for a new exercise. These suggestions do not describe the original creator’s workflow
+
+| Case | Skill | Your next experiment |
+|:--|:--|:--|
+| [A walk through Manhattan](#post-2138740997534212226) | [Scroll Journey Website](https://skillry.dev/skills/bs-scroll-journey-website?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=en_picks_walk) | Turn three street photos into a scrolling walk from a subway exit to a storefront |
+| [Token traffic as falling sand](#post-2138758428969615707) | [One Dot Brand Story](https://skillry.dev/skills/bs-one-dot-brand-story?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=en_picks_dots) | Start with one dot, count up to a milestone and bring the dots back into your logo |
+| [Grand Detour in the browser](#post-2138746628949639177) | [Smash Title](https://skillry.dev/skills/bs-heading-smash-title?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=en_picks_race) | Cut from your race introduction to the track name on black just before the start |
+| [A watch escapement study](#post-2138762897509716000) | [Technical-Drawing Launch Promo](https://skillry.dev/skills/bs-hyperframes-technical-drawing-promo?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=en_picks_watch) | Use drafting lines to label the escape wheel and anchor in a watch mechanism |
+| [A Roadster in orbit](#post-2138800478729457759) | [Starlit Deck](https://skillry.dev/skills/bs-starlit-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=en_picks_orbit) | Explain an orbit in three slides covering launch, trajectory and current position |
+| [Eight visual tasks](#post-2138750715749421178) | [KPI Quad Strip](https://skillry.dev/skills/bs-motion-clean-kpi-quad-strip?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=en_picks_compare) | Time four visual tasks and show how much of the total each one took |
+
 ## Browse by topic
 
 [Motion and sound · 27](#motion)　[Games · 21](#games)　[3D worlds · 10](#spaces)　[Engineering · 7](#science)　[Developer tools · 7](#tools)　[Comparisons · 7](#reviews)
@@ -77,6 +90,8 @@ A comparison pairs a booster image with a reported Python render, without naming
 Rauch describes a WebGL view of gateway traffic where grains fall into bins and their motion drives the sound
 
 **Try this**　Replay synthetic counts into eight bins and pause after 100 events to check that every grain is accounted for
+
+Related Skill · [One Dot Brand Story](https://skillry.dev/skills/bs-one-dot-brand-story?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=en_case_dots)
 
 <a id="post-2138804479114039735"></a>
 
@@ -332,6 +347,8 @@ The account describes repeated playtests to tune steering, visuals and sound in 
 
 **Try this**　Save one steering trace and replay it against three grip settings
 
+Related Skill · [Smash Title](https://skillry.dev/skills/bs-heading-smash-title?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=en_case_race)
+
 <a id="post-2138738992590041482"></a>
 
 ### A game environment in passes
@@ -526,6 +543,8 @@ JasonBud describes a playable city with subway entrances, interiors and scaffold
 
 **Try this**　Block out a single intersection with four addresses and walk from a sidewalk through a doorway without clipping
 
+Related Skill · [Scroll Journey Website](https://skillry.dev/skills/bs-scroll-journey-website?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=en_case_walk)
+
 <a id="post-2138740206299681126"></a>
 
 ### An island from family history
@@ -565,6 +584,8 @@ The creator describes using a video to make a room with procedural models and te
 The post describes a 3D Starman tracker with a small game attached
 
 **Try this**　Plot three timestamped sample positions and label the interpolated sections
+
+Related Skill · [Starlit Deck](https://skillry.dev/skills/bs-starlit-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=en_case_orbit)
 
 <a id="post-2138756600773189946"></a>
 
@@ -629,6 +650,8 @@ The creator describes using a generated image as art direction for a 3D reconstr
 The author describes a simulated baseline, design variants and a scaled model of a coaxial escapement
 
 **Try this**　Diagram one tick, marking which wheel contacts which lever at each step
+
+Related Skill · [Technical-Drawing Launch Promo](https://skillry.dev/skills/bs-hyperframes-technical-drawing-promo?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=en_case_watch)
 
 <a id="post-2138744683199185180"></a>
 
@@ -827,6 +850,8 @@ Davis contrasts a single medium-effort run with a more involved multi-agent 3D w
 A comparison spans Blender, GLSL, a console interface and technical SVG drawings
 
 **Try this**　Freeze the viewport and output format, then score layout and accuracy independently
+
+Related Skill · [KPI Quad Strip](https://skillry.dev/skills/bs-motion-clean-kpi-quad-strip?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=en_case_compare)
 
 <a id="post-2138796831551504490"></a>
 
