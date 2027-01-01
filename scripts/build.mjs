@@ -134,7 +134,7 @@ const editions = [
   {
     title: 'Awesome Grok 5',
     credit:
-      'Media belongs to the creators · Skillry wrote the exercises and has not independently verified the results',
+      'Includes projects that used Grok 5 alongside other tools and in model comparisons. Creators own their work. Skillry has not independently verified the results',
     topics: [
       'Motion and sound',
       'Games',
@@ -166,7 +166,7 @@ const editions = [
   },
   {
     title: 'Awesome Grok 5 实践案例',
-    credit: '作品归原作者所有 · 练习由 Skillry 编写，案例结果未经独立验证',
+    credit: '收录使用 Grok 5 的项目，包括多模型对比和搭配其他工具完成的作品。作品归原作者所有，结果未经 Skillry 独立验证',
     topics: [
       '动效与声音',
       '游戏',
@@ -186,7 +186,7 @@ const editions = [
   },
   {
     title: 'Awesome Grok 5 實作案例',
-    credit: '作品歸原作者所有 · 練習由 Skillry 編寫，案例結果未經獨立驗證',
+    credit: '收錄使用 Grok 5 的專案，包括多模型比較及搭配其他工具完成的作品。作品歸原作者所有，結果未經 Skillry 獨立驗證',
     topics: [
       '動態與聲音',
       '遊戲',
@@ -228,9 +228,9 @@ for (const [i, e] of editions.entries()) {
     return url;
   }
   const caption = [
-    `${clips} videos · ${albums} photo sets`,
-    `${clips} 段视频 · ${albums} 组图片`,
-    `${clips} 段影片 · ${albums} 組圖片`,
+    `Grok 5 in use · ${clips} videos · ${albums} photo sets`,
+    `Grok 5 使用案例 · ${clips} 段视频 · ${albums} 组图片`,
+    `Grok 5 使用案例 · ${clips} 段影片 · ${albums} 組圖片`,
   ][i];
   const how = [
     'Click a cover for a silent video or photo set · Click @ for the original post on X',

@@ -2,7 +2,7 @@
 
 # Awesome Grok 5
 
-**67 videos · 10 photo sets**　Click a cover for a silent video or photo set · Click @ for the original post on X
+**Grok 5 in use · 67 videos · 10 photo sets**　Click a cover for a silent video or photo set · Click @ for the original post on X
 
 [Motion and sound](#motion) · [Games](#games) · [3D worlds](#spaces) · [Engineering](#science) · [Developer tools](#tools) · [Comparisons](#reviews) · [Notes on 110 posts](#notes)
 
@@ -86,7 +86,7 @@
 
 [109 source posts retrieved · 84 with direct video or GIF attachments · Gallery selection of 67 clips and 10 photo posts](./data/source-review.json)
 
-> Media belongs to the creators · Skillry wrote the exercises and has not independently verified the results
+> Includes projects that used Grok 5 alongside other tools and in model comparisons. Creators own their work. Skillry has not independently verified the results
 
 [Data](./data/cases.json) · [Contributing](./CONTRIBUTING.md)
 
