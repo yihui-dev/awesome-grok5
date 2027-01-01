@@ -2,39 +2,96 @@
 
 # Awesome Grok 5 实践案例
 
-**81 个账号的 111 条帖子 · 代码、游戏与动态影像**
+**67 段视频 · 10 组图片**　点封面看无声视频或图集 · 点作者名看 X 原帖
 
-[实取 110 条原帖 · 85 条直接附有视频或动图 · 作品墙精选 67 段视频和 10 组图片](./data/source-review.json)
+[动效与声音](#motion) · [游戏](#games) · [三维场景](#spaces) · [工程实验](#science) · [开发工具](#tools) · [对照评测](#reviews) · [111 条案例笔记](#notes)
 
-![城市、沙雨和胶片相机的原创图解](./artwork/cover.svg)
-
-街角能不能走进去，沙粒有没有漏算，快门合上能不能挡住光线？从下面挑一条，打开原帖，再自己做一次小实验
-
-## 本次新增
-
-- [欢迎页里的液态玻璃](#post-2138759166739243346) · 作者用同一个需求对比多款模型的欢迎页，尤其喜欢 Grok 5 版本的玻璃形变
-- [对照拉力赛录像重建场景](#post-2138817708179558556) · 团队把 GPT-Ada 的公开演示片段作为参考，给 Grok 5 五小时重建场景，随后发布参考片段和自己的结果
-- [老鼠视角的 Blender 短片](#post-2138964970943455716) · 作者称用 Blender 制作了三十秒的低机位动画，并在 RTX 3090 上使用 Eevee 渲染
-
-## 从三个案例开始
-
-[漫步曼哈顿](#post-2138740997534212226) · [把用量画成沙雨](#post-2138758428969615707) · [拆开一台胶片相机](#post-2138744683199185180)
+| | | |
+|:--|:--|:--|
+| [![穿行新加坡的街头赛车](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/0362a69b002b163e.webp)](https://media.skillry.dev/grok-5/0362a69b002b163e.w1280.mp4)<br>**穿行新加坡的街头赛车**<br>[▶ 0:59](https://media.skillry.dev/grok-5/0362a69b002b163e.w1280.mp4) · [𝕏 @agrimsingh](https://x.com/agrimsingh/status/2138747878101426477) | [![蝠鲼游过珊瑚礁](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/e68eb3572ca66563.webp)](https://media.skillry.dev/grok-5/e68eb3572ca66563.w1280.mp4)<br>**蝠鲼游过珊瑚礁**<br>[▶ 0:30](https://media.skillry.dev/grok-5/e68eb3572ca66563.w1280.mp4) · [𝕏 @poteto](https://x.com/poteto/status/2138743424945881331) | [![对照拉力赛录像重建场景](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/c498f32a269a3a2c.webp)](https://media.skillry.dev/grok-5/c498f32a269a3a2c.w1280.mp4)<br>**对照拉力赛录像重建场景**<br>[▶ 0:20](https://media.skillry.dev/grok-5/c498f32a269a3a2c.w1280.mp4) · [𝕏 @erikqu_](https://x.com/erikqu_/status/2138817708179558556) |
+| [![老鼠视角的 Blender 短片](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/6b5f256d9cf0cf31.webp)](https://media.skillry.dev/grok-5/6b5f256d9cf0cf31.w1280.mp4)<br>**老鼠视角的 Blender 短片**<br>[▶ 0:30](https://media.skillry.dev/grok-5/6b5f256d9cf0cf31.w1280.mp4) · [𝕏 @Octoberry](https://x.com/Octoberry/status/2138964970943455716) | [![欢迎页里的液态玻璃](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/777167d80a396b2f.webp)](https://media.skillry.dev/grok-5/777167d80a396b2f.w1280.mp4)<br>**欢迎页里的液态玻璃**<br>[▶ 0:14](https://media.skillry.dev/grok-5/777167d80a396b2f.w1280.mp4) · [𝕏 @jaimintf](https://x.com/jaimintf/status/2138759166739243346) | [![漫步曼哈顿](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/491d8d67ff0fefa2.webp)](https://media.skillry.dev/grok-5/491d8d67ff0fefa2.w1280.mp4)<br>**漫步曼哈顿**<br>[▶ 1:25](https://media.skillry.dev/grok-5/491d8d67ff0fefa2.w1280.mp4) · [𝕏 @JasonBud](https://x.com/JasonBud/status/2138740997534212226) |
 
 [浏览 AI 视频](https://skillry.dev/zh/ai-videos?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=zh_hero_hub) · [探索视频 Skills](https://skillry.dev/zh/skills/output/video?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=zh_hero_skills)
-
-> 采集于 2027 年 1 月 1 日。按帖子收录，包含使用感受和直播转述，同一项目可能涉及多条帖子。视频可能记录了代码渲染或游戏操作，仅凭画面无法认定使用了 Grok Imagine。Skillry 未独立复现这些结果
->
-> 署名指发帖账号，原始媒体权利归各自权利人。插图与练习由 Skillry 独立编写，均非原作截图或作者提示词
-
-## 按主题浏览
-
-[动效与声音 · 36](#motion)　[游戏 · 37](#games)　[三维场景 · 12](#spaces)　[工程实验 · 8](#science)　[开发工具 · 10](#tools)　[对照评测 · 8](#reviews)
-
-[案例数据](./data/cases.json) · [参与维护](./CONTRIBUTING.md)
 
 <a id="motion"></a>
 
 ## 动效与声音
+
+| | | |
+|:--|:--|:--|
+| [![玻璃穹顶下的花园](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/c4e74b8dbc2a8979.webp)](https://media.skillry.dev/grok-5/c4e74b8dbc2a8979.w1280.mp4)<br>**玻璃穹顶下的花园**<br>[▶ 0:30](https://media.skillry.dev/grok-5/c4e74b8dbc2a8979.w1280.mp4) · [𝕏 @poteto](https://x.com/poteto/status/2138743424945881331) | [![风暴中的灯塔](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/e9a1258f5f12a540.webp)](https://media.skillry.dev/grok-5/e9a1258f5f12a540.w1280.mp4)<br>**风暴中的灯塔**<br>[▶ 0:19](https://media.skillry.dev/grok-5/e9a1258f5f12a540.w1280.mp4) · [𝕏 @poteto](https://x.com/poteto/status/2138743424945881331) | [![海边的红木屋](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/5379300548d8a0fa.webp)](https://media.skillry.dev/grok-5/5379300548d8a0fa.w1280.mp4)<br>**海边的红木屋**<br>[▶ 0:34](https://media.skillry.dev/grok-5/5379300548d8a0fa.w1280.mp4) · [𝕏 @poteto](https://x.com/poteto/status/2138743424945881331) |
+| [![游戏与场景演示集](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/8ec45d2cde4f0c7b.webp)](https://media.skillry.dev/grok-5/8ec45d2cde4f0c7b.w1280.mp4)<br>**游戏与场景演示集**<br>[▶ 0:25](https://media.skillry.dev/grok-5/8ec45d2cde4f0c7b.w1280.mp4) · [𝕏 @SpaceXSI](https://x.com/SpaceXSI/status/2138737894349029794) | [![用代码画静帧](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/e05f22e96b8d948b.webp)](https://x.com/mattyp/status/2138746765754933697)<br>**用代码画静帧**<br>[图集 × 6](https://x.com/mattyp/status/2138746765754933697) · [𝕏 @mattyp](https://x.com/mattyp/status/2138746765754933697) | [![把用量画成沙雨](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/e2bfd0ddbd42b2e3.webp)](https://media.skillry.dev/grok-5/e2bfd0ddbd42b2e3.w1280.mp4)<br>**把用量画成沙雨**<br>[▶ 0:57](https://media.skillry.dev/grok-5/e2bfd0ddbd42b2e3.w1280.mp4) · [𝕏 @rauchg](https://x.com/rauchg/status/2138758428969615707) |
+| [![重新编排电影感短片](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/f6ffb52f7551d6bd.webp)](https://media.skillry.dev/grok-5/f6ffb52f7551d6bd.w1280.mp4)<br>**重新编排电影感短片**<br>[▶ 1:12](https://media.skillry.dev/grok-5/f6ffb52f7551d6bd.w1280.mp4) · [𝕏 @AlexFinn](https://x.com/AlexFinn/status/2138804479114039735) | [![从游玩记录到精彩集锦](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/44e13d3c19525e16.webp)](https://media.skillry.dev/grok-5/44e13d3c19525e16.w1280.mp4)<br>**从游玩记录到精彩集锦**<br>[▶ 0:53](https://media.skillry.dev/grok-5/44e13d3c19525e16.w1280.mp4) · [𝕏 @leerob](https://x.com/leerob/status/2138741605595283665) | [![只附一句说明的代码演示](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/d2bccfcac1fedec4.webp)](https://media.skillry.dev/grok-5/d2bccfcac1fedec4.w1280.mp4)<br>**只附一句说明的代码演示**<br>[▶ 0:20](https://media.skillry.dev/grok-5/d2bccfcac1fedec4.w1280.mp4) · [𝕏 @naoufal_elh](https://x.com/naoufal_elh/status/2138750781759324466) |
+| [![从一句场景描述出发](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/e3f43908a8890149.webp)](https://media.skillry.dev/grok-5/e3f43908a8890149.w1280.mp4)<br>**从一句场景描述出发**<br>[▶ 0:31](https://media.skillry.dev/grok-5/e3f43908a8890149.w1280.mp4) · [𝕏 @XFreeze](https://x.com/XFreeze/status/2138791878904746461) | [![两天的自定义动画实验](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/b2bbfba971549add.webp)](https://media.skillry.dev/grok-5/b2bbfba971549add.w1280.mp4)<br>**两天的自定义动画实验**<br>[▶ 0:30](https://media.skillry.dev/grok-5/b2bbfba971549add.w1280.mp4) · [𝕏 @cmccoy999](https://x.com/cmccoy999/status/2138752676947235035) | [![刻意夸张的短片](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/8df60f6ffa893901.webp)](https://media.skillry.dev/grok-5/8df60f6ffa893901.w1280.mp4)<br>**刻意夸张的短片**<br>[▶ 1:04](https://media.skillry.dev/grok-5/8df60f6ffa893901.w1280.mp4) · [𝕏 @MatthewBerman](https://x.com/MatthewBerman/status/2138803676957536571) |
+| [![另一次夸张短片实验](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/92fa2d0e867fc036.webp)](https://media.skillry.dev/grok-5/92fa2d0e867fc036.w1280.mp4)<br>**另一次夸张短片实验**<br>[▶ 0:33](https://media.skillry.dev/grok-5/92fa2d0e867fc036.w1280.mp4) · [𝕏 @Joestar_sann](https://x.com/Joestar_sann/status/2138747616242590067) | [![人声歌曲实验](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/dd38bfb528e8b64a.webp)](https://media.skillry.dev/grok-5/dd38bfb528e8b64a.w1280.mp4)<br>**人声歌曲实验**<br>[▶ 0:25](https://media.skillry.dev/grok-5/dd38bfb528e8b64a.w1280.mp4) · [𝕏 @GrokInsider](https://x.com/GrokInsider/status/2138760862831665155) | [![Blender 助推器捕获镜头](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/9c36bcba6211b76e.webp)](https://media.skillry.dev/grok-5/9c36bcba6211b76e.w1280.mp4)<br>**Blender 助推器捕获镜头**<br>[▶ 0:15](https://media.skillry.dev/grok-5/9c36bcba6211b76e.w1280.mp4) · [𝕏 @leploutos](https://x.com/leploutos/status/2138781648254628190) |
+| [![争抢画笔的动画](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/8793b355733ae318.webp)](https://media.skillry.dev/grok-5/8793b355733ae318.w1280.mp4)<br>**争抢画笔的动画**<br>[▶ 0:45](https://media.skillry.dev/grok-5/8793b355733ae318.w1280.mp4) · [𝕏 @EthanAI_Lab](https://x.com/EthanAI_Lab/status/2138593867134095460) | [![战马与活动护甲](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/296b53be1314d77c.webp)](https://media.skillry.dev/grok-5/296b53be1314d77c.w1280.mp4)<br>**战马与活动护甲**<br>[▶ 0:14](https://media.skillry.dev/grok-5/296b53be1314d77c.w1280.mp4) · [𝕏 @helm20348](https://x.com/helm20348/status/2138761193645117775) | [![从平面图到二维骨架](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/ffe6e56f0e94193d.webp)](https://x.com/0xShuuu/status/2138771147223421148)<br>**从平面图到二维骨架**<br>[图集 × 2](https://x.com/0xShuuu/status/2138771147223421148) · [𝕏 @0xShuuu](https://x.com/0xShuuu/status/2138771147223421148) |
+| [![用 Blender 做骑车的鹈鹕](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/1b1332ed3ecfce7f.webp)](https://media.skillry.dev/grok-5/1b1332ed3ecfce7f.w1280.mp4)<br>**用 Blender 做骑车的鹈鹕**<br>[▶ 0:20](https://media.skillry.dev/grok-5/1b1332ed3ecfce7f.w1280.mp4) · [𝕏 @chetaslua](https://x.com/chetaslua/status/2138861486630130004) | [![十八种模型开场动效](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/6dbd1bdbf83d788e.webp)](https://media.skillry.dev/grok-5/6dbd1bdbf83d788e.w1280.mp4)<br>**十八种模型开场动效**<br>[▶ 3:42](https://media.skillry.dev/grok-5/6dbd1bdbf83d788e.w1280.mp4) · [𝕏 @anabology](https://x.com/anabology/status/2138895852655513679) | [![Blender 场景与制作过程](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/6e3fdb065a018a2a.webp)](https://media.skillry.dev/grok-5/6e3fdb065a018a2a.w1280.mp4)<br>**Blender 场景与制作过程**<br>[▶ 1:08](https://media.skillry.dev/grok-5/6e3fdb065a018a2a.w1280.mp4) · [𝕏 @shahahmed](https://x.com/shahahmed/status/2138822703817896148) |
+| [![用代码表现月面着陆](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/9e1070e7431cf8d1.webp)](https://media.skillry.dev/grok-5/9e1070e7431cf8d1.w1280.mp4)<br>**用代码表现月面着陆**<br>[▶ 1:25](https://media.skillry.dev/grok-5/9e1070e7431cf8d1.w1280.mp4) · [𝕏 @XFreeze](https://x.com/XFreeze/status/2138900396139856233) | [![从自行车到黑洞](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/9f231ffaf51aae2a.webp)](https://media.skillry.dev/grok-5/9f231ffaf51aae2a.w1280.mp4)<br>**从自行车到黑洞**<br>[▶ 0:30](https://media.skillry.dev/grok-5/9f231ffaf51aae2a.w1280.mp4) · [𝕏 @abhinavflac](https://x.com/abhinavflac/status/2138896667256762606) | [![根据音轨安排画面节奏](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/e40b4fcd8e554d6c.webp)](https://media.skillry.dev/grok-5/e40b4fcd8e554d6c.w1280.mp4)<br>**根据音轨安排画面节奏**<br>[▶ 3:09](https://media.skillry.dev/grok-5/e40b4fcd8e554d6c.w1280.mp4) · [𝕏 @tetsuoai](https://x.com/tetsuoai/status/2138928681829781590) |
+| [![新年问候动画](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/e944a338e6bb2b79.webp)](https://media.skillry.dev/grok-5/e944a338e6bb2b79.w1280.mp4)<br>**新年问候动画**<br>[▶ 0:14](https://media.skillry.dev/grok-5/e944a338e6bb2b79.w1280.mp4) · [𝕏 @larsencc](https://x.com/larsencc/status/2138908091106140367) |  |  |
+
+<a id="games"></a>
+
+## 游戏
+
+| | | |
+|:--|:--|:--|
+| [![从游戏录像还原战斗](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/d59a8bc025050c97.webp)](https://media.skillry.dev/grok-5/d59a8bc025050c97.w1280.mp4)<br>**从游戏录像还原战斗**<br>[▶ 1:12](https://media.skillry.dev/grok-5/d59a8bc025050c97.w1280.mp4) · [𝕏 @yunta_tsai](https://x.com/yunta_tsai/status/2138757094245318975) | [![对照镜头视角](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/7f87830f6dbdff4f.webp)](https://media.skillry.dev/grok-5/7f87830f6dbdff4f.w1280.mp4)<br>**对照镜头视角**<br>[▶ 1:25](https://media.skillry.dev/grok-5/7f87830f6dbdff4f.w1280.mp4) · [𝕏 @yunta_tsai](https://x.com/yunta_tsai/status/2138757094245318975) | [![对照攻击动画](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/a3781eb80c67fa92.webp)](https://media.skillry.dev/grok-5/a3781eb80c67fa92.w1280.mp4)<br>**对照攻击动画**<br>[▶ 0:52](https://media.skillry.dev/grok-5/a3781eb80c67fa92.w1280.mp4) · [𝕏 @yunta_tsai](https://x.com/yunta_tsai/status/2138757094245318975) |
+| [![在旧金山街头赛车](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/9514969ab3fb5ccf.webp)](https://media.skillry.dev/grok-5/9514969ab3fb5ccf.w1280.mp4)<br>**在旧金山街头赛车**<br>[▶ 1:03](https://media.skillry.dev/grok-5/9514969ab3fb5ccf.w1280.mp4) · [𝕏 @EthanReidMorro](https://x.com/EthanReidMorro/status/2138781802521039251) | [![浏览器赛车 Grand Detour](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/f29145dfba161ded.webp)](https://media.skillry.dev/grok-5/f29145dfba161ded.w1280.mp4)<br>**浏览器赛车 Grand Detour**<br>[▶ 0:30](https://media.skillry.dev/grok-5/f29145dfba161ded.w1280.mp4) · [𝕏 @nettofarah](https://x.com/nettofarah/status/2138746628949639177) | [![逐轮打磨游戏环境](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/80020c28537c6ecf.webp)](https://media.skillry.dev/grok-5/80020c28537c6ecf.w1280.mp4)<br>**逐轮打磨游戏环境**<br>[▶ 0:27](https://media.skillry.dev/grok-5/80020c28537c6ecf.w1280.mp4) · [𝕏 @parkersmith](https://x.com/parkersmith/status/2138738992590041482) |
+| [![可玩的航天模拟](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/393399c69985fe4b.webp)](https://media.skillry.dev/grok-5/393399c69985fe4b.w1280.mp4)<br>**可玩的航天模拟**<br>[▶ 0:57](https://media.skillry.dev/grok-5/393399c69985fe4b.w1280.mp4) · [𝕏 @agrimsingh](https://x.com/agrimsingh/status/2138748042807497119) | [![钓鱼模拟对照](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/17ed67648423f94a.webp)](https://media.skillry.dev/grok-5/17ed67648423f94a.w1280.mp4)<br>**钓鱼模拟对照**<br>[▶ 0:38](https://media.skillry.dev/grok-5/17ed67648423f94a.w1280.mp4) · [𝕏 @akokoi1](https://x.com/akokoi1/status/2138501505481421224) | [![用 Godot 做卡牌游戏 Ultora](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/22bd3fd0ea8fafcf.webp)](https://media.skillry.dev/grok-5/22bd3fd0ea8fafcf.w1280.mp4)<br>**用 Godot 做卡牌游戏 Ultora**<br>[▶ 0:31](https://media.skillry.dev/grok-5/22bd3fd0ea8fafcf.w1280.mp4) · [𝕏 @fatih](https://x.com/fatih/status/2138746436816666768) |
+| [![从一座岛扩展成角色扮演游戏](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/850f181663faae7c.webp)](https://media.skillry.dev/grok-5/850f181663faae7c.w1280.mp4)<br>**从一座岛扩展成角色扮演游戏**<br>[▶ 0:39](https://media.skillry.dev/grok-5/850f181663faae7c.w1280.mp4) · [𝕏 @nettofarah](https://x.com/nettofarah/status/2138756283415097752) | [![重访童年动作游戏](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/b67b83c04713536a.webp)](https://media.skillry.dev/grok-5/b67b83c04713536a.w1280.mp4)<br>**重访童年动作游戏**<br>[▶ 1:53](https://media.skillry.dev/grok-5/b67b83c04713536a.w1280.mp4) · [𝕏 @AlexFinn](https://x.com/AlexFinn/status/2138813852632690818) | [![把手游广告玩法做成可玩原型](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/48ab353345382f5a.webp)](https://media.skillry.dev/grok-5/48ab353345382f5a.w1280.mp4)<br>**把手游广告玩法做成可玩原型**<br>[▶ 0:30](https://media.skillry.dev/grok-5/48ab353345382f5a.w1280.mp4) · [𝕏 @anishathalye](https://x.com/anishathalye/status/2138740271773094078) |
+| [![Three.js 滑板场](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/320a45a3ac088bd2.webp)](https://media.skillry.dev/grok-5/320a45a3ac088bd2.w1280.mp4)<br>**Three.js 滑板场**<br>[▶ 1:10](https://media.skillry.dev/grok-5/320a45a3ac088bd2.w1280.mp4) · [𝕏 @agrimsingh](https://x.com/agrimsingh/status/2138773192894530019) | [![单文件恐龙游戏](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/fb1a776c5a168cb2.webp)](https://media.skillry.dev/grok-5/fb1a776c5a168cb2.w1280.mp4)<br>**单文件恐龙游戏**<br>[▶ 1:00](https://media.skillry.dev/grok-5/fb1a776c5a168cb2.w1280.mp4) · [𝕏 @bebuu_ai](https://x.com/bebuu_ai/status/2138743262886396014) | [![带可破坏物件的动作关卡](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/d374b755f7791d20.webp)](https://media.skillry.dev/grok-5/d374b755f7791d20.w1280.mp4)<br>**带可破坏物件的动作关卡**<br>[▶ 1:49](https://media.skillry.dev/grok-5/d374b755f7791d20.w1280.mp4) · [𝕏 @DannyLimanseta](https://x.com/DannyLimanseta/status/2138811636408529049) |
+| [![聚会游戏和预告片](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/db0758a48efece98.webp)](https://media.skillry.dev/grok-5/db0758a48efece98.w1280.mp4)<br>**聚会游戏和预告片**<br>[▶ 1:30](https://media.skillry.dev/grok-5/db0758a48efece98.w1280.mp4) · [𝕏 @fewshott](https://x.com/fewshott/status/2138753684049662173) | [![飞越战场](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/f6d93ad0e5c32a5a.webp)](https://media.skillry.dev/grok-5/f6d93ad0e5c32a5a.w1280.mp4)<br>**飞越战场**<br>[▶ 0:19](https://media.skillry.dev/grok-5/f6d93ad0e5c32a5a.w1280.mp4) · [𝕏 @mandarjog](https://x.com/mandarjog/status/2138816600707129409) | [![从战略地图切到驾驶舱](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/923be67aeb36b9e2.webp)](https://media.skillry.dev/grok-5/923be67aeb36b9e2.w1280.mp4)<br>**从战略地图切到驾驶舱**<br>[▶ 0:22](https://media.skillry.dev/grok-5/923be67aeb36b9e2.w1280.mp4) · [𝕏 @mandarjog](https://x.com/mandarjog/status/2138816600707129409) |
+| [![在浏览器里探索开放世界](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/a3f0ce6343369aaf.webp)](https://media.skillry.dev/grok-5/a3f0ce6343369aaf.w1280.mp4)<br>**在浏览器里探索开放世界**<br>[▶ 2:52](https://media.skillry.dev/grok-5/a3f0ce6343369aaf.w1280.mp4) · [𝕏 @ashen_one](https://x.com/ashen_one/status/2138860115940057401) | [![用解谜模拟模型训练](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/1e9ea996673cb14b.webp)](https://media.skillry.dev/grok-5/1e9ea996673cb14b.w1280.mp4)<br>**用解谜模拟模型训练**<br>[▶ 0:47](https://media.skillry.dev/grok-5/1e9ea996673cb14b.w1280.mp4) · [𝕏 @Baconbrix](https://x.com/Baconbrix/status/2138854148850290987) | [![使用外部模型的太空射击游戏](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/2a3ca093609f39fa.webp)](https://media.skillry.dev/grok-5/2a3ca093609f39fa.w1280.mp4)<br>**使用外部模型的太空射击游戏**<br>[▶ 1:23](https://media.skillry.dev/grok-5/2a3ca093609f39fa.w1280.mp4) · [𝕏 @ashen_one](https://x.com/ashen_one/status/2138856818847715838) |
+| [![重做父子一起玩过的飞行游戏](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/f1bfa7730ab293f5.webp)](https://media.skillry.dev/grok-5/f1bfa7730ab293f5.w1280.mp4)<br>**重做父子一起玩过的飞行游戏**<br>[▶ 0:43](https://media.skillry.dev/grok-5/f1bfa7730ab293f5.w1280.mp4) · [𝕏 @Texas_Twins_Dad](https://x.com/Texas_Twins_Dad/status/2138855268016660516) | [![游戏关卡里的第一段实录](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/068b623a59a3cf1d.webp)](https://media.skillry.dev/grok-5/068b623a59a3cf1d.w1280.mp4)<br>**游戏关卡里的第一段实录**<br>[▶ 0:32](https://media.skillry.dev/grok-5/068b623a59a3cf1d.w1280.mp4) · [𝕏 @hsprafrique](https://x.com/hsprafrique/status/2138876144242049123) | [![从动画片段到可玩操作](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/d06c4ded77b81e96.webp)](https://media.skillry.dev/grok-5/d06c4ded77b81e96.w1280.mp4)<br>**从动画片段到可玩操作**<br>[▶ 2:46](https://media.skillry.dev/grok-5/d06c4ded77b81e96.w1280.mp4) · [𝕏 @ashen_one](https://x.com/ashen_one/status/2138874451101982776) |
+| [![分工搭建地牢冒险游戏](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/eb36be566a3f317f.webp)](https://media.skillry.dev/grok-5/eb36be566a3f317f.w1280.mp4)<br>**分工搭建地牢冒险游戏**<br>[▶ 0:28](https://media.skillry.dev/grok-5/eb36be566a3f317f.w1280.mp4) · [𝕏 @RamenSnipez](https://x.com/RamenSnipez/status/2138834190275891216) | [![把老策略游戏搬到浏览器](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/68d6dd3acca632cc.webp)](https://media.skillry.dev/grok-5/68d6dd3acca632cc.w1280.mp4)<br>**把老策略游戏搬到浏览器**<br>[▶ 1:00](https://media.skillry.dev/grok-5/68d6dd3acca632cc.w1280.mp4) · [𝕏 @wonkyumlee](https://x.com/wonkyumlee/status/2138774173371826484) | [![浏览器里的高帧率竞技场](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/526654522ba2847a.webp)](https://media.skillry.dev/grok-5/526654522ba2847a.w1280.mp4)<br>**浏览器里的高帧率竞技场**<br>[▶ 0:15](https://media.skillry.dev/grok-5/526654522ba2847a.w1280.mp4) · [𝕏 @robinebers](https://x.com/robinebers/status/2138896995192619353) |
+| [![虚幻引擎里的快节奏战斗](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/1d1226444801abb7.webp)](https://media.skillry.dev/grok-5/1d1226444801abb7.w1280.mp4)<br>**虚幻引擎里的快节奏战斗**<br>[▶ 0:54](https://media.skillry.dev/grok-5/1d1226444801abb7.w1280.mp4) · [𝕏 @tetsuoai](https://x.com/tetsuoai/status/2138945421737398624) | [![装进单个 HTML 文件的开放世界](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/909efaba19a9a382.webp)](https://media.skillry.dev/grok-5/909efaba19a9a382.w1280.mp4)<br>**装进单个 HTML 文件的开放世界**<br>[▶ 1:44](https://media.skillry.dev/grok-5/909efaba19a9a382.w1280.mp4) · [𝕏 @chetaslua](https://x.com/chetaslua/status/2138948832776049075) | [![贴着地板开玩具车](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/f207c4e0c4db9dcc.webp)](https://media.skillry.dev/grok-5/f207c4e0c4db9dcc.w1280.mp4)<br>**贴着地板开玩具车**<br>[▶ 0:40](https://media.skillry.dev/grok-5/f207c4e0c4db9dcc.w1280.mp4) · [𝕏 @notjazii](https://x.com/notjazii/status/2138955308810879108) |
+
+<a id="spaces"></a>
+
+## 三维场景
+
+| | | |
+|:--|:--|:--|
+| [![从旧照片找回一座岛](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/24e73671083437d2.webp)](https://media.skillry.dev/grok-5/24e73671083437d2.w1280.mp4)<br>**从旧照片找回一座岛**<br>[▶ 0:26](https://media.skillry.dev/grok-5/24e73671083437d2.w1280.mp4) · [𝕏 @fredrikalindh](https://x.com/fredrikalindh/status/2138740206299681126) | [![从走拍视频搭出办公室](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/2cc4fc79f7c1653c.webp)](https://media.skillry.dev/grok-5/2cc4fc79f7c1653c.w1280.mp4)<br>**从走拍视频搭出办公室**<br>[▶ 0:21](https://media.skillry.dev/grok-5/2cc4fc79f7c1653c.w1280.mp4) · [𝕏 @fredrikalindh](https://x.com/fredrikalindh/status/2138771864453296311) | [![轨道上的跑车](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/a8eaa3c36431c66c.webp)](https://media.skillry.dev/grok-5/a8eaa3c36431c66c.w1280.mp4)<br>**轨道上的跑车**<br>[▶ 1:33](https://media.skillry.dev/grok-5/a8eaa3c36431c66c.w1280.mp4) · [𝕏 @nima_owji](https://x.com/nima_owji/status/2138800478729457759) |
+| [![修复旧项目的三维模型](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/8f2d95fb44fe36e8.webp)](https://media.skillry.dev/grok-5/8f2d95fb44fe36e8.w1280.mp4)<br>**修复旧项目的三维模型**<br>[▶ 0:56](https://media.skillry.dev/grok-5/8f2d95fb44fe36e8.w1280.mp4) · [𝕏 @pwnies](https://x.com/pwnies/status/2138798111850156096) | [![单张图片搭出场景](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/9d21ca7804da4f35.webp)](https://x.com/tejashaveridev/status/2138793330519560228)<br>**单张图片搭出场景**<br>[图集 × 1](https://x.com/tejashaveridev/status/2138793330519560228) · [𝕏 @tejashaveridev](https://x.com/tejashaveridev/status/2138793330519560228) | [![自由发挥的 Three.js 场景](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/7957ebc5032c57be.webp)](https://media.skillry.dev/grok-5/7957ebc5032c57be.w1280.mp4)<br>**自由发挥的 Three.js 场景**<br>[▶ 0:30](https://media.skillry.dev/grok-5/7957ebc5032c57be.w1280.mp4) · [𝕏 @psyfurkan](https://x.com/psyfurkan/status/2138778508524458187) |
+
+<a id="science"></a>
+
+## 工程实验
+
+| | | |
+|:--|:--|:--|
+| [![腕表擒纵机构实验](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/8e397091b7331d12.webp)](https://x.com/JonasBadalic/status/2138762897509716000)<br>**腕表擒纵机构实验**<br>[图集 × 1](https://x.com/JonasBadalic/status/2138762897509716000) · [𝕏 @JonasBadalic](https://x.com/JonasBadalic/status/2138762897509716000) | [![四足机器人仿真](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/65f3f293c831bad6.webp)](https://media.skillry.dev/grok-5/65f3f293c831bad6.w1280.mp4)<br>**四足机器人仿真**<br>[▶ 0:24](https://media.skillry.dev/grok-5/65f3f293c831bad6.w1280.mp4) · [𝕏 @BrandonBark](https://x.com/BrandonBark/status/2138748895568269358) | [![从录像估计推力方向](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/8520ae3456e2c28f.webp)](https://media.skillry.dev/grok-5/8520ae3456e2c28f.w1280.mp4)<br>**从录像估计推力方向**<br>[▶ 1:13](https://media.skillry.dev/grok-5/8520ae3456e2c28f.w1280.mp4) · [𝕏 @yunta_tsai](https://x.com/yunta_tsai/status/2138899686744302071) |
+
+<a id="tools"></a>
+
+## 开发工具
+
+| | | |
+|:--|:--|:--|
+| [![重新检查代码库](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/fca2faa2bcf30630.webp)](https://x.com/jon/status/2138489386841108546)<br>**重新检查代码库**<br>[图集 × 1](https://x.com/jon/status/2138489386841108546) · [𝕏 @jon](https://x.com/jon/status/2138489386841108546) | [![在多个任务之间搭游戏引擎](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/e236bfa08064ddf3.webp)](https://media.skillry.dev/grok-5/e236bfa08064ddf3.w1280.mp4)<br>**在多个任务之间搭游戏引擎**<br>[▶ 0:31](https://media.skillry.dev/grok-5/e236bfa08064ddf3.w1280.mp4) · [𝕏 @Tyriar](https://x.com/Tyriar/status/2138742168701595938) | [![一张截图里的博客改版](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/cdaed7a44fe038d2.webp)](https://x.com/koomai/status/2138889874069733485)<br>**一张截图里的博客改版**<br>[图集 × 1](https://x.com/koomai/status/2138889874069733485) · [𝕏 @koomai](https://x.com/koomai/status/2138889874069733485) |
+
+<a id="reviews"></a>
+
+## 对照评测
+
+| | | |
+|:--|:--|:--|
+| [![两种不同的回应](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/5755971d858b75c0.webp)](https://x.com/petergyang/status/2138764319924060214)<br>**两种不同的回应**<br>[图集 × 2](https://x.com/petergyang/status/2138764319924060214) · [𝕏 @petergyang](https://x.com/petergyang/status/2138764319924060214) | [![细节与等待时间](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/97af50bbe5da8961.webp)](https://x.com/davis7/status/2138797753681809422)<br>**细节与等待时间**<br>[图集 × 4](https://x.com/davis7/status/2138797753681809422) · [𝕏 @davis7](https://x.com/davis7/status/2138797753681809422) | [![八项视觉任务](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/21c4f1a1cffa89ac.webp)](https://x.com/leploutos/status/2138750715749421178)<br>**八项视觉任务**<br>[图集 × 8](https://x.com/leploutos/status/2138750715749421178) · [𝕏 @leploutos](https://x.com/leploutos/status/2138750715749421178) |
+| [![用大型合并请求测试](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/6000b7686abdff09.webp)](https://x.com/mark_s/status/2138796831551504490)<br>**用大型合并请求测试**<br>[图集 × 1](https://x.com/mark_s/status/2138796831551504490) · [𝕏 @mark_s](https://x.com/mark_s/status/2138796831551504490) |  |  |
+
+<a id="notes"></a>
+
+## 111 条案例笔记
+
+[实取 110 条原帖 · 85 条直接附有视频或动图 · 作品墙精选 67 段视频和 10 组图片](./data/source-review.json)
+
+> 作品归原作者所有 · 练习由 Skillry 编写，案例结果未经独立验证
+
+[案例数据](./data/cases.json) · [参与维护](./CONTRIBUTING.md)
+
+<details>
+<summary>动效与声音 · 36</summary>
 
 <a id="post-2138743424945881331"></a>
 
@@ -396,9 +453,10 @@ Matthew Berman 分享了一个刻意追求浮夸效果的短片实验
 
 **动手试试**　让相机以两种高度走过同一条路线，对比画面中的速度感
 
-<a id="games"></a>
+</details>
 
-## 游戏
+<details>
+<summary>游戏 · 37</summary>
 
 <a id="post-2138757094245318975"></a>
 
@@ -770,9 +828,10 @@ Alex Finn 分享了一次尝试重做童年动作游戏的体验，没有受控�
 
 **动手试试**　让玩具车从椅子模型下驶过，检查相机是否穿过椅面
 
-<a id="spaces"></a>
+</details>
 
-## 三维场景
+<details>
+<summary>三维场景 · 12</summary>
 
 <a id="post-2138740997534212226"></a>
 
@@ -894,9 +953,10 @@ JasonBud 称这座可漫游的城市有地铁入口和室内空间，连脚手�
 
 **动手试试**　逐帧检查模型离开水面后，水花从哪一帧开始停止产生
 
-<a id="science"></a>
+</details>
 
-## 工程实验
+<details>
+<summary>工程实验 · 8</summary>
 
 <a id="post-2138762897509716000"></a>
 
@@ -978,9 +1038,10 @@ JasonBud 称这座可漫游的城市有地铁入口和室内空间，连脚手�
 
 **动手试试**　在模拟视频里跟踪一支转动的箭头，把估计值与已知角度对照
 
-<a id="tools"></a>
+</details>
 
-## 开发工具
+<details>
+<summary>开发工具 · 10</summary>
 
 <a id="post-2138741377047372157"></a>
 
@@ -1082,9 +1143,10 @@ Jon 说在其他助手参与开发数周后，这次复查又发现了重复逻�
 
 **动手试试**　在同一版式放入长标题和短标题，检查手机宽度下的换行
 
-<a id="reviews"></a>
+</details>
 
-## 对照评测
+<details>
+<summary>对照评测 · 8</summary>
 
 <a id="post-2138745027358831032"></a>
 
@@ -1165,3 +1227,5 @@ Davis 比较了单线程和多智能体流程在三维细节与耗时上的差�
 团队把 GPT-Ada 的公开演示片段作为参考，给 Grok 5 五小时重建场景，随后发布参考片段和自己的结果
 
 **动手试试**　选取自己行车录像中的三个地标，在相同时间点对照它们在屏幕上的位置
+
+</details>

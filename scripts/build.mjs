@@ -12,10 +12,14 @@ const kinds = ['report', 'showcase', 'relay', 'opinion', 'uncertain'];
 const languages = ['en', 'zh', 'zh-tw'];
 const files = ['README.md', 'README.zh-CN.md', 'README.zh-TW.md'];
 const labels = ['English', '简体中文', '繁體中文'];
+const media = JSON.parse(readFileSync('data/media.json', 'utf8'));
 const featured = [
+  '2138747878101426477',
+  '2138743424945881331',
+  '2138817708179558556',
+  '2138964970943455716',
+  '2138759166739243346',
   '2138740997534212226',
-  '2138758428969615707',
-  '2138744683199185180',
 ];
 const links = new Set();
 const ids = new Set();
@@ -42,26 +46,36 @@ for (const row of rows) {
   }
 }
 const attachments = Object.entries(review.directVideoOrGIF);
-const clips = attachments.reduce((total,[id,n]) => {
+const clips = attachments.reduce((total, [id, n]) => {
   assert(ids.has(id) && Number.isInteger(n) && n > 0);
   if (!review.originalMedia.includes(id)) return total;
   const references = Object.keys(review.referenceVideos[id] ?? {}).length;
   assert(references < n);
   return total + n - references;
-},0);
-for(const [id,to] of Object.entries(review.sameMedia)) {
+}, 0);
+for (const [id, to] of Object.entries(review.sameMedia)) {
   assert(ids.has(id) && ids.has(to) && id !== to && !review.sameMedia[to]);
 }
-for (const id of [...review.unavailable,...review.stillOnly,...Object.keys(review.contextOnly),...Object.keys(review.origin)]) assert(ids.has(id));
+for (const id of [
+  ...review.unavailable,
+  ...review.stillOnly,
+  ...Object.keys(review.contextOnly),
+  ...Object.keys(review.origin),
+])
+  assert(ids.has(id));
 const selected = new Set(review.originalMedia);
 assert.equal(selected.size, review.originalMedia.length);
 for (const id of selected) {
   const row = rows.find((r) => r.id === id);
   assert(row && !['relay', 'uncertain'].includes(row.kind));
-  assert(!review.contextOnly[id] && !review.sameMedia[id] && !review.origin[id]);
+  assert(
+    !review.contextOnly[id] && !review.sameMedia[id] && !review.origin[id],
+  );
   assert(!review.stillOnly.includes(id) && !review.unavailable.includes(id));
 }
-const albums = review.originalMedia.filter((id) => !review.directVideoOrGIF[id]).length;
+const albums = review.originalMedia.filter(
+  (id) => !review.directVideoOrGIF[id],
+).length;
 const live = rows.length - review.unavailable.length;
 function emit(file, body) {
   if (check)
@@ -77,14 +91,47 @@ emit(
   `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1460 280" width="1460" height="280"><title>City, data and optics</title>${panels.join('')}</svg>\n`,
 );
 
+assert.deepEqual(new Set(Object.keys(media)), selected);
+const hashes = new Set();
+const works = rows
+  .filter((r) => selected.has(r.id))
+  .flatMap((row) => {
+    const items = media[row.id];
+    for (const item of items) {
+      assert.match(item.hash, /^[a-f0-9]{16}$/);
+      assert(!hashes.has(item.hash));
+      for (const title of item.titles ?? []) {
+        assert(
+          title.trim() && !/[<>\n\[\]|]|https?:|@|[\p{P}\s]$/u.test(title),
+        );
+      }
+      hashes.add(item.hash);
+      assert(Number.isFinite(item.seconds) && item.seconds >= 0);
+    }
+    const videos = items.filter((x) => x.seconds);
+    assert.equal(
+      videos.length,
+      (review.directVideoOrGIF[row.id] ?? 0) -
+        Object.keys(review.referenceVideos[row.id] ?? {}).length,
+    );
+    if (videos.length > 1)
+      assert(videos.every((v) => v.titles?.length === languages.length));
+    return (videos.length ? videos : [items[0]]).map((item, index) => ({
+      row,
+      item,
+      rank: index ? -1 : featured.indexOf(row.id),
+    }));
+  });
+assert.equal(works.length, clips + albums);
+const picks = works.filter((w) => w.rank >= 0).sort((a, b) => a.rank - b.rank);
+assert.equal(picks.length, featured.length);
+const source = (r) => 'https://x.com/' + r.author + '/status/' + r.id;
+const mediaRoot = 'https://media.skillry.dev/';
 const editions = [
   {
     title: 'Awesome Grok 5',
-    intro: `${rows.length} posts by ${authors.size} accounts · A field guide to code, games and moving images`,
-    lead: 'How do you check whether a virtual street is walkable, a grain of sand represents a real event or a shutter actually blocks the light? Pick a study below, visit the source and try one small test',
-    note: 'Collected on 1 January 2027. Each entry describes a post, including commentary and secondhand accounts. Several posts can concern one project. A clip can show a coded scene or gameplay and does not establish that Grok Imagine generated it. Skillry has not independently reproduced these results',
     credit:
-      'Handles credit the posting accounts. Linked media belongs to its respective owners. The illustrations and exercises are original editorial work by Skillry. They are not screenshots or creator prompts',
+      'Media belongs to the creators · Skillry wrote the exercises and has not independently verified the results',
     topics: [
       'Motion and sound',
       'Games',
@@ -101,23 +148,22 @@ const editions = [
       'Model unconfirmed',
     ],
     audit: `${live} source posts retrieved · ${attachments.length} with direct video or GIF attachments · Gallery selection of ${clips} clips and ${albums} photo posts`,
-    status: ["Original unavailable", "Same footage", "Model or attribution unclear", "Still frame only", "Media source"],
+    status: [
+      'Original unavailable',
+      'Same footage',
+      'Model or attribution unclear',
+      'Still frame only',
+      'Media source',
+    ],
     try: 'Try this',
     browse: 'Browse AI videos',
     skills: 'Explore video Skills',
-    index: 'Browse by topic',
-    start: 'Start with three studies',
     data: 'Data',
     contribute: 'Contributing',
-    art: 'Original illustrations of a city, a flow of grains and a film camera',
   },
   {
     title: 'Awesome Grok 5 实践案例',
-    intro: `${authors.size} 个账号的 ${rows.length} 条帖子 · 代码、游戏与动态影像`,
-    lead: '街角能不能走进去，沙粒有没有漏算，快门合上能不能挡住光线？从下面挑一条，打开原帖，再自己做一次小实验',
-    note: '采集于 2027 年 1 月 1 日。按帖子收录，包含使用感受和直播转述，同一项目可能涉及多条帖子。视频可能记录了代码渲染或游戏操作，仅凭画面无法认定使用了 Grok Imagine。Skillry 未独立复现这些结果',
-    credit:
-      '署名指发帖账号，原始媒体权利归各自权利人。插图与练习由 Skillry 独立编写，均非原作截图或作者提示词',
+    credit: '作品归原作者所有 · 练习由 Skillry 编写，案例结果未经独立验证',
     topics: [
       '动效与声音',
       '游戏',
@@ -128,23 +174,16 @@ const editions = [
     ],
     kinds: ['帖子记录', '展示帖', '直播转述', '个人观点', '模型存疑'],
     audit: `实取 ${live} 条原帖 · ${attachments.length} 条直接附有视频或动图 · 作品墙精选 ${clips} 段视频和 ${albums} 组图片`,
-    status: ["原帖已失效", "相同画面", "模型或归属存疑", "仅静帧", "媒体来源"],
+    status: ['原帖已失效', '相同画面', '模型或归属存疑', '仅静帧', '媒体来源'],
     try: '动手试试',
     browse: '浏览 AI 视频',
     skills: '探索视频 Skills',
-    index: '按主题浏览',
-    start: '从三个案例开始',
     data: '案例数据',
     contribute: '参与维护',
-    art: '城市、沙雨和胶片相机的原创图解',
   },
   {
     title: 'Awesome Grok 5 實作案例',
-    intro: `${authors.size} 個帳號的 ${rows.length} 則貼文 · 程式碼、遊戲與動態影像`,
-    lead: '街角能不能走進去，沙粒有沒有漏算，快門關上能不能擋住光線？從下方挑一則貼文，讀完後自己做個小實驗',
-    note: '收集於 2027 年 1 月 1 日。按貼文收錄，包含使用心得和直播轉述，同一專案可能有多則貼文。影片可能記錄了程式渲染或遊戲操作，單憑畫面無法認定使用了 Grok Imagine。Skillry 未獨立重現這些結果',
-    credit:
-      '署名為發文帳號，原始媒體權利歸各自權利人。插圖與練習由 Skillry 獨立編寫，均非原作截圖或作者提示詞',
+    credit: '作品歸原作者所有 · 練習由 Skillry 編寫，案例結果未經獨立驗證',
     topics: [
       '動態與聲音',
       '遊戲',
@@ -155,15 +194,18 @@ const editions = [
     ],
     kinds: ['貼文紀錄', '展示貼文', '直播轉述', '個人觀點', '模型存疑'],
     audit: `取得 ${live} 則原文 · ${attachments.length} 則直接附有影片或動圖 · 作品牆精選 ${clips} 段影片和 ${albums} 組圖片`,
-    status: ["原文已失效", "相同畫面", "模型或歸屬存疑", "僅靜態畫面", "媒體來源"],
+    status: [
+      '原文已失效',
+      '相同畫面',
+      '模型或歸屬存疑',
+      '僅靜態畫面',
+      '媒體來源',
+    ],
     try: '動手試試',
     browse: '瀏覽 AI 影片',
     skills: '探索影片 Skills',
-    index: '依主題瀏覽',
-    start: '從三個案例開始',
     data: '案例資料',
     contribute: '參與維護',
-    art: '城市、沙雨和底片相機的原創圖解',
   },
 ];
 
@@ -182,8 +224,54 @@ for (const [i, e] of editions.entries()) {
     links.add(url);
     return url;
   }
-  const latest = ['New in this update', '本次新增', '本次新增'][i];
-  const newPicks = ['2138759166739243346', '2138817708179558556', '2138964970943455716'];
+  const caption = [
+    `${clips} videos · ${albums} photo sets`,
+    `${clips} 段视频 · ${albums} 组图片`,
+    `${clips} 段影片 · ${albums} 組圖片`,
+  ][i];
+  const how = [
+    'Click a cover for a silent video or photo set · Click @ for the original post on X',
+    '点封面看无声视频或图集 · 点作者名看 X 原帖',
+    '點封面看無聲影片或圖集 · 點作者名稱看 X 原文',
+  ][i];
+  function card({ row, item }) {
+    const title = item.titles?.[i] ?? row[lang].title;
+    const key = 'grok-5/' + item.hash;
+    const cover =
+      mediaRoot +
+      'cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/' +
+      key +
+      '.webp';
+    const url = item.seconds ? mediaRoot + key + '.w1280.mp4' : source(row);
+    const type = item.seconds
+      ? '▶ ' +
+        Math.floor(item.seconds / 60) +
+        ':' +
+        String(item.seconds % 60).padStart(2, '0')
+      : ['Photos', '图集', '圖集'][i] + ' × ' + media[row.id].length;
+    return `[![${title}](${cover})](${url})<br>**${title}**<br>[${type}](${url}) · [𝕏 @${row.author}](${source(row)})`;
+  }
+  function grid(items) {
+    const lines = ['| | | |', '|:--|:--|:--|'];
+    for (let n = 0; n < items.length; n += 3) {
+      const cells = items.slice(n, n + 3).map(card);
+      while (cells.length < 3) cells.push('');
+      lines.push('| ' + cells.join(' | ') + ' |');
+    }
+    return lines.join('\n');
+  }
+  const groups = topics
+    .map((topic, j) => ({
+      topic,
+      name: e.topics[j],
+      items: works.filter((w) => w.rank < 0 && w.row.topic === topic),
+    }))
+    .filter((g) => g.items.length);
+  const archive = [
+    `Notes on ${rows.length} posts`,
+    `${rows.length} 条案例笔记`,
+    `${rows.length} 則案例筆記`,
+  ][i];
   const parts = [
     labels
       .map((label, j) =>
@@ -191,46 +279,42 @@ for (const [i, e] of editions.entries()) {
       )
       .join(' · '),
     '# ' + e.title,
-    '**' + e.intro + '**',
-    '['+e.audit+'](./data/source-review.json)',
-    `![${e.art}](./artwork/cover.svg)`,
-    e.lead,
-    '## ' + latest,
-    newPicks.map((id) => {
-      assert(selected.has(id));
-      const row = rows.find((r) => r.id === id);
-      return '- [' + row[lang].title + '](#post-' + id + ') · ' + row[lang].note;
-    }).join('\n'),
-    '## ' + e.start,
-    featured
-      .map(
-        (id) => `[${rows.find((r) => r.id === id)[lang].title}](#post-${id})`,
-      )
+    '**' + caption + '**　' + how,
+    groups
+      .map((g) => `[${g.name}](#${g.topic})`)
+      .concat(`[${archive}](#notes)`)
       .join(' · '),
+    grid(picks),
     `[${e.browse}](${skillry('/ai-videos', 'hero_hub')}) · [${e.skills}](${skillry('/skills/output/video', 'hero_skills')})`,
-    '> ' + e.note + '\n>\n> ' + e.credit,
-    '## ' + e.index,
-    topics
-      .map(
-        (t, j) =>
-          `[${e.topics[j]} · ${rows.filter((r) => r.topic === t).length}](#${t})`,
-      )
-      .join('　'),
-    `[${e.data}](./data/cases.json) · [${e.contribute}](./CONTRIBUTING.md)`,
   ];
+  for (const g of groups) {
+    parts.push(`<a id="${g.topic}"></a>\n\n## ${g.name}`, grid(g.items));
+  }
+  parts.push(
+    '<a id="notes"></a>\n\n## ' + archive,
+    '[' + e.audit + '](./data/source-review.json)',
+    '> ' + e.credit,
+    `[${e.data}](./data/cases.json) · [${e.contribute}](./CONTRIBUTING.md)`,
+  );
   for (const [j, t] of topics.entries()) {
-    parts.push(`<a id="${t}"></a>\n\n## ${e.topics[j]}`);
+    const count = rows.filter((r) => r.topic === t).length;
+    parts.push(`<details>\n<summary>${e.topics[j]} · ${count}</summary>`);
     for (const r of rows.filter((r) => r.topic === t)) {
       const copy = r[lang];
       const link = review.unavailable.includes(r.id)
         ? '@' + r.author + ' · ' + e.status[0]
-        : '[@' + r.author + '](https://x.com/' + r.author + '/status/' + r.id + ')';
+        : '[@' + r.author + '](' + source(r) + ')';
       const other = review.sameMedia[r.id];
       const credit = review.origin[r.id];
-      const tag = other ? '['+e.status[1]+'](#post-'+other+')' :
-        credit ? '['+e.status[4]+']('+credit+')' :
-        review.stillOnly.includes(r.id) ? e.status[3] :
-        review.contextOnly[r.id] ? e.status[2] : e.kinds[kinds.indexOf(r.kind)];
+      const tag = other
+        ? '[' + e.status[1] + '](#post-' + other + ')'
+        : credit
+          ? '[' + e.status[4] + '](' + credit + ')'
+          : review.stillOnly.includes(r.id)
+            ? e.status[3]
+            : review.contextOnly[r.id]
+              ? e.status[2]
+              : e.kinds[kinds.indexOf(r.kind)];
       parts.push(
         `<a id="post-${r.id}"></a>\n\n### ${copy.title}`,
         `${link} · ${tag} · ${r.posted.slice(0, 10)}`,
@@ -238,11 +322,19 @@ for (const [i, e] of editions.entries()) {
         `**${e.try}**　${copy.exercise}`,
       );
     }
+    parts.push('</details>');
   }
   const body = parts.join('\n\n') + '\n';
   for (const [, anchor] of body.matchAll(/\]\(#([\w-]+)\)/g))
     assert(body.includes(`id="${anchor}"`));
-  assert.equal((body.match(/https:\/\/x\.com\//g) ?? []).length, rows.length);
+  assert.equal((body.match(/<a id="post-/g) ?? []).length, rows.length);
+  const gallery = body.split('<a id="notes">')[0];
+  assert.equal((gallery.match(/!\[/g) ?? []).length, works.length);
+  assert.equal(new Set(gallery.match(/[0-9a-f]{16}\.w1280\.mp4/g)).size, clips);
+  for (const r of rows) {
+    assert.equal(body.includes(source(r)), !review.unavailable.includes(r.id));
+    assert.equal(gallery.includes(source(r)), selected.has(r.id));
+  }
   emit(files[i], body);
 }
 console.log(

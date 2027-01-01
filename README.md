@@ -2,39 +2,96 @@
 
 # Awesome Grok 5
 
-**111 posts by 81 accounts · A field guide to code, games and moving images**
+**67 videos · 10 photo sets**　Click a cover for a silent video or photo set · Click @ for the original post on X
 
-[110 source posts retrieved · 85 with direct video or GIF attachments · Gallery selection of 67 clips and 10 photo posts](./data/source-review.json)
+[Motion and sound](#motion) · [Games](#games) · [3D worlds](#spaces) · [Engineering](#science) · [Developer tools](#tools) · [Comparisons](#reviews) · [Notes on 111 posts](#notes)
 
-![Original illustrations of a city, a flow of grains and a film camera](./artwork/cover.svg)
-
-How do you check whether a virtual street is walkable, a grain of sand represents a real event or a shutter actually blocks the light? Pick a study below, visit the source and try one small test
-
-## New in this update
-
-- [Liquid glass on a welcome screen](#post-2138759166739243346) · The designer compares welcome screens made from the same brief and prefers the glass motion in the Grok 5 version
-- [Rally footage as a 3D reference](#post-2138817708179558556) · The team gave Grok 5 public GPT-Ada demo clips as references and posted the reference and their result after a five-hour exercise
-- [A rat’s-eye view in Blender](#post-2138964970943455716) · Octoberry reports making a thirty-second low-angle animation in Blender and rendering it with Eevee on an RTX 3090
-
-## Start with three studies
-
-[A walk through Manhattan](#post-2138740997534212226) · [Token traffic as falling sand](#post-2138758428969615707) · [Inside a film camera](#post-2138744683199185180)
+| | | |
+|:--|:--|:--|
+| [![Racing through Singapore](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/0362a69b002b163e.webp)](https://media.skillry.dev/grok-5/0362a69b002b163e.w1280.mp4)<br>**Racing through Singapore**<br>[▶ 0:59](https://media.skillry.dev/grok-5/0362a69b002b163e.w1280.mp4) · [𝕏 @agrimsingh](https://x.com/agrimsingh/status/2138747878101426477) | [![Manta rays over a reef](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/e68eb3572ca66563.webp)](https://media.skillry.dev/grok-5/e68eb3572ca66563.w1280.mp4)<br>**Manta rays over a reef**<br>[▶ 0:30](https://media.skillry.dev/grok-5/e68eb3572ca66563.w1280.mp4) · [𝕏 @poteto](https://x.com/poteto/status/2138743424945881331) | [![Rally footage as a 3D reference](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/c498f32a269a3a2c.webp)](https://media.skillry.dev/grok-5/c498f32a269a3a2c.w1280.mp4)<br>**Rally footage as a 3D reference**<br>[▶ 0:20](https://media.skillry.dev/grok-5/c498f32a269a3a2c.w1280.mp4) · [𝕏 @erikqu_](https://x.com/erikqu_/status/2138817708179558556) |
+| [![A rat’s-eye view in Blender](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/6b5f256d9cf0cf31.webp)](https://media.skillry.dev/grok-5/6b5f256d9cf0cf31.w1280.mp4)<br>**A rat’s-eye view in Blender**<br>[▶ 0:30](https://media.skillry.dev/grok-5/6b5f256d9cf0cf31.w1280.mp4) · [𝕏 @Octoberry](https://x.com/Octoberry/status/2138964970943455716) | [![Liquid glass on a welcome screen](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/777167d80a396b2f.webp)](https://media.skillry.dev/grok-5/777167d80a396b2f.w1280.mp4)<br>**Liquid glass on a welcome screen**<br>[▶ 0:14](https://media.skillry.dev/grok-5/777167d80a396b2f.w1280.mp4) · [𝕏 @jaimintf](https://x.com/jaimintf/status/2138759166739243346) | [![A walk through Manhattan](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/491d8d67ff0fefa2.webp)](https://media.skillry.dev/grok-5/491d8d67ff0fefa2.w1280.mp4)<br>**A walk through Manhattan**<br>[▶ 1:25](https://media.skillry.dev/grok-5/491d8d67ff0fefa2.w1280.mp4) · [𝕏 @JasonBud](https://x.com/JasonBud/status/2138740997534212226) |
 
 [Browse AI videos](https://skillry.dev/ai-videos?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=en_hero_hub) · [Explore video Skills](https://skillry.dev/skills/output/video?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=en_hero_skills)
-
-> Collected on 1 January 2027. Each entry describes a post, including commentary and secondhand accounts. Several posts can concern one project. A clip can show a coded scene or gameplay and does not establish that Grok Imagine generated it. Skillry has not independently reproduced these results
->
-> Handles credit the posting accounts. Linked media belongs to its respective owners. The illustrations and exercises are original editorial work by Skillry. They are not screenshots or creator prompts
-
-## Browse by topic
-
-[Motion and sound · 36](#motion)　[Games · 37](#games)　[3D worlds · 12](#spaces)　[Engineering · 8](#science)　[Developer tools · 10](#tools)　[Comparisons · 8](#reviews)
-
-[Data](./data/cases.json) · [Contributing](./CONTRIBUTING.md)
 
 <a id="motion"></a>
 
 ## Motion and sound
+
+| | | |
+|:--|:--|:--|
+| [![A garden under glass](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/c4e74b8dbc2a8979.webp)](https://media.skillry.dev/grok-5/c4e74b8dbc2a8979.w1280.mp4)<br>**A garden under glass**<br>[▶ 0:30](https://media.skillry.dev/grok-5/c4e74b8dbc2a8979.w1280.mp4) · [𝕏 @poteto](https://x.com/poteto/status/2138743424945881331) | [![Lighthouse in a storm](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/e9a1258f5f12a540.webp)](https://media.skillry.dev/grok-5/e9a1258f5f12a540.w1280.mp4)<br>**Lighthouse in a storm**<br>[▶ 0:19](https://media.skillry.dev/grok-5/e9a1258f5f12a540.w1280.mp4) · [𝕏 @poteto](https://x.com/poteto/status/2138743424945881331) | [![A cabin by the sea](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/5379300548d8a0fa.webp)](https://media.skillry.dev/grok-5/5379300548d8a0fa.w1280.mp4)<br>**A cabin by the sea**<br>[▶ 0:34](https://media.skillry.dev/grok-5/5379300548d8a0fa.w1280.mp4) · [𝕏 @poteto](https://x.com/poteto/status/2138743424945881331) |
+| [![A reel of worlds and games](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/8ec45d2cde4f0c7b.webp)](https://media.skillry.dev/grok-5/8ec45d2cde4f0c7b.w1280.mp4)<br>**A reel of worlds and games**<br>[▶ 0:25](https://media.skillry.dev/grok-5/8ec45d2cde4f0c7b.w1280.mp4) · [𝕏 @SpaceXSI](https://x.com/SpaceXSI/status/2138737894349029794) | [![Pictures drawn in code](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/e05f22e96b8d948b.webp)](https://x.com/mattyp/status/2138746765754933697)<br>**Pictures drawn in code**<br>[Photos × 6](https://x.com/mattyp/status/2138746765754933697) · [𝕏 @mattyp](https://x.com/mattyp/status/2138746765754933697) | [![Token traffic as falling sand](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/e2bfd0ddbd42b2e3.webp)](https://media.skillry.dev/grok-5/e2bfd0ddbd42b2e3.w1280.mp4)<br>**Token traffic as falling sand**<br>[▶ 0:57](https://media.skillry.dev/grok-5/e2bfd0ddbd42b2e3.w1280.mp4) · [𝕏 @rauchg](https://x.com/rauchg/status/2138758428969615707) |
+| [![Revisiting a cinematic clip](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/f6ffb52f7551d6bd.webp)](https://media.skillry.dev/grok-5/f6ffb52f7551d6bd.w1280.mp4)<br>**Revisiting a cinematic clip**<br>[▶ 1:12](https://media.skillry.dev/grok-5/f6ffb52f7551d6bd.w1280.mp4) · [𝕏 @AlexFinn](https://x.com/AlexFinn/status/2138804479114039735) | [![From a play session to highlights](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/44e13d3c19525e16.webp)](https://media.skillry.dev/grok-5/44e13d3c19525e16.w1280.mp4)<br>**From a play session to highlights**<br>[▶ 0:53](https://media.skillry.dev/grok-5/44e13d3c19525e16.w1280.mp4) · [𝕏 @leerob](https://x.com/leerob/status/2138741605595283665) | [![A minimal code demo](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/d2bccfcac1fedec4.webp)](https://media.skillry.dev/grok-5/d2bccfcac1fedec4.w1280.mp4)<br>**A minimal code demo**<br>[▶ 0:20](https://media.skillry.dev/grok-5/d2bccfcac1fedec4.w1280.mp4) · [𝕏 @naoufal_elh](https://x.com/naoufal_elh/status/2138750781759324466) |
+| [![A short scene description](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/e3f43908a8890149.webp)](https://media.skillry.dev/grok-5/e3f43908a8890149.w1280.mp4)<br>**A short scene description**<br>[▶ 0:31](https://media.skillry.dev/grok-5/e3f43908a8890149.w1280.mp4) · [𝕏 @XFreeze](https://x.com/XFreeze/status/2138791878904746461) | [![Two days of custom animation](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/b2bbfba971549add.webp)](https://media.skillry.dev/grok-5/b2bbfba971549add.w1280.mp4)<br>**Two days of custom animation**<br>[▶ 0:30](https://media.skillry.dev/grok-5/b2bbfba971549add.w1280.mp4) · [𝕏 @cmccoy999](https://x.com/cmccoy999/status/2138752676947235035) | [![An intentionally excessive clip](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/8df60f6ffa893901.webp)](https://media.skillry.dev/grok-5/8df60f6ffa893901.w1280.mp4)<br>**An intentionally excessive clip**<br>[▶ 1:04](https://media.skillry.dev/grok-5/8df60f6ffa893901.w1280.mp4) · [𝕏 @MatthewBerman](https://x.com/MatthewBerman/status/2138803676957536571) |
+| [![A second take on visual excess](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/92fa2d0e867fc036.webp)](https://media.skillry.dev/grok-5/92fa2d0e867fc036.w1280.mp4)<br>**A second take on visual excess**<br>[▶ 0:33](https://media.skillry.dev/grok-5/92fa2d0e867fc036.w1280.mp4) · [𝕏 @Joestar_sann](https://x.com/Joestar_sann/status/2138747616242590067) | [![A vocal song experiment](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/dd38bfb528e8b64a.webp)](https://media.skillry.dev/grok-5/dd38bfb528e8b64a.w1280.mp4)<br>**A vocal song experiment**<br>[▶ 0:25](https://media.skillry.dev/grok-5/dd38bfb528e8b64a.w1280.mp4) · [𝕏 @GrokInsider](https://x.com/GrokInsider/status/2138760862831665155) | [![A booster catch in Blender](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/9c36bcba6211b76e.webp)](https://media.skillry.dev/grok-5/9c36bcba6211b76e.w1280.mp4)<br>**A booster catch in Blender**<br>[▶ 0:15](https://media.skillry.dev/grok-5/9c36bcba6211b76e.w1280.mp4) · [𝕏 @leploutos](https://x.com/leploutos/status/2138781648254628190) |
+| [![A tug of war over a brush](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/8793b355733ae318.webp)](https://media.skillry.dev/grok-5/8793b355733ae318.w1280.mp4)<br>**A tug of war over a brush**<br>[▶ 0:45](https://media.skillry.dev/grok-5/8793b355733ae318.w1280.mp4) · [𝕏 @EthanAI_Lab](https://x.com/EthanAI_Lab/status/2138593867134095460) | [![Horses and articulated armor](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/296b53be1314d77c.webp)](https://media.skillry.dev/grok-5/296b53be1314d77c.w1280.mp4)<br>**Horses and articulated armor**<br>[▶ 0:14](https://media.skillry.dev/grok-5/296b53be1314d77c.w1280.mp4) · [𝕏 @helm20348](https://x.com/helm20348/status/2138761193645117775) | [![From a flat image to a 2D rig](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/ffe6e56f0e94193d.webp)](https://x.com/0xShuuu/status/2138771147223421148)<br>**From a flat image to a 2D rig**<br>[Photos × 2](https://x.com/0xShuuu/status/2138771147223421148) · [𝕏 @0xShuuu](https://x.com/0xShuuu/status/2138771147223421148) |
+| [![A cycling pelican in Blender](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/1b1332ed3ecfce7f.webp)](https://media.skillry.dev/grok-5/1b1332ed3ecfce7f.w1280.mp4)<br>**A cycling pelican in Blender**<br>[▶ 0:20](https://media.skillry.dev/grok-5/1b1332ed3ecfce7f.w1280.mp4) · [𝕏 @chetaslua](https://x.com/chetaslua/status/2138861486630130004) | [![Eighteen ways to introduce a model](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/6dbd1bdbf83d788e.webp)](https://media.skillry.dev/grok-5/6dbd1bdbf83d788e.w1280.mp4)<br>**Eighteen ways to introduce a model**<br>[▶ 3:42](https://media.skillry.dev/grok-5/6dbd1bdbf83d788e.w1280.mp4) · [𝕏 @anabology](https://x.com/anabology/status/2138895852655513679) | [![A Blender scene and its making of](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/6e3fdb065a018a2a.webp)](https://media.skillry.dev/grok-5/6e3fdb065a018a2a.w1280.mp4)<br>**A Blender scene and its making of**<br>[▶ 1:08](https://media.skillry.dev/grok-5/6e3fdb065a018a2a.w1280.mp4) · [𝕏 @shahahmed](https://x.com/shahahmed/status/2138822703817896148) |
+| [![A lunar landing in code](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/9e1070e7431cf8d1.webp)](https://media.skillry.dev/grok-5/9e1070e7431cf8d1.w1280.mp4)<br>**A lunar landing in code**<br>[▶ 1:25](https://media.skillry.dev/grok-5/9e1070e7431cf8d1.w1280.mp4) · [𝕏 @XFreeze](https://x.com/XFreeze/status/2138900396139856233) | [![From bicycle to black hole](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/9f231ffaf51aae2a.webp)](https://media.skillry.dev/grok-5/9f231ffaf51aae2a.w1280.mp4)<br>**From bicycle to black hole**<br>[▶ 0:30](https://media.skillry.dev/grok-5/9f231ffaf51aae2a.w1280.mp4) · [𝕏 @abhinavflac](https://x.com/abhinavflac/status/2138896667256762606) | [![Visual timing from a soundtrack](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/e40b4fcd8e554d6c.webp)](https://media.skillry.dev/grok-5/e40b4fcd8e554d6c.w1280.mp4)<br>**Visual timing from a soundtrack**<br>[▶ 3:09](https://media.skillry.dev/grok-5/e40b4fcd8e554d6c.w1280.mp4) · [𝕏 @tetsuoai](https://x.com/tetsuoai/status/2138928681829781590) |
+| [![A New Year animation](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/e944a338e6bb2b79.webp)](https://media.skillry.dev/grok-5/e944a338e6bb2b79.w1280.mp4)<br>**A New Year animation**<br>[▶ 0:14](https://media.skillry.dev/grok-5/e944a338e6bb2b79.w1280.mp4) · [𝕏 @larsencc](https://x.com/larsencc/status/2138908091106140367) |  |  |
+
+<a id="games"></a>
+
+## Games
+
+| | | |
+|:--|:--|:--|
+| [![Combat from gameplay footage](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/d59a8bc025050c97.webp)](https://media.skillry.dev/grok-5/d59a8bc025050c97.w1280.mp4)<br>**Combat from gameplay footage**<br>[▶ 1:12](https://media.skillry.dev/grok-5/d59a8bc025050c97.w1280.mp4) · [𝕏 @yunta_tsai](https://x.com/yunta_tsai/status/2138757094245318975) | [![Comparing camera angles](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/7f87830f6dbdff4f.webp)](https://media.skillry.dev/grok-5/7f87830f6dbdff4f.w1280.mp4)<br>**Comparing camera angles**<br>[▶ 1:25](https://media.skillry.dev/grok-5/7f87830f6dbdff4f.w1280.mp4) · [𝕏 @yunta_tsai](https://x.com/yunta_tsai/status/2138757094245318975) | [![Comparing attack animations](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/a3781eb80c67fa92.webp)](https://media.skillry.dev/grok-5/a3781eb80c67fa92.w1280.mp4)<br>**Comparing attack animations**<br>[▶ 0:52](https://media.skillry.dev/grok-5/a3781eb80c67fa92.w1280.mp4) · [𝕏 @yunta_tsai](https://x.com/yunta_tsai/status/2138757094245318975) |
+| [![Racing through San Francisco](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/9514969ab3fb5ccf.webp)](https://media.skillry.dev/grok-5/9514969ab3fb5ccf.w1280.mp4)<br>**Racing through San Francisco**<br>[▶ 1:03](https://media.skillry.dev/grok-5/9514969ab3fb5ccf.w1280.mp4) · [𝕏 @EthanReidMorro](https://x.com/EthanReidMorro/status/2138781802521039251) | [![Grand Detour in the browser](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/f29145dfba161ded.webp)](https://media.skillry.dev/grok-5/f29145dfba161ded.w1280.mp4)<br>**Grand Detour in the browser**<br>[▶ 0:30](https://media.skillry.dev/grok-5/f29145dfba161ded.w1280.mp4) · [𝕏 @nettofarah](https://x.com/nettofarah/status/2138746628949639177) | [![A game environment in passes](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/80020c28537c6ecf.webp)](https://media.skillry.dev/grok-5/80020c28537c6ecf.w1280.mp4)<br>**A game environment in passes**<br>[▶ 0:27](https://media.skillry.dev/grok-5/80020c28537c6ecf.w1280.mp4) · [𝕏 @parkersmith](https://x.com/parkersmith/status/2138738992590041482) |
+| [![A playable space program](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/393399c69985fe4b.webp)](https://media.skillry.dev/grok-5/393399c69985fe4b.w1280.mp4)<br>**A playable space program**<br>[▶ 0:57](https://media.skillry.dev/grok-5/393399c69985fe4b.w1280.mp4) · [𝕏 @agrimsingh](https://x.com/agrimsingh/status/2138748042807497119) | [![A fishing simulation comparison](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/17ed67648423f94a.webp)](https://media.skillry.dev/grok-5/17ed67648423f94a.w1280.mp4)<br>**A fishing simulation comparison**<br>[▶ 0:38](https://media.skillry.dev/grok-5/17ed67648423f94a.w1280.mp4) · [𝕏 @akokoi1](https://x.com/akokoi1/status/2138501505481421224) | [![Ultora, a Godot deck builder](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/22bd3fd0ea8fafcf.webp)](https://media.skillry.dev/grok-5/22bd3fd0ea8fafcf.w1280.mp4)<br>**Ultora, a Godot deck builder**<br>[▶ 0:31](https://media.skillry.dev/grok-5/22bd3fd0ea8fafcf.w1280.mp4) · [𝕏 @fatih](https://x.com/fatih/status/2138746436816666768) |
+| [![An island that grew into an RPG](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/850f181663faae7c.webp)](https://media.skillry.dev/grok-5/850f181663faae7c.w1280.mp4)<br>**An island that grew into an RPG**<br>[▶ 0:39](https://media.skillry.dev/grok-5/850f181663faae7c.w1280.mp4) · [𝕏 @nettofarah](https://x.com/nettofarah/status/2138756283415097752) | [![Revisiting a childhood action game](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/b67b83c04713536a.webp)](https://media.skillry.dev/grok-5/b67b83c04713536a.w1280.mp4)<br>**Revisiting a childhood action game**<br>[▶ 1:53](https://media.skillry.dev/grok-5/b67b83c04713536a.w1280.mp4) · [𝕏 @AlexFinn](https://x.com/AlexFinn/status/2138813852632690818) | [![Making the ad playable](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/48ab353345382f5a.webp)](https://media.skillry.dev/grok-5/48ab353345382f5a.w1280.mp4)<br>**Making the ad playable**<br>[▶ 0:30](https://media.skillry.dev/grok-5/48ab353345382f5a.w1280.mp4) · [𝕏 @anishathalye](https://x.com/anishathalye/status/2138740271773094078) |
+| [![Skateboarding in Three.js](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/320a45a3ac088bd2.webp)](https://media.skillry.dev/grok-5/320a45a3ac088bd2.w1280.mp4)<br>**Skateboarding in Three.js**<br>[▶ 1:10](https://media.skillry.dev/grok-5/320a45a3ac088bd2.w1280.mp4) · [𝕏 @agrimsingh](https://x.com/agrimsingh/status/2138773192894530019) | [![A single-file dinosaur game](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/fb1a776c5a168cb2.webp)](https://media.skillry.dev/grok-5/fb1a776c5a168cb2.w1280.mp4)<br>**A single-file dinosaur game**<br>[▶ 1:00](https://media.skillry.dev/grok-5/fb1a776c5a168cb2.w1280.mp4) · [𝕏 @bebuu_ai](https://x.com/bebuu_ai/status/2138743262886396014) | [![A destructible action level](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/d374b755f7791d20.webp)](https://media.skillry.dev/grok-5/d374b755f7791d20.w1280.mp4)<br>**A destructible action level**<br>[▶ 1:49](https://media.skillry.dev/grok-5/d374b755f7791d20.w1280.mp4) · [𝕏 @DannyLimanseta](https://x.com/DannyLimanseta/status/2138811636408529049) |
+| [![A party game and its trailer](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/db0758a48efece98.webp)](https://media.skillry.dev/grok-5/db0758a48efece98.w1280.mp4)<br>**A party game and its trailer**<br>[▶ 1:30](https://media.skillry.dev/grok-5/db0758a48efece98.w1280.mp4) · [𝕏 @fewshott](https://x.com/fewshott/status/2138753684049662173) | [![Flying over the battlefield](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/f6d93ad0e5c32a5a.webp)](https://media.skillry.dev/grok-5/f6d93ad0e5c32a5a.w1280.mp4)<br>**Flying over the battlefield**<br>[▶ 0:19](https://media.skillry.dev/grok-5/f6d93ad0e5c32a5a.w1280.mp4) · [𝕏 @mandarjog](https://x.com/mandarjog/status/2138816600707129409) | [![From strategy to the cockpit](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/923be67aeb36b9e2.webp)](https://media.skillry.dev/grok-5/923be67aeb36b9e2.w1280.mp4)<br>**From strategy to the cockpit**<br>[▶ 0:22](https://media.skillry.dev/grok-5/923be67aeb36b9e2.w1280.mp4) · [𝕏 @mandarjog](https://x.com/mandarjog/status/2138816600707129409) |
+| [![Exploring a browser world](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/a3f0ce6343369aaf.webp)](https://media.skillry.dev/grok-5/a3f0ce6343369aaf.w1280.mp4)<br>**Exploring a browser world**<br>[▶ 2:52](https://media.skillry.dev/grok-5/a3f0ce6343369aaf.w1280.mp4) · [𝕏 @ashen_one](https://x.com/ashen_one/status/2138860115940057401) | [![Training a model by solving puzzles](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/1e9ea996673cb14b.webp)](https://media.skillry.dev/grok-5/1e9ea996673cb14b.w1280.mp4)<br>**Training a model by solving puzzles**<br>[▶ 0:47](https://media.skillry.dev/grok-5/1e9ea996673cb14b.w1280.mp4) · [𝕏 @Baconbrix](https://x.com/Baconbrix/status/2138854148850290987) | [![Space combat with external assets](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/2a3ca093609f39fa.webp)](https://media.skillry.dev/grok-5/2a3ca093609f39fa.w1280.mp4)<br>**Space combat with external assets**<br>[▶ 1:23](https://media.skillry.dev/grok-5/2a3ca093609f39fa.w1280.mp4) · [𝕏 @ashen_one](https://x.com/ashen_one/status/2138856818847715838) |
+| [![Revisiting a family jet game](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/f1bfa7730ab293f5.webp)](https://media.skillry.dev/grok-5/f1bfa7730ab293f5.w1280.mp4)<br>**Revisiting a family jet game**<br>[▶ 0:43](https://media.skillry.dev/grok-5/f1bfa7730ab293f5.w1280.mp4) · [𝕏 @Texas_Twins_Dad](https://x.com/Texas_Twins_Dad/status/2138855268016660516) | [![A first look at a game level](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/068b623a59a3cf1d.webp)](https://media.skillry.dev/grok-5/068b623a59a3cf1d.w1280.mp4)<br>**A first look at a game level**<br>[▶ 0:32](https://media.skillry.dev/grok-5/068b623a59a3cf1d.w1280.mp4) · [𝕏 @hsprafrique](https://x.com/hsprafrique/status/2138876144242049123) | [![Turning an animation into controls](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/d06c4ded77b81e96.webp)](https://media.skillry.dev/grok-5/d06c4ded77b81e96.w1280.mp4)<br>**Turning an animation into controls**<br>[▶ 2:46](https://media.skillry.dev/grok-5/d06c4ded77b81e96.w1280.mp4) · [𝕏 @ashen_one](https://x.com/ashen_one/status/2138874451101982776) |
+| [![Dividing up a dungeon crawler](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/eb36be566a3f317f.webp)](https://media.skillry.dev/grok-5/eb36be566a3f317f.w1280.mp4)<br>**Dividing up a dungeon crawler**<br>[▶ 0:28](https://media.skillry.dev/grok-5/eb36be566a3f317f.w1280.mp4) · [𝕏 @RamenSnipez](https://x.com/RamenSnipez/status/2138834190275891216) | [![A strategy game in the browser](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/68d6dd3acca632cc.webp)](https://media.skillry.dev/grok-5/68d6dd3acca632cc.w1280.mp4)<br>**A strategy game in the browser**<br>[▶ 1:00](https://media.skillry.dev/grok-5/68d6dd3acca632cc.w1280.mp4) · [𝕏 @wonkyumlee](https://x.com/wonkyumlee/status/2138774173371826484) | [![A browser arena at high frame rates](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/526654522ba2847a.webp)](https://media.skillry.dev/grok-5/526654522ba2847a.w1280.mp4)<br>**A browser arena at high frame rates**<br>[▶ 0:15](https://media.skillry.dev/grok-5/526654522ba2847a.w1280.mp4) · [𝕏 @robinebers](https://x.com/robinebers/status/2138896995192619353) |
+| [![Fast combat in Unreal Engine](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/1d1226444801abb7.webp)](https://media.skillry.dev/grok-5/1d1226444801abb7.w1280.mp4)<br>**Fast combat in Unreal Engine**<br>[▶ 0:54](https://media.skillry.dev/grok-5/1d1226444801abb7.w1280.mp4) · [𝕏 @tetsuoai](https://x.com/tetsuoai/status/2138945421737398624) | [![An open world in a single HTML file](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/909efaba19a9a382.webp)](https://media.skillry.dev/grok-5/909efaba19a9a382.w1280.mp4)<br>**An open world in a single HTML file**<br>[▶ 1:44](https://media.skillry.dev/grok-5/909efaba19a9a382.w1280.mp4) · [𝕏 @chetaslua](https://x.com/chetaslua/status/2138948832776049075) | [![A toy car at floor level](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/f207c4e0c4db9dcc.webp)](https://media.skillry.dev/grok-5/f207c4e0c4db9dcc.w1280.mp4)<br>**A toy car at floor level**<br>[▶ 0:40](https://media.skillry.dev/grok-5/f207c4e0c4db9dcc.w1280.mp4) · [𝕏 @notjazii](https://x.com/notjazii/status/2138955308810879108) |
+
+<a id="spaces"></a>
+
+## 3D worlds
+
+| | | |
+|:--|:--|:--|
+| [![An island from family history](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/24e73671083437d2.webp)](https://media.skillry.dev/grok-5/24e73671083437d2.w1280.mp4)<br>**An island from family history**<br>[▶ 0:26](https://media.skillry.dev/grok-5/24e73671083437d2.w1280.mp4) · [𝕏 @fredrikalindh](https://x.com/fredrikalindh/status/2138740206299681126) | [![An office from a walkthrough](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/2cc4fc79f7c1653c.webp)](https://media.skillry.dev/grok-5/2cc4fc79f7c1653c.w1280.mp4)<br>**An office from a walkthrough**<br>[▶ 0:21](https://media.skillry.dev/grok-5/2cc4fc79f7c1653c.w1280.mp4) · [𝕏 @fredrikalindh](https://x.com/fredrikalindh/status/2138771864453296311) | [![A Roadster in orbit](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/a8eaa3c36431c66c.webp)](https://media.skillry.dev/grok-5/a8eaa3c36431c66c.w1280.mp4)<br>**A Roadster in orbit**<br>[▶ 1:33](https://media.skillry.dev/grok-5/a8eaa3c36431c66c.w1280.mp4) · [𝕏 @nima_owji](https://x.com/nima_owji/status/2138800478729457759) |
+| [![Repairing old 3D output](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/8f2d95fb44fe36e8.webp)](https://media.skillry.dev/grok-5/8f2d95fb44fe36e8.w1280.mp4)<br>**Repairing old 3D output**<br>[▶ 0:56](https://media.skillry.dev/grok-5/8f2d95fb44fe36e8.w1280.mp4) · [𝕏 @pwnies](https://x.com/pwnies/status/2138798111850156096) | [![A scene from one still](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/9d21ca7804da4f35.webp)](https://x.com/tejashaveridev/status/2138793330519560228)<br>**A scene from one still**<br>[Photos × 1](https://x.com/tejashaveridev/status/2138793330519560228) · [𝕏 @tejashaveridev](https://x.com/tejashaveridev/status/2138793330519560228) | [![An open brief in Three.js](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/7957ebc5032c57be.webp)](https://media.skillry.dev/grok-5/7957ebc5032c57be.w1280.mp4)<br>**An open brief in Three.js**<br>[▶ 0:30](https://media.skillry.dev/grok-5/7957ebc5032c57be.w1280.mp4) · [𝕏 @psyfurkan](https://x.com/psyfurkan/status/2138778508524458187) |
+
+<a id="science"></a>
+
+## Engineering
+
+| | | |
+|:--|:--|:--|
+| [![A watch escapement study](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/8e397091b7331d12.webp)](https://x.com/JonasBadalic/status/2138762897509716000)<br>**A watch escapement study**<br>[Photos × 1](https://x.com/JonasBadalic/status/2138762897509716000) · [𝕏 @JonasBadalic](https://x.com/JonasBadalic/status/2138762897509716000) | [![A simulated quadruped](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/65f3f293c831bad6.webp)](https://media.skillry.dev/grok-5/65f3f293c831bad6.w1280.mp4)<br>**A simulated quadruped**<br>[▶ 0:24](https://media.skillry.dev/grok-5/65f3f293c831bad6.w1280.mp4) · [𝕏 @BrandonBark](https://x.com/BrandonBark/status/2138748895568269358) | [![Reading thrust direction from footage](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/8520ae3456e2c28f.webp)](https://media.skillry.dev/grok-5/8520ae3456e2c28f.w1280.mp4)<br>**Reading thrust direction from footage**<br>[▶ 1:13](https://media.skillry.dev/grok-5/8520ae3456e2c28f.w1280.mp4) · [𝕏 @yunta_tsai](https://x.com/yunta_tsai/status/2138899686744302071) |
+
+<a id="tools"></a>
+
+## Developer tools
+
+| | | |
+|:--|:--|:--|
+| [![A second pass on a codebase](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/fca2faa2bcf30630.webp)](https://x.com/jon/status/2138489386841108546)<br>**A second pass on a codebase**<br>[Photos × 1](https://x.com/jon/status/2138489386841108546) · [𝕏 @jon](https://x.com/jon/status/2138489386841108546) | [![Building a game engine between tasks](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/e236bfa08064ddf3.webp)](https://media.skillry.dev/grok-5/e236bfa08064ddf3.w1280.mp4)<br>**Building a game engine between tasks**<br>[▶ 0:31](https://media.skillry.dev/grok-5/e236bfa08064ddf3.w1280.mp4) · [𝕏 @Tyriar](https://x.com/Tyriar/status/2138742168701595938) | [![A blog redesign in one image](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/cdaed7a44fe038d2.webp)](https://x.com/koomai/status/2138889874069733485)<br>**A blog redesign in one image**<br>[Photos × 1](https://x.com/koomai/status/2138889874069733485) · [𝕏 @koomai](https://x.com/koomai/status/2138889874069733485) |
+
+<a id="reviews"></a>
+
+## Comparisons
+
+| | | |
+|:--|:--|:--|
+| [![Two different responses](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/5755971d858b75c0.webp)](https://x.com/petergyang/status/2138764319924060214)<br>**Two different responses**<br>[Photos × 2](https://x.com/petergyang/status/2138764319924060214) · [𝕏 @petergyang](https://x.com/petergyang/status/2138764319924060214) | [![Detail versus turnaround](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/97af50bbe5da8961.webp)](https://x.com/davis7/status/2138797753681809422)<br>**Detail versus turnaround**<br>[Photos × 4](https://x.com/davis7/status/2138797753681809422) · [𝕏 @davis7](https://x.com/davis7/status/2138797753681809422) | [![Eight visual tasks](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/21c4f1a1cffa89ac.webp)](https://x.com/leploutos/status/2138750715749421178)<br>**Eight visual tasks**<br>[Photos × 8](https://x.com/leploutos/status/2138750715749421178) · [𝕏 @leploutos](https://x.com/leploutos/status/2138750715749421178) |
+| [![A large pull request as a test](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/6000b7686abdff09.webp)](https://x.com/mark_s/status/2138796831551504490)<br>**A large pull request as a test**<br>[Photos × 1](https://x.com/mark_s/status/2138796831551504490) · [𝕏 @mark_s](https://x.com/mark_s/status/2138796831551504490) |  |  |
+
+<a id="notes"></a>
+
+## Notes on 111 posts
+
+[110 source posts retrieved · 85 with direct video or GIF attachments · Gallery selection of 67 clips and 10 photo posts](./data/source-review.json)
+
+> Media belongs to the creators · Skillry wrote the exercises and has not independently verified the results
+
+[Data](./data/cases.json) · [Contributing](./CONTRIBUTING.md)
+
+<details>
+<summary>Motion and sound · 36</summary>
 
 <a id="post-2138743424945881331"></a>
 
@@ -396,9 +453,10 @@ Octoberry reports making a thirty-second low-angle animation in Blender and rend
 
 **Try this**　Move a camera along the same path at two heights and compare the apparent speed
 
-<a id="games"></a>
+</details>
 
-## Games
+<details>
+<summary>Games · 37</summary>
 
 <a id="post-2138757094245318975"></a>
 
@@ -770,9 +828,10 @@ The creator describes turning a first-person ride through a home into a playable
 
 **Try this**　Drive under a model chair and check the camera clears the seat without clipping
 
-<a id="spaces"></a>
+</details>
 
-## 3D worlds
+<details>
+<summary>3D worlds · 12</summary>
 
 <a id="post-2138740997534212226"></a>
 
@@ -894,9 +953,10 @@ The account shares a floatplane demo and attributes its engine and effects to Gr
 
 **Try this**　Check the exact frame at which spray stops after a model leaves the water
 
-<a id="science"></a>
+</details>
 
-## Engineering
+<details>
+<summary>Engineering · 8</summary>
 
 <a id="post-2138762897509716000"></a>
 
@@ -978,9 +1038,10 @@ The engineer describes using launch footage to estimate thrust direction and ill
 
 **Try this**　Track a moving arrow in a synthetic clip and compare your estimates with known angles
 
-<a id="tools"></a>
+</details>
 
-## Developer tools
+<details>
+<summary>Developer tools · 10</summary>
 
 <a id="post-2138741377047372157"></a>
 
@@ -1082,9 +1143,10 @@ The blogger shares a screenshot of a redesign attributed to Grok 5 without a liv
 
 **Try this**　Place a long title and a short title in the same layout and check both at phone width
 
-<a id="reviews"></a>
+</details>
 
-## Comparisons
+<details>
+<summary>Comparisons · 8</summary>
 
 <a id="post-2138745027358831032"></a>
 
@@ -1165,3 +1227,5 @@ The reviewer uses a Hermes agent change as a personal benchmark and discusses co
 The team gave Grok 5 public GPT-Ada demo clips as references and posted the reference and their result after a five-hour exercise
 
 **Try this**　Match three landmarks in your own driving clip and measure their screen positions at the same timestamps
+
+</details>
