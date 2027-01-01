@@ -4,7 +4,7 @@
 
 **67 videos · 10 photo sets**　Click a cover for a silent video or photo set · Click @ for the original post on X
 
-[Motion and sound](#motion) · [Games](#games) · [3D worlds](#spaces) · [Engineering](#science) · [Developer tools](#tools) · [Comparisons](#reviews) · [Notes on 111 posts](#notes)
+[Motion and sound](#motion) · [Games](#games) · [3D worlds](#spaces) · [Engineering](#science) · [Developer tools](#tools) · [Comparisons](#reviews) · [Notes on 110 posts](#notes)
 
 | | | |
 |:--|:--|:--|
@@ -82,16 +82,16 @@
 
 <a id="notes"></a>
 
-## Notes on 111 posts
+## Notes on 110 posts
 
-[110 source posts retrieved · 85 with direct video or GIF attachments · Gallery selection of 67 clips and 10 photo posts](./data/source-review.json)
+[109 source posts retrieved · 84 with direct video or GIF attachments · Gallery selection of 67 clips and 10 photo posts](./data/source-review.json)
 
 > Media belongs to the creators · Skillry wrote the exercises and has not independently verified the results
 
 [Data](./data/cases.json) · [Contributing](./CONTRIBUTING.md)
 
 <details>
-<summary>Motion and sound · 36</summary>
+<summary>Motion and sound · 35</summary>
 
 <a id="post-2138743424945881331"></a>
 
@@ -322,16 +322,6 @@ A reply credits the model with horses, their armor and the animation
 The author attributes both the renderer and the sequence edit to the same assistant
 
 **Try this**　Write a shot manifest with start and end frames and check for gaps during export
-
-<a id="post-2138774546580947356"></a>
-
-### A fully coded video claim
-
-[@siennasianchen](https://x.com/siennasianchen/status/2138774546580947356) · Model or attribution unclear · 2027-01-01
-
-The post attributes the entire clip to code but the notes give no implementation details
-
-**Try this**　Render a ten-frame test twice and compare the frame sequence and timestamps
 
 <a id="post-2138801433667571771"></a>
 

@@ -76,7 +76,10 @@ for (const id of selected) {
 const albums = review.originalMedia.filter(
   (id) => !review.directVideoOrGIF[id],
 ).length;
-const live = rows.length - review.unavailable.length;
+// Keep the research trail, but don't count unrelated reaction GIFs as projects.
+const notes = rows.filter((r) => review.contextOnly[r.id] !== 'reaction-gif');
+const live = notes.filter((r) => !review.unavailable.includes(r.id)).length;
+const attached = notes.filter((r) => review.directVideoOrGIF[r.id]).length;
 function emit(file, body) {
   if (check)
     assert.equal(readFileSync(file, 'utf8') === body, true, `Stale ${file}`);
@@ -147,7 +150,7 @@ const editions = [
       'Opinion',
       'Model unconfirmed',
     ],
-    audit: `${live} source posts retrieved · ${attachments.length} with direct video or GIF attachments · Gallery selection of ${clips} clips and ${albums} photo posts`,
+    audit: `${live} source posts retrieved · ${attached} with direct video or GIF attachments · Gallery selection of ${clips} clips and ${albums} photo posts`,
     status: [
       'Original unavailable',
       'Same footage',
@@ -173,7 +176,7 @@ const editions = [
       '对照评测',
     ],
     kinds: ['帖子记录', '展示帖', '直播转述', '个人观点', '模型存疑'],
-    audit: `实取 ${live} 条原帖 · ${attachments.length} 条直接附有视频或动图 · 作品墙精选 ${clips} 段视频和 ${albums} 组图片`,
+    audit: `实取 ${live} 条原帖 · ${attached} 条直接附有视频或动图 · 作品墙精选 ${clips} 段视频和 ${albums} 组图片`,
     status: ['原帖已失效', '相同画面', '模型或归属存疑', '仅静帧', '媒体来源'],
     try: '动手试试',
     browse: '浏览 AI 视频',
@@ -193,7 +196,7 @@ const editions = [
       '對照評測',
     ],
     kinds: ['貼文紀錄', '展示貼文', '直播轉述', '個人觀點', '模型存疑'],
-    audit: `取得 ${live} 則原文 · ${attachments.length} 則直接附有影片或動圖 · 作品牆精選 ${clips} 段影片和 ${albums} 組圖片`,
+    audit: `取得 ${live} 則原文 · ${attached} 則直接附有影片或動圖 · 作品牆精選 ${clips} 段影片和 ${albums} 組圖片`,
     status: [
       '原文已失效',
       '相同畫面',
@@ -268,9 +271,9 @@ for (const [i, e] of editions.entries()) {
     }))
     .filter((g) => g.items.length);
   const archive = [
-    `Notes on ${rows.length} posts`,
-    `${rows.length} 条案例笔记`,
-    `${rows.length} 則案例筆記`,
+    `Notes on ${notes.length} posts`,
+    `${notes.length} 条案例笔记`,
+    `${notes.length} 則案例筆記`,
   ][i];
   const parts = [
     labels
@@ -297,9 +300,9 @@ for (const [i, e] of editions.entries()) {
     `[${e.data}](./data/cases.json) · [${e.contribute}](./CONTRIBUTING.md)`,
   );
   for (const [j, t] of topics.entries()) {
-    const count = rows.filter((r) => r.topic === t).length;
+    const count = notes.filter((r) => r.topic === t).length;
     parts.push(`<details>\n<summary>${e.topics[j]} · ${count}</summary>`);
-    for (const r of rows.filter((r) => r.topic === t)) {
+    for (const r of notes.filter((r) => r.topic === t)) {
       const copy = r[lang];
       const link = review.unavailable.includes(r.id)
         ? '@' + r.author + ' · ' + e.status[0]
@@ -327,12 +330,19 @@ for (const [i, e] of editions.entries()) {
   const body = parts.join('\n\n') + '\n';
   for (const [, anchor] of body.matchAll(/\]\(#([\w-]+)\)/g))
     assert(body.includes(`id="${anchor}"`));
-  assert.equal((body.match(/<a id="post-/g) ?? []).length, rows.length);
+  assert.equal((body.match(/<a id="post-/g) ?? []).length, notes.length);
   const gallery = body.split('<a id="notes">')[0];
   assert.equal((gallery.match(/!\[/g) ?? []).length, works.length);
   assert.equal(new Set(gallery.match(/[0-9a-f]{16}\.w1280\.mp4/g)).size, clips);
   for (const r of rows) {
-    assert.equal(body.includes(source(r)), !review.unavailable.includes(r.id));
+    if (!notes.includes(r)) {
+      assert(!body.includes(r.id));
+      assert(!selected.has(r.id));
+    }
+    assert.equal(
+      body.includes(source(r)),
+      notes.includes(r) && !review.unavailable.includes(r.id),
+    );
     assert.equal(gallery.includes(source(r)), selected.has(r.id));
   }
   emit(files[i], body);
