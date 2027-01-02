@@ -2,16 +2,42 @@
 
 # Awesome Grok 5 實作案例
 
-**Grok 5 使用案例 · 73 段影片 · 10 組圖片**　點封面看無聲影片或圖集 · 點作者名稱看 X 原文
+**[在 Skillry 瀏覽所有作品 ↗](https://skillry.dev/zh-tw/ai-videos/grok-5?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=zh_tw_gallery)** · 73 段影片 · 10 組圖片
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://skillry.dev/zh-tw/ai-videos/grok-5?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome_grok5&amp;utm_content=zh_tw_pick_1&amp;video=p2138985934985327035-0"><img src="https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/7d9077a6b5ac3e02.webp" alt="一個 HTML 檔案裡的櫻花樹" width="480"><br><strong>一個 HTML 檔案裡的櫻花樹</strong></a><br>
+<a href="https://media.skillry.dev/grok-5/7d9077a6b5ac3e02.w1280.mp4">▶ 1:14</a> · <a href="https://x.com/notjazii/status/2138985934985327035">𝕏 @notjazii</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://skillry.dev/zh-tw/ai-videos/grok-5?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome_grok5&amp;utm_content=zh_tw_pick_2&amp;video=p2138996490949242986-0"><img src="https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/6d6e9bd64b59d6a6.webp" alt="25 款可列印的玩具" width="480"><br><strong>25 款可列印的玩具</strong></a><br>
+<a href="https://media.skillry.dev/grok-5/6d6e9bd64b59d6a6.w1280.mp4">▶ 1:16</a> · <a href="https://x.com/wesbos/status/2138996490949242986">𝕏 @wesbos</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://skillry.dev/zh-tw/ai-videos/grok-5?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome_grok5&amp;utm_content=zh_tw_pick_3&amp;video=p2138978800562311375-0"><img src="https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/45c540ef63e399eb.webp" alt="讓碎玻璃倒著拼回去" width="480"><br><strong>讓碎玻璃倒著拼回去</strong></a><br>
+<a href="https://media.skillry.dev/grok-5/45c540ef63e399eb.w1280.mp4">▶ 0:19</a> · <a href="https://x.com/XRuturaj_/status/2138978800562311375">𝕏 @XRuturaj_</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://skillry.dev/zh-tw/ai-videos/grok-5?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome_grok5&amp;utm_content=zh_tw_pick_4&amp;video=p2138982084782051809-0"><img src="https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/e9c9f56f36af730d.webp" alt="開車穿梭洛杉磯街頭" width="480"><br><strong>開車穿梭洛杉磯街頭</strong></a><br>
+<a href="https://media.skillry.dev/grok-5/e9c9f56f36af730d.w1280.mp4">▶ 0:52</a> · <a href="https://x.com/ektelligence/status/2138982084782051809">𝕏 @ektelligence</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://skillry.dev/zh-tw/ai-videos/grok-5?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome_grok5&amp;utm_content=zh_tw_pick_5&amp;video=p2138972477401248095-0"><img src="https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/5fbeb161416c8004.webp" alt="15 秒的二維動態設計" width="480"><br><strong>15 秒的二維動態設計</strong></a><br>
+<a href="https://media.skillry.dev/grok-5/5fbeb161416c8004.w1280.mp4">▶ 0:15</a> · <a href="https://x.com/notjazii/status/2138972477401248095">𝕏 @notjazii</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://skillry.dev/zh-tw/ai-videos/grok-5?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome_grok5&amp;utm_content=zh_tw_pick_6&amp;video=p2138993111816876234-0"><img src="https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/cdabd4e03a9ef4a2.webp" alt="一盞燈背後的電網" width="480"><br><strong>一盞燈背後的電網</strong></a><br>
+<a href="https://media.skillry.dev/grok-5/cdabd4e03a9ef4a2.w1280.mp4">▶ 4:37</a> · <a href="https://x.com/mikepat711/status/2138993111816876234">𝕏 @mikepat711</a>
+</td>
+</tr>
+</table>
+
+點選精選封面在 Skillry 播放 · 點選時長看無聲影片 · 點選作者看 X 原文
 
 [動態與聲音](#motion) · [遊戲](#games) · [3D 場景](#spaces) · [工程實驗](#science) · [開發工具](#tools) · [對照評測](#reviews) · [116 則案例筆記](#notes)
-
-| | | |
-|:--|:--|:--|
-| [![一個 HTML 檔案裡的櫻花樹](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/7d9077a6b5ac3e02.webp)](https://media.skillry.dev/grok-5/7d9077a6b5ac3e02.w1280.mp4)<br>**一個 HTML 檔案裡的櫻花樹**<br>[▶ 1:14](https://media.skillry.dev/grok-5/7d9077a6b5ac3e02.w1280.mp4) · [𝕏 @notjazii](https://x.com/notjazii/status/2138985934985327035) | [![25 款可列印的玩具](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/6d6e9bd64b59d6a6.webp)](https://media.skillry.dev/grok-5/6d6e9bd64b59d6a6.w1280.mp4)<br>**25 款可列印的玩具**<br>[▶ 1:16](https://media.skillry.dev/grok-5/6d6e9bd64b59d6a6.w1280.mp4) · [𝕏 @wesbos](https://x.com/wesbos/status/2138996490949242986) | [![讓碎玻璃倒著拼回去](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/45c540ef63e399eb.webp)](https://media.skillry.dev/grok-5/45c540ef63e399eb.w1280.mp4)<br>**讓碎玻璃倒著拼回去**<br>[▶ 0:19](https://media.skillry.dev/grok-5/45c540ef63e399eb.w1280.mp4) · [𝕏 @XRuturaj_](https://x.com/XRuturaj_/status/2138978800562311375) |
-| [![開車穿梭洛杉磯街頭](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/e9c9f56f36af730d.webp)](https://media.skillry.dev/grok-5/e9c9f56f36af730d.w1280.mp4)<br>**開車穿梭洛杉磯街頭**<br>[▶ 0:52](https://media.skillry.dev/grok-5/e9c9f56f36af730d.w1280.mp4) · [𝕏 @ektelligence](https://x.com/ektelligence/status/2138982084782051809) | [![15 秒的二維動態設計](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/5fbeb161416c8004.webp)](https://media.skillry.dev/grok-5/5fbeb161416c8004.w1280.mp4)<br>**15 秒的二維動態設計**<br>[▶ 0:15](https://media.skillry.dev/grok-5/5fbeb161416c8004.w1280.mp4) · [𝕏 @notjazii](https://x.com/notjazii/status/2138972477401248095) | [![一盞燈背後的電網](https://media.skillry.dev/cdn-cgi/image/width=480,height=270,quality=80,fit=cover,format=auto/grok-5/cdabd4e03a9ef4a2.webp)](https://media.skillry.dev/grok-5/cdabd4e03a9ef4a2.w1280.mp4)<br>**一盞燈背後的電網**<br>[▶ 4:37](https://media.skillry.dev/grok-5/cdabd4e03a9ef4a2.w1280.mp4) · [𝕏 @mikepat711](https://x.com/mikepat711/status/2138993111816876234) |
-
-[瀏覽 AI 影片](https://skillry.dev/zh-tw/ai-videos?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=zh_tw_hero_hub) · [探索影片 Skills](https://skillry.dev/zh-tw/skills/output/video?utm_source=github&utm_medium=readme&utm_campaign=awesome_grok5&utm_content=zh_tw_hero_skills)
 
 <a id="motion"></a>
 

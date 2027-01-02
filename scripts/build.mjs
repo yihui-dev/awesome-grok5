@@ -159,8 +159,7 @@ const editions = [
       'Media source',
     ],
     try: 'Try this',
-    browse: 'Browse AI videos',
-    skills: 'Explore video Skills',
+    browse: 'Browse the gallery on Skillry',
     data: 'Data',
     contribute: 'Contributing',
   },
@@ -179,8 +178,7 @@ const editions = [
     audit: `实取 ${live} 条原帖 · ${attached} 条直接附有视频或动图 · 作品墙精选 ${clips} 段视频和 ${albums} 组图片`,
     status: ['原帖已失效', '相同画面', '模型或归属存疑', '仅静帧', '媒体来源'],
     try: '动手试试',
-    browse: '浏览 AI 视频',
-    skills: '探索视频 Skills',
+    browse: '在 Skillry 浏览全部作品',
     data: '案例数据',
     contribute: '参与维护',
   },
@@ -205,8 +203,7 @@ const editions = [
       '媒體來源',
     ],
     try: '動手試試',
-    browse: '瀏覽 AI 影片',
-    skills: '探索影片 Skills',
+    browse: '在 Skillry 瀏覽所有作品',
     data: '案例資料',
     contribute: '參與維護',
   },
@@ -214,7 +211,7 @@ const editions = [
 
 for (const [i, e] of editions.entries()) {
   const lang = languages[i];
-  function skillry(path, place) {
+  function skillry(place, video) {
     const prefix = i === 0 ? '' : '/' + lang;
     const query = new URLSearchParams({
       utm_source: 'github',
@@ -222,22 +219,31 @@ for (const [i, e] of editions.entries()) {
       utm_campaign: 'awesome_grok5',
       utm_content: lang.replace('-', '_') + '_' + place,
     });
-    const url = 'https://skillry.dev' + prefix + path + '?' + query;
-    assert(!links.has(url) && !/\d{8}/.test(url));
-    links.add(url);
-    return url;
+    // Keep the case key out of attribution. Only the player needs its X ID.
+    assert(!/\d{8}/.test(query.toString()));
+    assert(!links.has(query.get('utm_content')));
+    links.add(query.get('utm_content'));
+    if (video) {
+      assert.match(video, /^p\d{19}-0$/);
+      query.set('video', video);
+    }
+    return 'https://skillry.dev' + prefix + '/ai-videos/grok-5?' + query;
   }
   const caption = [
-    `Grok 5 in use · ${clips} videos · ${albums} photo sets`,
-    `Grok 5 使用案例 · ${clips} 段视频 · ${albums} 组图片`,
-    `Grok 5 使用案例 · ${clips} 段影片 · ${albums} 組圖片`,
+    `${clips} videos · ${albums} photo sets`,
+    `${clips} 段视频 · ${albums} 组图片`,
+    `${clips} 段影片 · ${albums} 組圖片`,
   ][i];
   const how = [
-    'Click a cover for a silent video or photo set · Click @ for the original post on X',
-    '点封面看无声视频或图集 · 点作者名看 X 原帖',
-    '點封面看無聲影片或圖集 · 點作者名稱看 X 原文',
+    'Featured covers open in Skillry · Durations link to silent videos · Authors link to X',
+    '点精选封面在 Skillry 播放 · 点时长看无声视频 · 点作者看 X 原帖',
+    '點選精選封面在 Skillry 播放 · 點選時長看無聲影片 · 點選作者看 X 原文',
   ][i];
-  function card({ row, item }) {
+  function html(value) {
+    return value.replaceAll('&', '&amp;').replaceAll('"', '&quot;')
+      .replaceAll('<', '&lt;').replaceAll('>', '&gt;');
+  }
+  function card({ row, item, rank }) {
     const title = item.titles?.[i] ?? row[lang].title;
     const key = 'grok-5/' + item.hash;
     const cover =
@@ -252,7 +258,24 @@ for (const [i, e] of editions.entries()) {
         ':' +
         String(item.seconds % 60).padStart(2, '0')
       : ['Photos', '图集', '圖集'][i] + ' × ' + media[row.id].length;
+    if (rank >= 0) {
+      assert(item.seconds > 0);
+      const target = skillry('pick_' + (rank + 1), 'p' + row.id + '-0');
+      return [
+        '<td width="33%" valign="top">',
+        `<a href="${html(target)}"><img src="${cover}" alt="${html(title)}" width="480"><br><strong>${html(title)}</strong></a><br>`,
+        `<a href="${url}">${type}</a> · <a href="${source(row)}">𝕏 @${row.author}</a>`,
+        '</td>',
+      ].join('\n');
+    }
     return `[![${title}](${cover})](${url})<br>**${title}**<br>[${type}](${url}) · [𝕏 @${row.author}](${source(row)})`;
+  }
+  function featuredGrid() {
+    const lines = ['<table>'];
+    for (let n = 0; n < picks.length; n += 3) {
+      lines.push('<tr>', ...picks.slice(n, n + 3).map(card), '</tr>');
+    }
+    return [...lines, '</table>'].join('\n');
   }
   function grid(items) {
     const lines = ['| | | |', '|:--|:--|:--|'];
@@ -282,13 +305,13 @@ for (const [i, e] of editions.entries()) {
       )
       .join(' · '),
     '# ' + e.title,
-    '**' + caption + '**　' + how,
+    `**[${e.browse} ↗](${skillry('gallery')})** · ${caption}`,
+    featuredGrid(),
+    how,
     groups
       .map((g) => `[${g.name}](#${g.topic})`)
       .concat(`[${archive}](#notes)`)
       .join(' · '),
-    grid(picks),
-    `[${e.browse}](${skillry('/ai-videos', 'hero_hub')}) · [${e.skills}](${skillry('/skills/output/video', 'hero_skills')})`,
   ];
   for (const g of groups) {
     parts.push(`<a id="${g.topic}"></a>\n\n## ${g.name}`, grid(g.items));
@@ -332,7 +355,11 @@ for (const [i, e] of editions.entries()) {
     assert(body.includes(`id="${anchor}"`));
   assert.equal((body.match(/<a id="post-/g) ?? []).length, notes.length);
   const gallery = body.split('<a id="notes">')[0];
-  assert.equal((gallery.match(/!\[/g) ?? []).length, works.length);
+  assert.equal((gallery.match(/!\[|<img /g) ?? []).length, works.length);
+  assert.equal((gallery.match(/<td /g) ?? []).length, picks.length);
+  assert.equal((gallery.match(/https:\/\/skillry\.dev\//g) ?? []).length, 1 + picks.length);
+  for (const { row } of picks)
+    assert(gallery.includes('&amp;video=p' + row.id + '-0"'));
   assert.equal(new Set(gallery.match(/[0-9a-f]{16}\.w1280\.mp4/g)).size, clips);
   for (const r of rows) {
     if (!notes.includes(r)) {
