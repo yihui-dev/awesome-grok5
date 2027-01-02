@@ -3056,5 +3056,181 @@
       "note": "Yun-Ta Tsai 說，Grok 5 為這款遊戲加入了折磨難度和手機版支援。更新影片展示了傳奇寶石，以及原有頭目新增的攻擊招式",
       "exercise": "在紅色警示區域交叉時暫停，標出一個安全位置，再看下一擊是否落在那裡"
     }
+  },
+  {
+    "id": "2139241920048058639",
+    "author": "mattshumer_",
+    "posted": "2027-01-02T14:06+08:00",
+    "topic": "science",
+    "kind": "report",
+    "en": {
+      "title": "From electron flow to a game on a virtual console",
+      "note": "Matt Shumer credits Grok 5 with a browser console that simulates circuitry down to electron flow. The demo zooms in on a transistor before showing the shooter he says runs as machine code",
+      "exercise": "Pause on the transistor and the memory display. Name one quantity each view measures and explain how the units differ"
+    },
+    "zh": {
+      "title": "从电子流到虚拟游戏机上的射击游戏",
+      "note": "Matt Shumer 说，Grok 5 在浏览器里做了一台能模拟电子流动的游戏机。镜头拉近到单个晶体管，随后展示了他所说的以机器码运行的射击游戏",
+      "exercise": "分别在晶体管和内存界面暂停，各找出一个读数，解释两者的计量单位有什么不同"
+    },
+    "zh-tw": {
+      "title": "從電子流到虛擬遊戲機上的射擊遊戲",
+      "note": "Matt Shumer 說，Grok 5 在瀏覽器裡做了一台能模擬電子流動的遊戲機。鏡頭拉近到單個電晶體，隨後展示了他所說的以機器碼執行的射擊遊戲",
+      "exercise": "分別在電晶體和記憶體畫面暫停，各找出一個讀數，說明兩者的計量單位有何不同"
+    }
+  },
+  {
+    "id": "2139246857159077971",
+    "author": "SawyerMerritt",
+    "posted": "2027-01-02T14:26+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "Driving a Cybercab through downtown Austin",
+      "note": "Sawyer Merritt says he made this driving game with one Grok 5 prompt. The camera follows the Cybercab through evening traffic and a rainstorm, with a route map in the corner",
+      "exercise": "Pick a turn on the map and pause before the junction. Predict which street the car will enter, then check the street name after the turn"
+    },
+    "zh": {
+      "title": "开着 Cybercab 穿过奥斯汀市中心",
+      "note": "Sawyer Merritt 说，他只给了 Grok 5 一条提示就做出了这款驾驶游戏。镜头跟着 Cybercab 驶过傍晚的街道和大雨中的路口，左下角的小地图标出了路线",
+      "exercise": "在小地图上选一个弯，进路口前暂停，猜猜车会开上哪条街，转弯后对照街名核实"
+    },
+    "zh-tw": {
+      "title": "開著 Cybercab 穿過奧斯汀市中心",
+      "note": "Sawyer Merritt 說，他只給了 Grok 5 一段提示就做出了這款駕駛遊戲。鏡頭跟著 Cybercab 駛過傍晚的街道和大雨中的路口，左下角的小地圖標出了路線",
+      "exercise": "在小地圖上選一個彎，進路口前暫停，猜猜車會開上哪條街，轉彎後對照街名核實"
+    }
+  },
+  {
+    "id": "2139159864719061372",
+    "author": "kevin_t_ngo",
+    "posted": "2027-01-02T08:40+08:00",
+    "topic": "motion",
+    "kind": "report",
+    "en": {
+      "title": "A dragon flies from the forest to the sea",
+      "note": "kevin_t_ngo says Grok 5 wrote over 50,000 lines of code for this short, including a custom renderer. Light shines through a wing overhead before the dragon becomes a silhouette against the sunset",
+      "exercise": "Compare a wing against the blue sky and the setting sun. Mark where the membrane lets light through and where the outline alone carries the motion"
+    },
+    "zh": {
+      "title": "巨龙从森林飞向海面",
+      "note": "kevin_t_ngo 说，Grok 5 为这部短片写了五万多行代码，其中包括一套自制渲染引擎。龙翼掠过头顶时透出日光，飞到海上时又成了落日下的剪影",
+      "exercise": "对比蓝天和落日两处的龙翼，标出哪些地方能看见透光的翼膜，哪些地方只靠轮廓就能看出动作"
+    },
+    "zh-tw": {
+      "title": "巨龍從森林飛向海面",
+      "note": "kevin_t_ngo 說，Grok 5 為這部短片寫了五萬多行程式碼，其中包括一套自製算繪引擎。龍翼掠過頭頂時透出日光，飛到海上時又成了夕陽下的剪影",
+      "exercise": "比較藍天和夕陽兩處的龍翼，標出哪些地方能看見透光的翼膜，哪些地方只靠輪廓就能看出動作"
+    }
+  },
+  {
+    "id": "2139191284103561634",
+    "author": "kevin_t_ngo",
+    "posted": "2027-01-02T10:45+08:00",
+    "topic": "spaces",
+    "kind": "report",
+    "en": {
+      "title": "A walk through Asian Garden Mall in the 1990s",
+      "note": "kevin_t_ngo credits fal, Grok 5 and Claude with rebuilding the Southern California mall from floor plans and old photos. The browser tour passes an escalator, a crowded counter and shelves of fabric",
+      "exercise": "Sketch the escalator and the upper walkway from one frame. Use the next camera angle to check where the railing meets the landing"
+    },
+    "zh": {
+      "title": "走进九十年代的南加州亚洲花园商场",
+      "note": "kevin_t_ngo 说，他用 fal、Grok 5 和 Claude，照着平面图和老照片重建了南加州的 Asian Garden Mall。浏览器里的镜头经过扶梯、挤满人的柜台和摆满布料的货架",
+      "exercise": "根据一帧画面画出扶梯和楼上走廊的位置，换个视角检查栏杆在哪里接上扶梯平台"
+    },
+    "zh-tw": {
+      "title": "走進九〇年代的南加州亞洲花園商場",
+      "note": "kevin_t_ngo 說，他用 fal、Grok 5 和 Claude，照著平面圖和老照片重建了南加州的 Asian Garden Mall。瀏覽器裡的鏡頭經過手扶梯、擠滿人的櫃檯和擺滿布料的貨架",
+      "exercise": "根據一幀畫面畫出手扶梯和樓上走廊的位置，換個視角檢查欄杆在哪裡接上扶梯平台"
+    }
+  },
+  {
+    "id": "2139057922110075289",
+    "author": "kevin_t_ngo",
+    "posted": "2027-01-02T01:55+08:00",
+    "topic": "motion",
+    "kind": "report",
+    "en": {
+      "title": "A day in a miniature city drawn in code",
+      "note": "kevin_t_ngo says Grok 5 drew and animated 16 locations and 118 residents entirely in code. Tiny figures move through an ornate archway, a curved ramp and a yard beside a windmill",
+      "exercise": "Follow one figure near the ramp for three seconds. Trace its path and mark the point where the slope changes its apparent speed"
+    },
+    "zh": {
+      "title": "迷你城市的一天",
+      "note": "kevin_t_ngo 说，Grok 5 只用代码就画出了 16 个地点和 118 位居民，还让他们动了起来。小人穿行在花纹繁复的拱门、弧形坡道和风车旁的院子里",
+      "exercise": "跟着坡道附近的一个小人看三秒，画出他的路线，标出坡度变化时他看起来走得快慢有何不同"
+    },
+    "zh-tw": {
+      "title": "迷你城市的一天",
+      "note": "kevin_t_ngo 說，Grok 5 只用程式碼就畫出了 16 個地點和 118 位居民，還讓他們動了起來。小人穿梭在花紋繁複的拱門、弧形坡道和風車旁的院子裡",
+      "exercise": "跟著坡道附近的一個小人看三秒，畫出他的路線，標出坡度變化時他看起來走得快慢有何不同"
+    }
+  },
+  {
+    "id": "2139267321525072370",
+    "author": "RayFernando1337",
+    "posted": "2027-01-02T15:47+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "From character introductions to a neon street fight",
+      "note": "RayFernando1337 says 175 Grok 5 agents worked in parallel on his game concept. He describes using motion capture to turn karate footage into combat moves. The reel cuts from character introductions to a neon street fight",
+      "exercise": "Step through one attack and mark the first frame of the windup, the strike and the recovery. Which phase lasts longest"
+    },
+    "zh": {
+      "title": "从角色亮相到霓虹街头对战",
+      "note": "RayFernando1337 说，他让 175 个 Grok 5 智能体并行制作游戏，还用动作捕捉把空手道视频转成格斗招式。概念片从角色亮相切到霓虹灯下的街头对战",
+      "exercise": "逐帧看一次进攻，标出蓄力、出招和收招各自开始的那一帧，数一数哪个阶段最长"
+    },
+    "zh-tw": {
+      "title": "從角色亮相到霓虹街頭對戰",
+      "note": "RayFernando1337 說，他讓 175 個 Grok 5 智慧代理平行製作遊戲，還用動作捕捉把空手道影片轉成格鬥招式。概念片從角色亮相切到霓虹燈下的街頭對戰",
+      "exercise": "逐格看一次進攻，標出蓄力、出招和收招各自開始的那一格，數一數哪個階段最長"
+    }
+  },
+  {
+    "id": "2139253859629388117",
+    "author": "imkhang",
+    "posted": "2027-01-02T14:54+08:00",
+    "topic": "motion",
+    "kind": "report",
+    "en": {
+      "title": "Starlight that arrives five centuries late",
+      "note": "imkhang says he made this short with Grok 5 Beta and Three.js. A girl sees light from a star that died 500 years earlier. The view shifts from the star’s surface to a point of light through a window",
+      "exercise": "Find the cut that brings the viewer back to Earth. Identify two visual clues that give the distant light a human scale"
+    },
+    "zh": {
+      "title": "晚到五百年的星光",
+      "note": "imkhang 说，他用 Grok 5 Beta 和 Three.js 做了这部短片。女孩看到的星光来自一颗五百年前就已消亡的恒星。镜头从恒星表面转到窗外的一个光点",
+      "exercise": "找出把视角带回地球的那次切镜，指出画面里哪两处细节让人感受到星光和身边事物的大小差别"
+    },
+    "zh-tw": {
+      "title": "晚到五百年的星光",
+      "note": "imkhang 說，他用 Grok 5 Beta 和 Three.js 做了這部短片。女孩看到的星光來自一顆五百年前就已消亡的恆星。鏡頭從恆星表面轉到窗外的一個光點",
+      "exercise": "找出把視角帶回地球的那次轉場，指出畫面裡哪兩處細節讓人感受到星光和身邊事物的大小差別"
+    }
+  },
+  {
+    "id": "2139259885992722880",
+    "author": "kakkkaa_",
+    "posted": "2027-01-02T15:17+08:00",
+    "topic": "reviews",
+    "kind": "showcase",
+    "en": {
+      "title": "Two coded Cybercab films side by side",
+      "note": "The creator asked each model to code a 30-second Cybercab film from scratch. The split screen keeps Opus 5.6 on the left and Grok 5 on the right as the cars move through different settings",
+      "exercise": "Pause at 10 and 20 seconds. Record the camera angle and direction of travel on each side, then compare how often the viewpoint changes"
+    },
+    "zh": {
+      "title": "两段用代码制作的 Cybercab 短片同屏对比",
+      "note": "作者让两个模型各自从零编写代码，制作一段 30 秒的 Cybercab 短片。分屏左侧是 Opus 5.6，右侧是 Grok 5，两辆车驶过不同的场景",
+      "exercise": "分别在第 10 秒和第 20 秒暂停，记下两侧的镜头角度和行驶方向，再比较两边切换视角的次数"
+    },
+    "zh-tw": {
+      "title": "兩段用程式碼製作的 Cybercab 短片同框比較",
+      "note": "作者讓兩個模型各自從零編寫程式碼，製作一段 30 秒的 Cybercab 短片。分割畫面左側是 Opus 5.6，右側是 Grok 5，兩輛車駛過不同的場景",
+      "exercise": "分別在第 10 秒和第 20 秒暫停，記下兩側的鏡頭角度和行駛方向，再比較兩邊切換視角的次數"
+    }
   }
 ]
