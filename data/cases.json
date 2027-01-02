@@ -3232,5 +3232,71 @@
       "note": "作者讓兩個模型各自從零編寫程式碼，製作一段 30 秒的 Cybercab 短片。分割畫面左側是 Opus 5.6，右側是 Grok 5，兩輛車駛過不同的場景",
       "exercise": "分別在第 10 秒和第 20 秒暫停，記下兩側的鏡頭角度和行駛方向，再比較兩邊切換視角的次數"
     }
+  },
+  {
+    "id": "2139290642887155918",
+    "author": "poteto",
+    "posted": "2027-01-02T17:20+08:00",
+    "topic": "motion",
+    "kind": "showcase",
+    "en": {
+      "title": "From a canyon fight to the clay render",
+      "note": "poteto describes the fight as entirely code-driven. A credit at 1:03 names Grok 5, then the clip shows how the characters and canyon look in clay, normal and final renders",
+      "exercise": "Pause on the untextured canyon near the end. Pick two ridges you can still trace when the sky and shadows return"
+    },
+    "zh": {
+      "title": "峡谷打戏的白模与成片",
+      "note": "poteto 说这场打戏全由代码实现。片中约 1 分 03 秒处将动画署名给 Grok 5，随后展示了角色和峡谷的白模、法线与最终渲染画面",
+      "exercise": "在片尾的峡谷白模处暂停，选两条山脊，等天空和阴影出现后再沿着轮廓找一遍"
+    },
+    "zh-tw": {
+      "title": "峽谷打鬥場景的白模與成片",
+      "note": "poteto 說這場打鬥全靠程式碼完成。影片約 1 分 03 秒處將動畫署名給 Grok 5，接著展示了角色和峽谷的白模、法線與最終算繪畫面",
+      "exercise": "在片尾的峽谷白模處暫停，選兩條山稜，等天空和陰影出現後再循著輪廓找一遍"
+    }
+  },
+  {
+    "id": "2139291901844967928",
+    "author": "chetaslua",
+    "posted": "2027-01-02T17:25+08:00",
+    "topic": "tools",
+    "kind": "report",
+    "en": {
+      "title": "Two pens put a handwriting model to the test",
+      "note": "chetaslua reports that Grok 5 helped a handwriting diffusion model write a line 93 times faster and join more letters. The creator used Higgsfield for the film and credits the two programs for the writing on screen",
+      "exercise": "Watch the two pens near the end. Pick the same word on both pages and count the gaps between letters in each version"
+    },
+    "zh": {
+      "title": "两支笔演示手写模型的连笔变化",
+      "note": "chetaslua 称，用 Grok 5 优化手写扩散模型后，写一行字的速度提高了 93 倍，字母之间的连笔也更多。作者说明演示片用 Higgsfield 制作，画面中的笔迹来自前后两个版本的程序",
+      "exercise": "看结尾两支笔写字的画面，在两张纸上找出同一个单词，分别数一数字母之间有几处断笔"
+    },
+    "zh-tw": {
+      "title": "兩枝筆示範手寫模型的連筆變化",
+      "note": "chetaslua 表示，用 Grok 5 最佳化手寫擴散模型後，寫一行字的速度提升了 93 倍，字母間的連筆也更多。作者說明示範影片以 Higgsfield 製作，畫面中的筆跡來自前後兩版程式",
+      "exercise": "看片尾兩枝筆寫字的畫面，在兩張紙上找出同一個單字，分別數一數字母之間有幾處斷筆"
+    }
+  },
+  {
+    "id": "2139296069897032074",
+    "author": "gaoyy9",
+    "posted": "2027-01-02T17:41+08:00",
+    "topic": "reviews",
+    "kind": "showcase",
+    "en": {
+      "title": "A rat’s view of the sewers in two coded films",
+      "note": "gaoyy9 asked GPT 6.3 Astra and Grok 5 to code a trip through a sewer from a rat’s point of view. The split screen labels Astra on the left and Grok 5 on the right",
+      "exercise": "Pause when the rats reach the food. On each side, note when the camera first shows a rat’s face and whether the shot still feels like a first-person view"
+    },
+    "zh": {
+      "title": "两种模型如何拍出老鼠眼中的下水道",
+      "note": "gaoyy9 让 GPT 6.3 Astra 和 Grok 5 分别用代码制作一段老鼠以第一视角穿行下水道的短片。分屏画面左侧标为 Astra，右侧标为 Grok 5",
+      "exercise": "在老鼠找到食物时暂停，记下两侧第一次露出老鼠正脸的时间，判断这时镜头是否还保留着第一视角"
+    },
+    "zh-tw": {
+      "title": "兩種模型如何拍出老鼠眼中的下水道",
+      "note": "gaoyy9 讓 GPT 6.3 Astra 和 Grok 5 分別用程式碼製作一段老鼠以第一人稱視角穿越下水道的短片。分割畫面左側標示為 Astra，右側標示為 Grok 5",
+      "exercise": "在老鼠找到食物時暫停，記下兩側第一次出現老鼠正臉的時間，判斷這時鏡頭是否還保留著第一人稱視角"
+    }
   }
 ]
