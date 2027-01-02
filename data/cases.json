@@ -2572,5 +2572,313 @@
       "note": "開發者說 Grok 5 花了九小時製作這款洛杉磯駕駛遊戲，原文附有試玩連結",
       "exercise": "用兩種速度駛過同一個路口，檢查車輛是否穿過障礙物"
     }
+  },
+  {
+    "id": "2139136403187630309",
+    "author": "rauchg",
+    "posted": "2027-01-02T07:07+08:00",
+    "topic": "motion",
+    "kind": "report",
+    "en": {
+      "title": "From the first stars to the distant future",
+      "note": "Guillermo Rauch says Grok 5 wrote the story and rendering code for a film about the origins of life, then extended the story into the future",
+      "exercise": "Build a timeline with three scenes and check that the camera lands on the same frame when you scrub backwards"
+    },
+    "zh": {
+      "title": "从第一批恒星到遥远的未来",
+      "note": "Guillermo Rauch 说他让 Grok 5 为生命起源短片写故事和渲染代码，又追问故事将怎样走向未来",
+      "exercise": "用三个场景做一条时间轴，来回拖动到同一时刻，检查镜头是否落在同一位置"
+    },
+    "zh-tw": {
+      "title": "從第一批恆星到遙遠的未來",
+      "note": "Guillermo Rauch 說他請 Grok 5 為生命起源短片寫故事和算圖程式，又追問故事將如何走向未來",
+      "exercise": "用三個場景做一條時間軸，來回拖曳到同一時刻，檢查鏡頭是否落在同一位置"
+    }
+  },
+  {
+    "id": "2139134083179433986",
+    "author": "devantemigo",
+    "posted": "2027-01-02T06:58+08:00",
+    "topic": "motion",
+    "kind": "showcase",
+    "en": {
+      "title": "A paper trail in motion",
+      "note": "The creator credits Grok 5 for an explainer that moves between cutout figures, typewritten documents and stamped numbers",
+      "exercise": "Replace one document with a longer one and check that the stamp still lands on the intended line"
+    },
+    "zh": {
+      "title": "用剪纸和档案讲故事",
+      "note": "作者说这段解说动画用 Grok 5 制作，画面在剪纸人物、打字文件和盖章的数字之间切换",
+      "exercise": "把其中一页换成长一些的文件，检查印章是否仍落在指定行"
+    },
+    "zh-tw": {
+      "title": "用剪紙和檔案說故事",
+      "note": "作者說這段解說動畫用 Grok 5 製作，畫面在剪紙人物、打字文件和蓋章的數字之間切換",
+      "exercise": "把其中一頁換成較長的文件，檢查印章是否仍落在指定行"
+    }
+  },
+  {
+    "id": "2139060721606693032",
+    "author": "DhruvvSaroha",
+    "posted": "2027-01-02T02:06+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "A boxing ring in the browser",
+      "note": "The developer credits Grok 5 with a redesign of this browser boxing game and reports 90 frames per second on their setup",
+      "exercise": "Replay a jab just inside and just outside arm’s reach and compare the hit indicators"
+    },
+    "zh": {
+      "title": "浏览器里的拳击擂台",
+      "note": "开发者说 Grok 5 重新设计了这款浏览器拳击游戏，并称在自己的设备上能跑到每秒 90 帧",
+      "exercise": "分别在拳头刚好能打到和刚好够不到的位置出拳，对比命中提示"
+    },
+    "zh-tw": {
+      "title": "瀏覽器裡的拳擊擂台",
+      "note": "開發者說 Grok 5 重新設計了這款瀏覽器拳擊遊戲，並稱在自己的裝置上能跑到每秒 90 幀",
+      "exercise": "分別在拳頭剛好能打到和剛好搆不到的位置出拳，比較命中提示"
+    }
+  },
+  {
+    "id": "2139141214154764348",
+    "author": "ctatedev",
+    "posted": "2027-01-02T07:26+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "Ten games built with C++ and Metal",
+      "note": "The author presents gameplay from ten projects and says Grok 5 built the games with C++ and Metal in twelve hours",
+      "exercise": "Build two scenes with a shared input loop and check that switching scenes clears held controls"
+    },
+    "zh": {
+      "title": "用 C++ 和 Metal 做十款游戏",
+      "note": "作者展示了十款游戏的实机片段，并称 Grok 5 用了十二小时，以 C++ 和 Metal 完成这些游戏",
+      "exercise": "让两个场景共用输入循环，切换时检查上一场景按住的按键是否还在生效"
+    },
+    "zh-tw": {
+      "title": "用 C++ 和 Metal 做十款遊戲",
+      "note": "作者展示十款遊戲的實機片段，並稱 Grok 5 花了十二小時，以 C++ 和 Metal 完成這些遊戲",
+      "exercise": "讓兩個場景共用輸入迴圈，切換時檢查上一個場景按住的按鍵是否仍在生效"
+    }
+  },
+  {
+    "id": "2139144234427207828",
+    "author": "alexabraham",
+    "posted": "2027-01-02T07:38+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "Motocross on deformable terrain",
+      "note": "The developer describes using Grok 5 for a motocross game where the suspension, track surface and rider’s weight shift interact",
+      "exercise": "Take the same jump twice at a fixed speed and vary only the rider’s position to compare landing angles"
+    },
+    "zh": {
+      "title": "泥地越野摩托的腾跃与落地",
+      "note": "开发者用 Grok 5 制作越野摩托游戏，介绍了赛道变形、悬挂和骑手重心之间的相互影响",
+      "exercise": "用相同速度两次冲上同一个坡，只改变骑手姿势，对比落地角度"
+    },
+    "zh-tw": {
+      "title": "泥地越野機車的騰躍與落地",
+      "note": "開發者用 Grok 5 製作越野機車遊戲，介紹賽道變形、懸吊和騎士重心之間的相互影響",
+      "exercise": "以相同速度兩次衝上同一個坡，只改變騎士姿勢，比較落地角度"
+    }
+  },
+  {
+    "id": "2139075348562072032",
+    "author": "painn_x",
+    "posted": "2027-01-02T03:04+08:00",
+    "topic": "spaces",
+    "kind": "showcase",
+    "en": {
+      "title": "Storm waves in a single HTML file",
+      "note": "The author attributes this WebGPU ocean to Grok 5 and says the scene runs in the browser from a single HTML file",
+      "exercise": "Fix the camera on the bow and change the wave period while checking how often the horizon disappears"
+    },
+    "zh": {
+      "title": "一个 HTML 文件里的风浪",
+      "note": "作者说 Grok 5 用 WebGPU 在一个 HTML 文件里做出了这片海，演示从船头看向迎面而来的浪",
+      "exercise": "把镜头固定在船头，改变波浪周期，记录地平线被遮住的频率"
+    },
+    "zh-tw": {
+      "title": "一個 HTML 檔案裡的風浪",
+      "note": "作者說 Grok 5 用 WebGPU 在一個 HTML 檔案裡做出這片海，示範從船頭看向迎面而來的浪",
+      "exercise": "將鏡頭固定在船頭，改變波浪週期，記錄地平線被遮住的頻率"
+    }
+  },
+  {
+    "id": "2139044398369501659",
+    "author": "marginsystems",
+    "posted": "2027-01-02T01:01+08:00",
+    "topic": "science",
+    "kind": "report",
+    "en": {
+      "title": "A walking mech with 18 hydraulic cylinders",
+      "note": "The author says Grok 5 Beta built the Three.js mech and points to the street as each foot touches down",
+      "exercise": "Track one cylinder through a complete stride and check that its ends stay attached to the leg"
+    },
+    "zh": {
+      "title": "十八根液压缸驱动的机甲",
+      "note": "作者说这台 Three.js 机甲由 Grok 5 Beta 制作，提醒观众留意每次落脚时街面的变化",
+      "exercise": "跟踪一根液压缸走完一个步态周期，检查两端是否始终连接腿部关节"
+    },
+    "zh-tw": {
+      "title": "十八支液壓缸驅動的機甲",
+      "note": "作者說這台 Three.js 機甲由 Grok 5 Beta 製作，提醒觀眾留意每次落腳時路面的變化",
+      "exercise": "追蹤一支液壓缸走完一個步態週期，檢查兩端是否始終連接腿部關節"
+    }
+  },
+  {
+    "id": "2139136127047004351",
+    "author": "trentguyy",
+    "posted": "2027-01-02T07:06+08:00",
+    "topic": "games",
+    "kind": "showcase",
+    "en": {
+      "title": "Driving through a neon city",
+      "note": "The creator credits Grok 5 for a cyberpunk driving game with a moving cityscape and a glowing dragon above the road",
+      "exercise": "Drive past one illuminated sign twice and compare its reflection on the road from two camera heights"
+    },
+    "zh": {
+      "title": "穿越霓虹夜城",
+      "note": "作者说这款赛博朋克驾驶游戏由 Grok 5 制作，街道上方出现了一条发光的龙",
+      "exercise": "两次开过同一块霓虹招牌，改变镜头高度，对比招牌在路面上的倒影"
+    },
+    "zh-tw": {
+      "title": "穿越霓虹夜城",
+      "note": "作者說這款賽博龐克駕駛遊戲由 Grok 5 製作，街道上方出現一條發光的龍",
+      "exercise": "兩次開過同一塊霓虹招牌，改變鏡頭高度，比較招牌在路面上的倒影"
+    }
+  },
+  {
+    "id": "2139134507055812656",
+    "author": "Baconbrix",
+    "posted": "2027-01-02T06:59+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "A game about what sleep keeps",
+      "note": "The creator gave Grok 5 an open brief and describes a game that uses sleep and constellations to explore how a language model condenses its context",
+      "exercise": "Give the player three clues before a rest and check which details survive in the morning summary"
+    },
+    "zh": {
+      "title": "睡醒之后还记得什么",
+      "note": "作者让 Grok 5 自选题材做游戏，成品用睡眠和星座表现语言模型如何压缩上下文",
+      "exercise": "让玩家睡前得到三条线索，醒来后检查摘要里保留了哪些细节"
+    },
+    "zh-tw": {
+      "title": "睡醒之後還記得什麼",
+      "note": "作者讓 Grok 5 自選題材做遊戲，成品用睡眠和星座呈現語言模型如何壓縮上下文",
+      "exercise": "讓玩家睡前得到三條線索，醒來後檢查摘要裡保留了哪些細節"
+    }
+  },
+  {
+    "id": "2139177056726548780",
+    "author": "venturetwins",
+    "posted": "2027-01-02T09:48+08:00",
+    "topic": "spaces",
+    "kind": "report",
+    "en": {
+      "title": "An architectural sketch at different hours",
+      "note": "The creator says Grok 5 turned an architectural sketch into a 3D scene rendered in code, with controls for viewpoint, materials and time of day",
+      "exercise": "Hold the viewpoint fixed and switch between noon and dusk to check where the pool catches reflections"
+    },
+    "zh": {
+      "title": "从建筑草图到不同时刻的庭院",
+      "note": "作者说 Grok 5 把建筑草图变成了用代码渲染的三维场景，可以调整视角、材质和时段",
+      "exercise": "固定视角，在正午和黄昏之间切换，观察泳池倒影的位置"
+    },
+    "zh-tw": {
+      "title": "從建築草圖到不同時刻的庭院",
+      "note": "作者說 Grok 5 把建築草圖變成用程式渲染的 3D 場景，可以調整視角、材質和時段",
+      "exercise": "固定視角，在正午和黃昏之間切換，觀察泳池倒影的位置"
+    }
+  },
+  {
+    "id": "2139160957041668307",
+    "author": "mvanhorn",
+    "posted": "2027-01-02T08:44+08:00",
+    "topic": "spaces",
+    "kind": "report",
+    "en": {
+      "title": "Dispatching robotaxis in Tokyo",
+      "note": "The developer describes prompting Grok 5 from a phone to build a WebGPU simulation of a Tokyo taxi fleet with live route assignments",
+      "exercise": "Place two cars on opposite sides of a one-way street and check which one reaches a passenger first"
+    },
+    "zh": {
+      "title": "在东京街头调度无人出租车",
+      "note": "开发者说他从手机向 Grok 5 发出指令，做出用 WebGPU 渲染的东京车队模拟，车辆能实时分配路线",
+      "exercise": "把两辆车放在单行道两侧，观察哪辆车能先到达乘客所在的位置"
+    },
+    "zh-tw": {
+      "title": "在東京街頭調度無人計程車",
+      "note": "開發者說他從手機向 Grok 5 下指令，做出以 WebGPU 渲染的東京車隊模擬，車輛能即時分配路線",
+      "exercise": "把兩輛車放在單行道兩側，觀察哪輛車能先抵達乘客所在的位置"
+    }
+  },
+  {
+    "id": "2139169991530586526",
+    "author": "tetsuoai",
+    "posted": "2027-01-02T09:20+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "From one room to a dungeon campaign",
+      "note": "The developer says a follow-up prompt to Grok 5 expanded a single-room prototype into The Drowned Reliquary, with a town, classes and dungeons in Unreal Engine 5",
+      "exercise": "Carry one item from town into a dungeon and check that the inventory survives a return trip"
+    },
+    "zh": {
+      "title": "从单个房间扩展到地下城冒险",
+      "note": "开发者说他继续向 Grok 5 提出需求，把单房间原型扩展为使用虚幻引擎 5 的游戏，加入城镇、职业和地下城",
+      "exercise": "从城镇带一件物品进入地下城，往返一次后检查背包里的物品是否还在"
+    },
+    "zh-tw": {
+      "title": "從單一房間擴充到地下城冒險",
+      "note": "開發者說他接著向 Grok 5 提出需求，把單一房間的原型擴充為使用 Unreal Engine 5 的遊戲，加入城鎮、職業和地下城",
+      "exercise": "從城鎮帶一件物品進入地下城，往返一次後檢查背包裡的物品是否還在"
+    }
+  },
+  {
+    "id": "2139160881464324235",
+    "author": "Baconbrix",
+    "posted": "2027-01-02T08:44+08:00",
+    "topic": "games",
+    "kind": "showcase",
+    "en": {
+      "title": "A puzzle across two browser windows",
+      "note": "The author shows a Grok 5 game where moving a second browser window helps the player escape a confined space",
+      "exercise": "Line up a passage across two windows and change the zoom level to see whether the paths still meet"
+    },
+    "zh": {
+      "title": "挪动第二个浏览器窗口解谜",
+      "note": "作者展示了一款用 Grok 5 做的游戏，玩家要移动第二个浏览器窗口，才能从封闭空间逃出去",
+      "exercise": "让两个窗口的通道对齐，再改变缩放比例，观察通道能否继续接上"
+    },
+    "zh-tw": {
+      "title": "移動第二個瀏覽器視窗解謎",
+      "note": "作者展示一款用 Grok 5 做的遊戲，玩家要移動第二個瀏覽器視窗，才能從封閉空間逃出去",
+      "exercise": "讓兩個視窗的通道對齊，再改變縮放比例，觀察通道能否繼續接上"
+    }
+  },
+  {
+    "id": "2139154985585963136",
+    "author": "jsmithadvisory",
+    "posted": "2027-01-02T08:21+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "Racing up Pikes Peak",
+      "note": "The developer credits both Bot and Grok 5 for a hill climb game and shares a playable version of the winding mountain course",
+      "exercise": "Drive two similar bends at different elevations in the same gear and compare exit speeds"
+    },
+    "zh": {
+      "title": "派克峰爬山赛",
+      "note": "开发者说他结合 Bot 和 Grok 5 制作了这款山路赛车游戏，原帖附有试玩入口",
+      "exercise": "用相同挡位驶过两个海拔不同但弧度相近的弯道，对比出弯速度"
+    },
+    "zh-tw": {
+      "title": "派克峰爬山賽",
+      "note": "開發者說他搭配 Bot 和 Grok 5 製作這款山路賽車遊戲，原文附有試玩入口",
+      "exercise": "用相同檔位駛過兩個海拔不同但弧度相近的彎道，比較出彎速度"
+    }
   }
 ]

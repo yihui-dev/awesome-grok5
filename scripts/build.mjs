@@ -263,7 +263,7 @@ for (const [i, e] of editions.entries()) {
       const target = skillry('pick_' + (rank + 1), 'p' + row.id + '-0');
       return [
         '<td width="33%" valign="top">',
-        `<a href="${html(target)}"><img src="${cover}" alt="${html(title)}" width="480"><br><strong>${html(title)}</strong></a><br>`,
+        `<a href="${html(target)}"><img src="${cover}" alt="" width="480"><br><strong>${html(title)}</strong></a><br>`,
         `<a href="${url}">${type}</a> · <a href="${source(row)}">𝕏 @${row.author}</a>`,
         '</td>',
       ].join('\n');
@@ -290,7 +290,9 @@ for (const [i, e] of editions.entries()) {
     .map((topic, j) => ({
       topic,
       name: e.topics[j],
-      items: works.filter((w) => w.rank < 0 && w.row.topic === topic),
+      items: works
+        .filter((w) => w.rank < 0 && w.row.topic === topic)
+        .sort((a, b) => Date.parse(b.row.posted) - Date.parse(a.row.posted)),
     }))
     .filter((g) => g.items.length);
   const archive = [
