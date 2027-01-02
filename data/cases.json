@@ -3298,5 +3298,137 @@
       "note": "gaoyy9 讓 GPT 6.3 Astra 和 Grok 5 分別用程式碼製作一段老鼠以第一人稱視角穿越下水道的短片。分割畫面左側標示為 Astra，右側標示為 Grok 5",
       "exercise": "在老鼠找到食物時暫停，記下兩側第一次出現老鼠正臉的時間，判斷這時鏡頭是否還保留著第一人稱視角"
     }
+  },
+  {
+    "id": "2139305901282730259",
+    "author": "camperaigg",
+    "posted": "2027-01-02T18:20+08:00",
+    "topic": "games",
+    "kind": "showcase",
+    "en": {
+      "title": "From a river crossing to high-speed flight",
+      "note": "camperaigg says Grok 5 moved a game from Unity 6.7 to Unreal Engine 5.9 in four hours. The recording follows a first-person river crossing, a burst of high-speed flight and a landing in snow",
+      "exercise": "Pause just before takeoff and again in flight. List two changes to the camera or instruments that tell you the player has left the ground"
+    },
+    "zh": {
+      "title": "从涉水到飞行的游戏移植演示",
+      "note": "camperaigg 说，Grok 5 用四小时把自己的游戏从 Unity 6.7 移植到了虚幻引擎 5.9。画面从第一视角涉水开始，随后角色加速飞起，最后落在雪地上",
+      "exercise": "在起飞前和飞行中各暂停一次，从镜头和仪表中找出两处能看出角色已经离地的变化"
+    },
+    "zh-tw": {
+      "title": "從涉水到飛行的遊戲移植示範",
+      "note": "camperaigg 表示，Grok 5 花了四小時將自己的遊戲從 Unity 6.7 移植到 Unreal Engine 5.9。畫面從第一人稱視角涉水開始，接著角色加速飛起，最後降落在雪地上",
+      "exercise": "在起飛前和飛行中各暫停一次，從鏡頭和儀表中找出兩處能看出角色已經離地的變化"
+    }
+  },
+  {
+    "id": "2139299513290334250",
+    "author": "prathamdby",
+    "posted": "2027-01-02T17:55+08:00",
+    "topic": "tools",
+    "kind": "showcase",
+    "en": {
+      "title": "A workflow diagram that moves as you scroll",
+      "note": "prathamdby reports giving Grok 5 a single front-end task at Max reasoning. The OrbitFlow demo moves from animated SVG icons to a branching workflow, an inbox and a pricing table",
+      "exercise": "Follow one approval request through the diagram. Sketch the branch where it changes hands and mark the visual cue that signals the handoff"
+    },
+    "zh": {
+      "title": "跟着滚动逐步展开的流程图",
+      "note": "prathamdby 说，自己给开启 Max 推理的 Grok 5 出了一道前端测试题，只用了一条提示。OrbitFlow 页面从 SVG 图标动画展开，依次展示流程分支、收件箱和价格表",
+      "exercise": "沿着流程图跟踪一条审批请求，画出它转交给下一位处理人的分支，标出画面中提示交接的细节"
+    },
+    "zh-tw": {
+      "title": "隨捲動逐步展開的流程圖",
+      "note": "prathamdby 表示，自己讓開啟 Max 推理的 Grok 5 做一道前端測試題，只給了一次提示。OrbitFlow 頁面從 SVG 圖示動畫展開，依序展示流程分支、收件匣和價目表",
+      "exercise": "沿著流程圖追蹤一筆簽核申請，畫出它轉交給下一位處理人的分支，標出畫面中提示交接的細節"
+    }
+  },
+  {
+    "id": "2139323904040849696",
+    "author": "GeoffreyHuntley",
+    "posted": "2027-01-02T19:32+08:00",
+    "topic": "games",
+    "kind": "showcase",
+    "en": {
+      "title": "A walk through TempleOS in a browser",
+      "note": "GeoffreyHuntley describes using Grok 5 on Max to turn TempleOS into a multiplayer browser game. A computer inside the temple opens a HolyC shell, and the tour cuts to racing and flight",
+      "exercise": "Pause at the computer. Draw the shortest sequence of actions from walking up to the desk to seeing the result of a command, marking any step the clip skips"
+    },
+    "zh": {
+      "title": "走进浏览器里的 TempleOS 神殿",
+      "note": "GeoffreyHuntley 说，自己用 Grok 5 的 Max 模式把 TempleOS 做成了多人网页游戏。神殿里的电脑可以打开 HolyC 终端，随后镜头转向赛车和飞行场景",
+      "exercise": "在电脑前暂停，画出从走到桌边到看到命令执行结果的最短操作流程，标出视频跳过了哪些步骤"
+    },
+    "zh-tw": {
+      "title": "走進瀏覽器裡的 TempleOS 神殿",
+      "note": "GeoffreyHuntley 表示，自己用 Grok 5 的 Max 模式把 TempleOS 做成了多人網頁遊戲。神殿裡的電腦可以開啟 HolyC 終端機，接著鏡頭轉向賽車和飛行場景",
+      "exercise": "在電腦前暫停，畫出從走到桌邊到看到指令執行結果的最短操作流程，標出影片略過了哪些步驟"
+    }
+  },
+  {
+    "id": "2139304731449417935",
+    "author": "JulySpaceX",
+    "posted": "2027-01-02T18:16+08:00",
+    "topic": "science",
+    "kind": "showcase",
+    "en": {
+      "title": "Four layers of Starlink orbits in one HTML file",
+      "note": "JulySpaceX credits Grok 5 Beta High with a 24-second visualization of 3,000 satellites. The display traces laser links and shows a simulated one-way delay of 28 milliseconds from Shanghai to Dubai",
+      "exercise": "Freeze the view with both routes visible. Read the two delays, subtract the smaller from the larger and identify the extra leg on the map"
+    },
+    "zh": {
+      "title": "一个 HTML 文件里的四层星链轨道",
+      "note": "JulySpaceX 说，自己用 Grok 5 Beta High 做了这段 24 秒的可视化，展示 3000 颗卫星和星间激光链路。画面中上海到迪拜的单程延迟约为 28 毫秒，这是模拟值",
+      "exercise": "在两条线路同时出现时暂停，读出两个延迟值，算出差值，再在地图上指出较长路线多走的那一段"
+    },
+    "zh-tw": {
+      "title": "一個 HTML 檔裡的四層星鏈軌道",
+      "note": "JulySpaceX 表示，自己用 Grok 5 Beta High 做了這段 24 秒的視覺化示範，呈現 3000 顆衛星和星間雷射鏈路。畫面中上海到杜拜的單程延遲約為 28 毫秒，這是模擬值",
+      "exercise": "在兩條路線同時出現時暫停，讀出兩個延遲值，算出差值，再在地圖上指出較長路線多走的那一段"
+    }
+  },
+  {
+    "id": "2139315929171320922",
+    "author": "mvmeeg",
+    "posted": "2027-01-02T19:00+08:00",
+    "topic": "motion",
+    "kind": "showcase",
+    "en": {
+      "title": "Starship Flight 16 in a three-minute render",
+      "note": "mvmeeg says Grok 5 rendered this interpretation of Starship Flight 16. A mission clock and trajectory plot tie together the pad, ascent and return. The author describes adding narration later, and this preview is silent",
+      "exercise": "Note the mission clock at liftoff and at the first sign of reentry. Compare that interval with the time between the two shots in the video"
+    },
+    "zh": {
+      "title": "三分钟渲染短片里的星舰第 16 次飞行",
+      "note": "mvmeeg 说，这段星舰第 16 次飞行的模拟画面由 Grok 5 渲染。任务计时和轨迹图串起发射台、升空和返回三个阶段。作者提到后来又加了旁白，这里展示静音版",
+      "exercise": "分别记下起飞和首次出现再入等离子体时的任务计时，比较这段任务时间与两个镜头在视频里的实际间隔"
+    },
+    "zh-tw": {
+      "title": "三分鐘算圖短片裡的星艦第 16 次飛行",
+      "note": "mvmeeg 表示，這段星艦第 16 次飛行的模擬畫面由 Grok 5 繪製。任務計時和軌跡圖串起發射台、升空和返回三個階段。作者提到後來又加了旁白，這裡展示靜音版",
+      "exercise": "分別記下升空和首次出現重返大氣層電漿時的任務計時，比較這段任務時間與兩個鏡頭在影片中的實際間隔"
+    }
+  },
+  {
+    "id": "2139317645136494914",
+    "author": "aiAshos",
+    "posted": "2027-01-02T19:07+08:00",
+    "topic": "spaces",
+    "kind": "showcase",
+    "en": {
+      "title": "Flying from Giza into the halls of Karnak",
+      "note": "aiAshos describes building an interactive guide to ancient Egypt with Grok 5 and refining the graphics over a few passes. The view moves from labels over the Giza pyramids to details high on the columns at Karnak",
+      "exercise": "Pick a pyramid label and a column label. Draw a line from each to its target, then check whether the label still points to the same feature as the camera moves"
+    },
+    "zh": {
+      "title": "从吉萨金字塔飞进卡纳克神庙",
+      "note": "aiAshos 说，自己用 Grok 5 制作了古埃及交互导览，又花了几轮调整画面。镜头从吉萨金字塔上方的地标标签，移到卡纳克神庙的柱头细节",
+      "exercise": "各选一个金字塔和柱头的标签，画线连到对应的位置，再观察镜头移动时标签能否一直对准同一处细节"
+    },
+    "zh-tw": {
+      "title": "從吉薩金字塔飛進卡納克神廟",
+      "note": "aiAshos 表示，自己用 Grok 5 製作了古埃及互動導覽，又花了幾輪調整畫面。鏡頭從吉薩金字塔上方的地標標籤，移到卡納克神廟的柱頭細節",
+      "exercise": "各選一個金字塔和柱頭的標籤，畫線連到對應的位置，再觀察鏡頭移動時標籤能否一直對準同一處細節"
+    }
   }
 ]
