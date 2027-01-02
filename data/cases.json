@@ -2946,5 +2946,115 @@
       "note": "作者說他在 Grok Build 中使用 Grok 5 製作這款小遊戲，玩家需要引導下降中的 Super Heavy 助推器對準發射塔的夾臂",
       "exercise": "在兩次下降中選取相同高度的畫面，比較助推器抵達夾臂時的橫向偏移量"
     }
+  },
+  {
+    "id": "2139032396557115703",
+    "author": "_MaxBlade",
+    "posted": "2027-01-02T00:13+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "A browser shooter across two floors",
+      "note": "Max Blade says Grok 5 built this browser game in a few hours on stream without a game engine. The player aims across an open atrium before moving behind a counter",
+      "exercise": "Pause at the stairway and mark which parts of the upper floor are visible from each side of the counter"
+    },
+    "zh": {
+      "title": "跨楼层交火的浏览器射击游戏",
+      "note": "Max Blade 说，直播时 Grok 5 花了几个小时就做出了这款浏览器游戏，没用游戏引擎。玩家先隔着中庭瞄准，再绕到柜台后方",
+      "exercise": "在楼梯附近暂停，分别标出站在柜台两侧时能看见的二楼区域"
+    },
+    "zh-tw": {
+      "title": "跨樓層交火的瀏覽器射擊遊戲",
+      "note": "Max Blade 說，直播時 Grok 5 花了幾個小時就做出這款瀏覽器遊戲，沒用遊戲引擎。玩家先隔著中庭瞄準，再繞到櫃檯後方",
+      "exercise": "在樓梯附近暫停，分別標出站在櫃檯兩側時能看見的二樓區域"
+    }
+  },
+  {
+    "id": "2139107953625976859",
+    "author": "_MaxBlade",
+    "posted": "2027-01-02T05:14+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "A three-player squad lands at a castle",
+      "note": "Max Blade says Grok 5 built a battle royale on stream with dragons and proximity voice chat. The clip follows the squad from a flight over the castle to a fight inside its walls",
+      "exercise": "Trace the landing route on the minimap and note where the first wall blocks the view of a teammate"
+    },
+    "zh": {
+      "title": "三人小队空降城堡",
+      "note": "Max Blade 说，Grok 5 在直播中做出了一款有飞龙和近距离语音的大逃杀游戏。镜头跟着小队飞过城堡，落地后在城墙内交战",
+      "exercise": "在小地图上画出降落路线，记下第一处挡住队友身影的墙在哪里"
+    },
+    "zh-tw": {
+      "title": "三人小隊空降城堡",
+      "note": "Max Blade 說，Grok 5 在直播中做出一款有飛龍和近距離語音的大逃殺遊戲。鏡頭跟著小隊飛過城堡，落地後在城牆內交戰",
+      "exercise": "在小地圖上畫出降落路線，記下第一處擋住隊友身影的牆在哪裡"
+    }
+  },
+  {
+    "id": "2139216765074960493",
+    "author": "viktoroddy",
+    "posted": "2027-01-02T12:26+08:00",
+    "topic": "spaces",
+    "kind": "showcase",
+    "en": {
+      "title": "A hand cursor brushes through grass",
+      "note": "Viktor Oddy says Grok 5 made this 3D site in under twenty minutes. A hand takes the place of the cursor and parts the grass as it moves across the page",
+      "exercise": "Follow one patch of grass as the hand passes and count the frames until the blades spring back"
+    },
+    "zh": {
+      "title": "用手形光标拨动网页上的草地",
+      "note": "Viktor Oddy 说，Grok 5 用了不到二十分钟就做出这个三维网站。光标变成一只手，划过页面时会拨开草叶",
+      "exercise": "盯住一小片草地，从手划过开始数，看看草叶过多少帧才会弹回原位"
+    },
+    "zh-tw": {
+      "title": "用手形游標撥動網頁上的草地",
+      "note": "Viktor Oddy 說，Grok 5 用了不到二十分鐘就做出這個 3D 網站。游標變成一隻手，滑過頁面時會撥開草葉",
+      "exercise": "盯著一小片草地，從手滑過開始數，看看草葉經過幾格才會彈回原位"
+    }
+  },
+  {
+    "id": "2139236155258503221",
+    "author": "apekshik",
+    "posted": "2027-01-02T13:43+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "A wrist display unfolds into a city map",
+      "note": "The creator used Grok 5 to refine the holographic interface of an existing game. A map on the character’s arm expands into a three-dimensional view of the city",
+      "exercise": "Track the player marker through the transition and check whether it stays aligned with the same street"
+    },
+    "zh": {
+      "title": "从手臂上的小地图展开全息城市",
+      "note": "作者说，自己用 Grok 5 打磨了已有游戏的全息界面。角色手臂上的小地图展开后，整座城市的立体轮廓浮现在眼前",
+      "exercise": "跟着玩家标记看完整段过渡，检查它是否始终对准同一条街道"
+    },
+    "zh-tw": {
+      "title": "從手臂上的小地圖展開全像城市",
+      "note": "作者說，自己用 Grok 5 改善了原有遊戲的全像介面。角色手臂上的小地圖展開後，整座城市的立體輪廓浮現在眼前",
+      "exercise": "跟著玩家標記看完整段轉場，檢查它是否始終對準同一條街道"
+    }
+  },
+  {
+    "id": "2139236284111692123",
+    "author": "yunta_tsai",
+    "posted": "2027-01-02T13:44+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "New boss attacks and gems in an action RPG",
+      "note": "Yun-Ta Tsai credits Grok 5 with an update that adds Torment difficulty and mobile support. The footage shows legendary gems and new attack patterns for existing bosses",
+      "exercise": "Pause when the red warning zones cross and mark a safe spot, then check it against the next strike"
+    },
+    "zh": {
+      "title": "动作角色扮演游戏新增首领招式和宝石",
+      "note": "Yun-Ta Tsai 说，Grok 5 为这款游戏加入了折磨难度和手机端支持。更新视频展示了传奇宝石，以及老首领新添的攻击招式",
+      "exercise": "在红色预警区域交叉时暂停，标出一个安全位置，再看下一击是否落在那里"
+    },
+    "zh-tw": {
+      "title": "動作角色扮演遊戲新增頭目招式與寶石",
+      "note": "Yun-Ta Tsai 說，Grok 5 為這款遊戲加入了折磨難度和手機版支援。更新影片展示了傳奇寶石，以及原有頭目新增的攻擊招式",
+      "exercise": "在紅色警示區域交叉時暫停，標出一個安全位置，再看下一擊是否落在那裡"
+    }
   }
 ]
