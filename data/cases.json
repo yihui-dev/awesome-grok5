@@ -3430,5 +3430,137 @@
       "note": "aiAshos 表示，自己用 Grok 5 製作了古埃及互動導覽，又花了幾輪調整畫面。鏡頭從吉薩金字塔上方的地標標籤，移到卡納克神廟的柱頭細節",
       "exercise": "各選一個金字塔和柱頭的標籤，畫線連到對應的位置，再觀察鏡頭移動時標籤能否一直對準同一處細節"
     }
+  },
+  {
+    "id": "2139356107546239260",
+    "author": "DannyLimanseta",
+    "posted": "2027-01-02T21:40+08:00",
+    "topic": "games",
+    "kind": "showcase",
+    "en": {
+      "title": "A first-person fight in a vaulted hall",
+      "note": "DannyLimanseta says it took about two days to build this action game with Grok 5 in Kaigen3D. The creator set out to test hidden paths and looping levels as well as animation. The clip opens on a glowing palm and later shows a fight in a stone chamber",
+      "exercise": "Sketch the route from the hall to the throne. Mark each doorway you can see and leave a gap wherever a cut hides the connection"
+    },
+    "zh": {
+      "title": "拱顶大厅里的第一人称战斗",
+      "note": "DannyLimanseta 说，自己用 Grok 5 在 Kaigen3D 里花了约两天做出这款动作游戏，想测试隐藏路线、环形关卡和角色动画。开场是一只掌心发光的手，随后玩家在石砌大厅里迎战敌人",
+      "exercise": "画出从大厅到王座的路线，标出能看到的每一道门，遇到剪辑跳过的路段就留白"
+    },
+    "zh-tw": {
+      "title": "拱頂大廳裡的第一人稱戰鬥",
+      "note": "DannyLimanseta 表示，自己用 Grok 5 在 Kaigen3D 裡花了約兩天做出這款動作遊戲，想測試隱藏路線、環狀關卡和角色動畫。開場是一隻掌心發光的手，隨後玩家在石砌大廳裡迎戰敵人",
+      "exercise": "畫出從大廳到王座的路線，標出看得見的每一道門，遇到剪接跳過的路段就留白"
+    }
+  },
+  {
+    "id": "2139352843316334865",
+    "author": "viticci",
+    "posted": "2027-01-02T21:27+08:00",
+    "topic": "spaces",
+    "kind": "showcase",
+    "en": {
+      "title": "New wall art and a knitted headband",
+      "note": "viticci gave Grok 5 Max an existing app trailer to refine. Four stills show the work in progress, from a sheet of vases and plants to paired views of the room and a pink headband. The new knit casts small shadows between the stitches",
+      "exercise": "Compare the two room views. Find one object that moved, one that changed shape and one that stayed in place"
+    },
+    "zh": {
+      "title": "换上花卉挂画和针织发带",
+      "note": "viticci 说，自己把已有的应用宣传片交给 Grok 5 Max 修改。四张截图里有花瓶和绿植的素材表，也有房间和粉色发带改动前后的对照。放大看，针织线圈之间能看到细小的阴影",
+      "exercise": "对照房间的两幅画面，找出一件挪了位置的物品、一件改变了形状的物品和一件留在原处的物品"
+    },
+    "zh-tw": {
+      "title": "換上花卉掛畫和針織髮帶",
+      "note": "viticci 表示，自己把原有的應用程式宣傳片交給 Grok 5 Max 修改。四張截圖裡有花瓶與植栽的素材表，也有房間和粉色髮帶修改前後的對照。放大看，針織線圈之間能看見細小的陰影",
+      "exercise": "對照房間的兩幅畫面，找出一件挪了位置的物品、一件改變形狀的物品和一件留在原處的物品"
+    }
+  },
+  {
+    "id": "2139360680314597680",
+    "author": "adamwathan",
+    "posted": "2027-01-02T21:58+08:00",
+    "topic": "spaces",
+    "kind": "showcase",
+    "en": {
+      "title": "Sliding between a gym machine and its 3D model",
+      "note": "adamwathan says a single request to Grok 5 on a phone produced this model of a Temple of Gainz Multi-Flight machine. A moving divider reveals how the frame, pivots and numbered plates line up with the reference",
+      "exercise": "Pause as the divider crosses a pivot. Compare the position of its center and the spacing of the numbers on each side"
+    },
+    "zh": {
+      "title": "用滑杆对照健身器械和三维模型",
+      "note": "adamwathan 说，自己在手机上给 Grok 5 发了一条指令，就得到了这台 Temple of Gainz Multi-Flight 训练器的三维模型。分隔线滑过机架、转轴和刻度盘，能直接对照模型与参考图的细节",
+      "exercise": "等分隔线经过转轴时暂停，对照两边的轴心位置和刻度数字的间距"
+    },
+    "zh-tw": {
+      "title": "用滑桿對照健身器材和 3D 模型",
+      "note": "adamwathan 表示，自己在手機上給 Grok 5 一道指令，就得到了這台 Temple of Gainz Multi-Flight 訓練器的 3D 模型。分隔線滑過機架、轉軸和刻度盤，可以直接比對模型與參考圖的細節",
+      "exercise": "等分隔線經過轉軸時暫停，比對兩邊的軸心位置和刻度數字的間距"
+    }
+  },
+  {
+    "id": "2139352386040737954",
+    "author": "Texas_Twins_Dad",
+    "posted": "2027-01-02T21:25+08:00",
+    "topic": "science",
+    "kind": "showcase",
+    "en": {
+      "title": "Taking a Mac Studio apart and putting it back together",
+      "note": "Texas_Twins_Dad says Grok 5 modeled 61 parts in code and rendered the sequence in one Grok Build conversation. The camera moves from the exploded view to the twin blowers, SSD modules and ports before the case closes",
+      "exercise": "Track one blower from the assembled stack to its close-up and back. Check which edge faces the rear ports after reassembly"
+    },
+    "zh": {
+      "title": "一台 Mac Studio 的拆解与重组",
+      "note": "Texas_Twins_Dad 说，Grok 5 在一次 Grok Build 对话中用代码搭出 61 个零件并完成渲染。镜头从整机爆炸图依次推近双风扇、固态硬盘模块和接口，最后机壳重新合拢",
+      "exercise": "选一只风扇，从整机分层图一路跟到特写和装回原位的画面，核对重组后哪一边朝向背部接口"
+    },
+    "zh-tw": {
+      "title": "一台 Mac Studio 的拆解與重組",
+      "note": "Texas_Twins_Dad 表示，Grok 5 在一次 Grok Build 對話中用程式碼建立 61 個零件並完成算圖。鏡頭從整機爆炸圖依序推近雙風扇、固態硬碟模組和連接埠，最後機殼重新合上",
+      "exercise": "選一顆風扇，從整機分層圖一路跟到特寫和裝回原位的畫面，核對重組後哪一邊朝向背面的連接埠"
+    }
+  },
+  {
+    "id": "2139352165546393688",
+    "author": "gaoyy9",
+    "posted": "2027-01-02T21:24+08:00",
+    "topic": "motion",
+    "kind": "showcase",
+    "en": {
+      "title": "A pelican pedals through the monsoon",
+      "note": "gaoyy9 credits Grok 5 and Three.js for the code behind this short. A red scarf trails behind the cycling pelican as the headlamp catches the spray on a forest road. The ride ends in warm sunlight",
+      "exercise": "Pause at takeoff and landing. Compare the angle of the scarf, the position of the wings and the reflection of the headlamp"
+    },
+    "zh": {
+      "title": "季风信使，骑车穿过雨林的鹈鹕",
+      "note": "gaoyy9 说，短片《季风信使》用 Grok 5 和 Three.js 编写代码生成。鹈鹕骑车穿过林间积水，红围巾向后飘，车灯照亮溅起的水花，最后一段路洒满阳光",
+      "exercise": "分别在车轮离地和落地时暂停，对照围巾的角度、翅膀的位置和车灯的倒影"
+    },
+    "zh-tw": {
+      "title": "季風信使，騎車穿過雨林的鵜鶘",
+      "note": "gaoyy9 表示，短片《季風信使》以 Grok 5 和 Three.js 撰寫程式碼生成。鵜鶘騎車穿過林間積水，紅圍巾向後飄，車燈照亮濺起的水花，最後一段路灑滿陽光",
+      "exercise": "分別在車輪離地和落地時暫停，比對圍巾的角度、翅膀的位置和車燈的倒影"
+    }
+  },
+  {
+    "id": "2139351404980686897",
+    "author": "shakshisel",
+    "posted": "2027-01-02T21:21+08:00",
+    "topic": "games",
+    "kind": "showcase",
+    "en": {
+      "title": "Three camera views over a mountain valley",
+      "note": "shakshisel says it took three hours to make this PS1-style game with Grok 5. The clip shifts from a wide view of the valley to a circular scope and then a camera following the projectile. The creator describes the physics as realistic",
+      "exercise": "Pick a landmark in the wide shot. Find it again after each camera change and note when it leaves the frame"
+    },
+    "zh": {
+      "title": "山谷里的三种镜头视角",
+      "note": "shakshisel 说，自己花了三小时用 Grok 5 做出这款 PS1 风格的游戏。镜头从山谷全景切到圆形瞄准镜，再跟随飞行中的弹丸。作者称游戏模拟了真实弹道",
+      "exercise": "在全景里选一个地标，每次切换视角后再找一次，记下它在哪个镜头离开了画面"
+    },
+    "zh-tw": {
+      "title": "山谷裡的三種鏡頭視角",
+      "note": "shakshisel 表示，自己花了三小時用 Grok 5 做出這款 PS1 風格的遊戲。鏡頭從山谷全景切到圓形瞄準鏡，再跟隨飛行中的彈丸。作者表示遊戲模擬了真實彈道",
+      "exercise": "在全景裡選一個地標，每次切換視角後再找一次，記下它在哪個鏡頭離開了畫面"
+    }
   }
 ]
