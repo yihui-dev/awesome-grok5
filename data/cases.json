@@ -2880,5 +2880,71 @@
       "note": "開發者說他搭配 Bot 和 Grok 5 製作這款山路賽車遊戲，原文附有試玩入口",
       "exercise": "用相同檔位駛過兩個海拔不同但弧度相近的彎道，比較出彎速度"
     }
+  },
+  {
+    "id": "2139183705369583763",
+    "author": "cyrilXBT",
+    "posted": "2027-01-02T10:15+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "A squad moving through a breached wall",
+      "note": "The creator says Grok 5 studied match footage for this tactical shooter demo and iterated for eleven hours. The clip follows a squad through a breach and up a staircase",
+      "exercise": "Step through the breach frame by frame and compare the opening in the wall with the space the teammates actually use"
+    },
+    "zh": {
+      "title": "小队穿过破墙缺口",
+      "note": "作者说 Grok 5 参考比赛录像，为这段战术射击演示迭代了十一小时。镜头跟着小队穿过墙上的缺口，再沿楼梯向上",
+      "exercise": "逐帧观察队员通过缺口的过程，对比墙面缺口和角色实际通过的范围"
+    },
+    "zh-tw": {
+      "title": "小隊穿過破牆缺口",
+      "note": "作者說 Grok 5 參考比賽影片，為這段戰術射擊示範反覆調整了十一個小時。鏡頭跟著小隊穿過牆上的缺口，再沿樓梯向上",
+      "exercise": "逐格觀察隊員通過缺口的過程，比較牆上的開口和角色實際通過的範圍"
+    }
+  },
+  {
+    "id": "2139187541236724009",
+    "author": "NickADobos",
+    "posted": "2027-01-02T10:30+08:00",
+    "topic": "reviews",
+    "kind": "showcase",
+    "en": {
+      "title": "Strategy game units in a turntable comparison",
+      "note": "The creator compares Astra 6.3 Persistent and Grok 5 Beta Max in one clip. Labels identify each model’s take on four units, including a necromancer and a dragon",
+      "exercise": "Pause both versions of the same unit at a side view and compare how clearly its weapon or wings stand out from the body"
+    },
+    "zh": {
+      "title": "两款模型同题制作战略游戏单位",
+      "note": "作者在同一段视频中对比 Astra 6.3 Persistent 和 Grok 5 Beta Max 制作的四种即时战略游戏单位，画面标出了死灵法师和巨龙等角色分别出自哪个模型",
+      "exercise": "等同一角色的两个版本都转到侧面时暂停，观察武器或翅膀与身体的轮廓是否容易区分"
+    },
+    "zh-tw": {
+      "title": "兩款模型同題製作策略遊戲單位",
+      "note": "作者在同一段影片中比較 Astra 6.3 Persistent 和 Grok 5 Beta Max 製作的四種即時戰略遊戲單位，畫面標出死靈法師和巨龍等角色分別出自哪個模型",
+      "exercise": "等同一角色的兩個版本都轉到側面時暫停，觀察武器或翅膀與身體的輪廓是否容易區分"
+    }
+  },
+  {
+    "id": "2139187795977539888",
+    "author": "teslaownersSV",
+    "posted": "2027-01-02T10:31+08:00",
+    "topic": "games",
+    "kind": "report",
+    "en": {
+      "title": "Catching a Super Heavy booster",
+      "note": "The creator says they used Grok 5 in Grok Build to make a game about guiding a descending booster into the launch tower’s catch arms",
+      "exercise": "Compare two approaches at the same height and check how much sideways movement remains as the booster reaches the arms"
+    },
+    "zh": {
+      "title": "用发射塔夹臂接住助推器",
+      "note": "作者说他在 Grok Build 中使用 Grok 5 制作了这款小游戏，玩家需要引导下降中的 Super Heavy 助推器对准发射塔的夹臂",
+      "exercise": "在两次下降中选取相同高度的画面，对比助推器到达夹臂时的横向偏移量"
+    },
+    "zh-tw": {
+      "title": "用發射塔夾臂接住助推器",
+      "note": "作者說他在 Grok Build 中使用 Grok 5 製作這款小遊戲，玩家需要引導下降中的 Super Heavy 助推器對準發射塔的夾臂",
+      "exercise": "在兩次下降中選取相同高度的畫面，比較助推器抵達夾臂時的橫向偏移量"
+    }
   }
 ]
